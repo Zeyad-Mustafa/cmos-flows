@@ -1,0 +1,686 @@
+#separator:Comma
+#html:false
+#columns:Front,Back,Tags
+"Why does SC-2 follow SC-1, and not the reverse?","SC-1 is alkaline and can leave metal hydroxides on the surface (Fe, Zn, Al); SC-2 is acidic and dissolves them as soluble chlorides. Done in reverse order, the last bath would leave the metal contamination behind.",flowA A1
+"After the HF dip, is the wafer surface hydrophilic or hydrophobic, and why does it matter?","Hydrophobic, because HF leaves a hydrogen-terminated Si surface. Water beads up, so drying must be fast and even (spin or Marangoni dryer) to avoid watermarks.",flowA A1
+Why is a clean always placed directly before a thermal step?,"Furnace steps at 900 to 1100 °C drive any contamination into the silicon or oxide, where it can no longer be removed.",flowA A1
+A 40 nm pad oxide is grown. How much silicon is consumed?,About 0.44 × 40 nm = 17.6 nm.,flowA A2
+Why use dry O2 here and not steam?,"Dry oxidation is slow, so a thin layer can be controlled precisely, and dry oxide is denser with fewer defects. Steam would overshoot a 30 nm target within seconds to minutes at 1000 °C.",flowA A2
+What happens to the bird's beak if the pad oxide is made thicker?,"It gets longer, because the pad oxide is a lateral path for oxidant under the nitride edge. Thin pad oxide gives a shorter beak but more stress; the thickness is a trade-off.",flowA A2
+Why LPCVD and not PECVD for this nitride?,"LPCVD nitride is stoichiometric with little hydrogen and is dense, so it is a better oxidation mask. PECVD nitride (300 to 400 °C) contains 15 to 30 % hydrogen and is used later only where low temperature is required (passivation, A59).",flowA A3
+Why is the deposition rate of LPCVD almost independent of wafer position in the tube?,"At low pressure the reaction is surface-reaction-limited, not mass-transport-limited, so the rate depends mainly on temperature, which is uniform in a hot-wall tube.",flowA A3
+How does resist thickness scale with spin speed?,Roughly t ∝ 1/√ω. Doubling the speed from 2000 to 4000 rpm thins the film by about √2.,flowA A4
+Why is HMDS needed on an oxide or nitride surface?,"These surfaces carry OH groups and adsorbed water, so they are hydrophilic. HMDS replaces OH with methyl groups and makes the surface hydrophobic, which improves wetting and adhesion of the organic resist.",flowA A4
+"Why is this mask called ""clear field""?","Most of the mask area (the field between features) is transparent; the features (active areas) are chrome. With positive resist, the resist under the chrome stays, protecting the nitride over the active areas.",flowA A5
+What would happen with negative resist and the same mask?,The image would be inverted: resist would remain over the field and the nitride would be removed from the active areas. A mask for negative resist must have the opposite polarity.,flowA A5
+Calculate the resolution of an i-line stepper with NA = 0.45 and k1 = 0.8.,"R = 0.8 × 365 nm / 0.45 ≈ 0.65 µm, enough for the 0.8 µm end of this flow.",flowA A6
+Why is depth of focus a problem for later masks in this flow but less for Mask 1?,"Mask 1 is printed on a flat wafer. After LOCOS and poly the surface has steps of several hundred nm, and DOF = k2·λ/NA² is only about 1 to 2 µm, so later layers can be partly out of focus.",flowA A6
+"Why is development followed by inspection, and why is that important now?","Before etching, a bad pattern can be stripped and redone (rework). After the etch, the pattern is permanent in the nitride.",flowA A7
+Why did fabs move from NaOH/KOH developers to TMAH?,Sodium and potassium are mobile ions in SiO2 and shift MOS threshold voltages. TMAH contains no metal ions.,flowA A7
+Why does the etch stop on the pad oxide and not on silicon?,The pad oxide must stay to protect the silicon surface and to cushion the nitride edge during LOCOS; the selectivity of the fluorine chemistry for nitride over oxide gives a usable stop.,flowA A8
+"If the nitride is 150 nm and the etch rate is 100 nm/min with 20 % over-etch, how long is the etch?",150/100 = 1.5 min plus 20 % = 1.8 min.,flowA A8
+Many fabs implant the channel stop with the resist still on. What is the trade-off?,"Resist plus nitride gives a thicker mask, so a higher implant energy can be used. Stripping first, as here, relies on nitride + pad oxide alone, which limits the energy, but avoids implanting into resist and the harder-to-strip, implant-hardened crust.",flowA A9
+Why is piranha forbidden later in the flow but allowed here?,Piranha attacks aluminium. Here there is no metal yet.,flowA A9
+Why is the channel stop more critical for NMOS than for PMOS in this flow?,"Positive oxide charge and boron depletion into the oxide both make the p-type field surface easier to invert. The N-well field surface tends to accumulate instead, and the N-well dose is already higher than the substrate.",flowA A10
+"Field oxide 0.6 µm, substrate 10¹⁵ cm⁻³. Why is that not enough without a channel stop?","The parasitic field transistor VT may be only a few volts at that doping; with 5 V lines crossing it, it can turn on. Raising the surface doping to about 10¹⁶ to 10¹⁷ cm⁻³ raises the field VT to well above the supply.",flowA A10
+"What is the ""narrow-width effect""?","Channel-stop boron diffuses laterally under the bird's beak into the edge of the channel, so a narrow transistor has a larger fraction of its width at high doping and therefore a higher VT.",flowA A10
+"A 0.6 µm field oxide is grown. How far is the Si/SiO2 interface pushed below the original surface, and how high does the oxide top stand above it?",Si consumed = 0.44 × 0.6 = 0.264 µm below; 0.56 × 0.6 = 0.336 µm above.,flowA A11
+Why is steam used instead of dry O2?,"The parabolic rate constant B for steam is roughly 10 to 20 × higher than for dry O2 at the same temperature, so a thick oxide grows in hours instead of days [Plummer, Deal-Grove tables].",flowA A11
+Name two ways to reduce the bird's beak.,"Thinner pad oxide with thicker nitride (poly-buffered LOCOS), recessed or sealed-interface LOCOS (SILO), or, finally, replacing LOCOS by shallow trench isolation (Flow B).",flowA A11
+Why does the nitride edge bend upwards in the figure?,The oxide wedge growing underneath has a larger volume than the silicon it replaces and pushes the flexible nitride edge up.,flowA A11
+Why a short HF dip before the phosphoric acid?,"During steam oxidation the nitride surface converts to an oxynitride/oxide layer of a few nm, which hot H3PO4 etches very slowly.",flowA A12
+Each HF step thins the field oxide. Add up the losses in this flow.,"Pad oxide strip (A12), screen oxide strip (A21), sacrificial oxide strip (A23) each remove some tens of nm; together 50 to 150 nm of field oxide can be lost, which must be included in the field-oxide target thickness.",flowA A12
+"What is ion channeling, and how does a screen oxide reduce it?","Ions entering along a low-index crystal direction travel deep through open channels between atomic rows, giving a deep tail in the dopant profile. An amorphous oxide layer randomizes the ion directions before they reach the crystal. The usual 7° wafer tilt does the same.",flowA A13
+Why does the field oxide barely grow during this step?,Oxidant must diffuse through the existing 0.5 µm oxide; in the parabolic regime the extra growth for a thin-oxide time budget is only a few nm.,flowA A13
+Why must implant-mask resist be thicker than etch-mask resist?,Its job is to stop ions: the resist thickness must exceed the projected range plus several standard deviations (Rp + 4 to 6 ΔRp) of the ions in resist.,flowA A14
+Phosphorus at 150 keV has Rp ≈ 0.4 µm and ΔRp ≈ 0.1 µm in resist (approximate). Is 1.2 µm enough?,"Rp + 6 ΔRp ≈ 1.0 µm < 1.2 µm, so yes.",flowA A14
+Why is the N-well mask a non-critical layer even though it is important?,"Its features are large and the design rules include generous spacing of the well edge to the active areas, so a few hundred nm of overlay error is harmless.",flowA A15
+"Why is the well formed after LOCOS in this flow, and what is the alternative?","Doing it after LOCOS avoids the long LOCOS oxidation diffusing the well further. Many flows do the opposite (well first, then LOCOS), using the LOCOS thermal cycle as part of the drive-in, as Flow B does with its wells first.",flowA A15
+What is a swing curve?,"The plot of required exposure dose (or linewidth) versus resist thickness, which oscillates with period λ/(2n) because of thin-film interference between the incident and reflected light.",flowA A16
+Why does the N-well mask need a higher dose than the Mask 1 exposure?,"The implant resist is thicker (1 to 2 µm), so more energy is needed to expose it through its full depth; the dose-to-clear scales roughly with thickness.",flowA A16
+Why is the hard bake especially important before a high-dose implant?,"Ion beams heat the resist; under-baked resist outgasses, reticulates, or flows, which distorts the mask edge and contaminates the implanter vacuum.",flowA A17
+What would happen if the development time were too short?,"A thin resist film (scum) would stay in the N-well window and absorb part of the phosphorus dose, giving a lighter, shallower well and a shifted PMOS threshold.",flowA A17
+Calculate the implant time for a 3×10¹² cm⁻² dose on a 150 mm wafer with 10 µA beam current.,Q = dose × q × area = 3×10¹² × 1.6×10⁻¹⁹ × 177 cm² ≈ 8.5×10⁻⁵ C; t = Q/I ≈ 8.5 s (plus scanning overhead).,flowA A18
+Peak concentration for 3×10¹² cm⁻² with ΔRp = 0.05 µm?,Np = Q/(√(2π)·ΔRp) = 3×10¹²/(2.507 × 5×10⁻⁶ cm) ≈ 2.4×10¹⁷ cm⁻³.,flowA A18
+Why phosphorus and not arsenic for the well?,"Phosphorus is lighter, so it goes deeper at the same energy, and it diffuses faster, which helps the drive-in form a deep well in a reasonable time.",flowA A18
+"What is resist popping, and how is it avoided?","After high-dose implantation the top of the resist cross-links into a crust. Heating it quickly in an asher makes the softer resist underneath outgas and burst the crust, scattering residue. Lower temperature first, or a wet strip, avoids it.",flowA A19
+Why is the resist stripped before the drive-in rather than after?,"Resist decomposes and burns at furnace temperatures, contaminating the tube and the wafer with carbon and metals; no organic material may enter a furnace.",flowA A19
+The diffusivity of P at 1150 °C is about 1×10⁻¹² cm²/s. Estimate the diffusion length √(Dt) after 5 h.,"√(1×10⁻¹² × 18000) ≈ 1.3×10⁻⁴ cm = 1.3 µm; the junction depth with a deep Gaussian is about 2√(Dt)·√(ln(Np/NB)), i.e. a few µm.",flowA A20
+"In the figure, the channel stop under the middle field oxide sits inside the N-well. Is that a problem?","The N-well dose is higher than the channel-stop dose there, so the net doping stays n-type and the drawing shows the well on top. In real layouts, some flows block the channel stop from the well or use a separate n-type field implant.",flowA A20
+Why are twin-well processes (Flow B) preferred later?,A single N-well in a lightly doped p-substrate leaves NMOS doping set by the substrate. Separate N- and P-wells let both transistors be optimized independently.,flowA A20
+Why not simply leave the screen oxide and grow the gate oxide on top of it?,"Implanted oxide contains broken bonds, trapped charge, and metal contamination from the implanter. Gate oxide quality (breakdown field, interface trap density) would be poor.",flowA A21
+"The field oxide is 600 nm and each HF strip removes 30 nm from it. How much field oxide is lost in A12, A21, and A23 together?","About 90 nm, so roughly 15 % of the field oxide; the target LOCOS thickness must include this loss.",flowA A21
+Explain the Kooi effect in two sentences.,"During wet LOCOS oxidation, H2O reacts with the nitride to release NH3, which diffuses through the oxide to the Si surface at the active edge and nitrides it. This thin nitride layer blocks the later gate oxidation locally (""white ribbon""), giving thin oxide there.",flowA A22
+"Why is it called ""sacrificial""?",It is grown only to be removed: oxidation consumes and the HF strip then removes the defective silicon surface.,flowA A22
+Why is there a strict maximum queue time between this step and gate oxidation?,"A hydrophobic bare surface picks up native oxide, organics, and particles from the cleanroom air within hours, which degrades gate-oxide integrity.",flowA A23
+Why is the sacrificial oxide removed in HF and not left as gate oxide?,"It contains the defects it was grown to consume (Kooi nitride, implant damage, contamination); a fresh oxide grown on the clean surface has far better breakdown and interface quality.",flowA A23
+Calculate Cox for tox = 20 nm.,Cox = 3.9 × 8.85×10⁻¹⁴ F/cm / 2×10⁻⁶ cm ≈ 1.73×10⁻⁷ F/cm² (173 nF/cm²).,flowA A24
+Why is HCl added during gate oxidation?,"Chlorine binds mobile Na⁺ and metal ions at the interface, getters them, and improves breakdown strength.",flowA A24
+Why dry oxygen for the gate oxide?,"Slower growth gives precise thickness control, and dry oxide has lower interface-trap and fixed-charge densities than steam oxide.",flowA A24
+Why did poly replace Al as gate material in the 1970s?,"Al melts at 660 °C, so source/drain had to be formed before the gate, and the gate had to overlap them (large overlap capacitance). Poly withstands 1000 °C, so the gate can be patterned first and used as the implant mask: self-aligned gates.",flowA A25
+Sheet resistance of 400 nm n+ poly with ρ = 1 mΩ·cm?,Rs = ρ/t = 1×10⁻³ / 4×10⁻⁵ = 25 Ω/sq.,flowA A25
+Why is resist thickness more critical on the gate layer than on the well layer?,Gate linewidth must be controlled to about ±10 % of L; resist thickness changes the effective dose through the swing curve and changes linewidth. The well layer tolerates large linewidth errors.,flowA A26
+What is the resist doing at the edges of the LOCOS steps here?,"It partly planarizes the topography: thinner over high points, thicker in low areas, which changes exposure locally (swing curve) and gate linewidth near steps.",flowA A26
+"Why is the poly mask aligned to active, not to the N-well?",The critical overlay is gate-to-active (it sets end-cap and contact spacing). The well edges are far from the gates.,flowA A27
+Why is the poly mask considered the most critical mask of Flow A?,"It sets the gate length, which controls drive current, speed, and threshold (short-channel effects); errors of tens of nm matter, while other masks tolerate much more.",flowA A27
+A gate printed 10 % too long: effect on the transistor?,"Drive current drops roughly in proportion to 1/L (long channel), so the circuit is slower; VT rises slightly (less short-channel lowering).",flowA A28
+How does a BARC help this exposure?,"It absorbs light reflected from the poly so that standing waves and reflective notching at LOCOS edges are suppressed, giving uniform gate linewidth.",flowA A28
+"What is CD, and where is it measured after this step?","Critical dimension: the width of the smallest feature, here the resist gate line, measured by CD-SEM on test structures before etch so that the wafer can still be reworked.",flowA A29
+"After development, the gate resist line measures 1.7 µm instead of 1.6 µm. What is the next action?","Rework: strip the resist, recoat, and re-expose with a corrected dose; after the poly etch the error would be permanent.",flowA A29
+Why do stringers form at the LOCOS edge?,"On a slope the vertical thickness of a conformal film is t/cos θ, larger than on flat areas. An anisotropic etch timed for flat areas leaves a ribbon of poly along the step, which can short neighbouring lines.",flowA A30
+"The poly is 400 nm, gate oxide 20 nm, selectivity 25. Can a 50 % over-etch be done?","Over-etch removes 200 nm of poly equivalent; oxide loss = 200/25 = 8 nm, less than 20 nm, so yes, with margin.",flowA A30
+Why must the etch be anisotropic?,"An isotropic etch undercuts the resist by about the film thickness on each side (2 × 400 nm), which at a 1 µm gate would destroy the pattern.",flowA A30
+Why can a wet piranha clean still be used here but not after A52?,"Piranha dissolves aluminium; before metal deposition all surfaces are Si, oxide, nitride, or poly, which piranha does not attack.",flowA A31
+Why is a wet clean added after the ash here?,To remove sidewall polymer and metal contamination from the poly etch before the next resist and implants; ash alone leaves inorganic residue.,flowA A31
+The n+ implant uses As at 80 keV (Rp ≈ 50 nm in Si). Why can the resist be thinner than for the well implant?,"The range of 80 keV As is about 10 × smaller than that of 150 keV P, so a few hundred nm would already stop it; 1 µm gives a large margin.",flowA A32
+What sets the minimum resist thickness for the n+ S/D implant mask?,Coverage: the resist must cover the poly gate steps and LOCOS edges completely on the PMOS side; stopping the low-energy As ions needs only a few hundred nm.,flowA A32
+"Why is a ""select"" mask non-critical even though it defines source and drain?","The implanted area is limited by the gate poly and the field oxide, which block the ions. The resist edge only needs to land somewhere on the field oxide between NMOS and PMOS.",flowA A33
+Which other region usually also gets this n+ implant?,"The N-well contact (well tap), so that the metal VDD connection to the well is ohmic. (Not drawn in this cross-section.)",flowA A33
+Why does exposure-dose accuracy matter less on this layer than on Mask 3?,The linewidth of an implant window is not critical; only full clearing of the resist in the window matters.,flowA A34
+Why are exposure errors on this layer less harmful than on the poly layer?,"The window edge falls on field oxide and the source/drain edges are set by the gate and LOCOS (self-alignment), so small CD or dose errors do not change the device.",flowA A34
+Why does a high-dose implant require a harder resist than a low-dose one?,Total energy deposited (dose × energy) heats the resist; at 10¹⁵ to 10¹⁶ cm⁻² the resist can flow or reticulate unless it is hard-baked or UV-cured.,flowA A35
+What is checked at inspection after this development?,That the window is fully open over the NMOS active area (no scum) and that the resist edge lands on field oxide (overlay).,flowA A35
+Why did arsenic replace phosphorus for n+ source/drain?,"As is heavier, so at the same energy its range is shorter and its profile steeper; its diffusivity is lower, giving shallower junctions after anneal, which reduces short-channel effects.",flowA A36
+"What does ""self-aligned"" mean here, and what does it save?","The source/drain edge is set by the gate edge, not by a separate mask alignment. It removes the overlay error between gate and source/drain, so the gate does not need a large overlap: smaller devices, lower capacitance.",flowA A36
+A dose of 3×10¹⁵ cm⁻² As is implanted into a 0.1 µm deep junction. Approximate the average doping.,3×10¹⁵ / 1×10⁻⁵ cm = 3×10²⁰ cm⁻³ (near the solid solubility of As).,flowA A36
+Why is resist removal after a 10¹⁵ cm⁻² implant harder than after a 10¹² cm⁻² implant?,High doses cross-link and carbonize the top of the resist into a crust that resists both solvents and low-temperature ashing.,flowA A37
+Why might a fab use a wet strip only (no ash) after a high-dose implant?,To avoid resist popping and implanter-metal residues baked in by plasma heating; some fabs use sulphuric/peroxide or special strippers instead.,flowA A37
+Why can the n+ and p+ implants not use one combined resist step?,Each implant needs the opposite region to be covered; with a single resist layer one of the two device types would always be open.,flowA A38
+Does this resist need to be as thick as the N-well implant resist?,"No; boron S/D implants at 10 to 30 keV have ranges of only about 0.1 µm, so a normal 1 µm resist blocks them easily.",flowA A38
+"Could the p+ implant be done without a mask, as a blanket implant after the n+ implant?","Only if the n+ dose is high enough to overcompensate the p+ dose in the NMOS area (""maskless p+""). It saves a mask but increases n+ junction capacitance and resistance, so most flows use Mask 5.",flowA A39
+Which edges of the p+ source and drain are defined by this mask?,None of the device edges: the gate and LOCOS define them; the mask only selects which active areas are open (PMOS).,flowA A39
+What inspection is done after this development?,Overlay and visual inspection of the window; the window must expose all of the PMOS active area.,flowA A40
+What happens to the PMOS gate during the next implant?,"It is open to the boron beam and receives a high boron dose on top of its n+ doping; the n+ doping (higher) dominates, so the gate stays n-type in Flow A.",flowA A40
+What energy does the boron atom carry in a 49 keV BF2+ implant?,49 × 11/49 = 11 keV.,flowA A41
+Why are PMOS junctions typically deeper than NMOS junctions in this era?,"Boron diffuses faster than arsenic and channels more, so after the same anneal the p+ junction is deeper.",flowA A41
+Why are the implanted regions not yet conductive?,"Most dopant atoms sit on interstitial sites, and heavy implants amorphize the silicon. Only after annealing do they move to substitutional sites and the lattice regrow.",flowA A42
+Why is the anneal done after both S/D implants instead of after each?,One anneal activates both and limits the total thermal budget; separate anneals would diffuse the first junction twice.,flowA A42
+Why do short-channel devices need a low thermal budget?,Lateral diffusion of source and drain under the gate shortens the effective channel; deeper junctions also increase drain-induced barrier lowering.,flowA A43
+What is solid-phase epitaxial regrowth?,"An amorphized silicon layer recrystallizes from the crystalline substrate upward at 550 to 650 °C and above, taking the substrate orientation and placing dopants on lattice sites.",flowA A43
+Name two reasons why boron diffusing from BPSG into an n+ drain would be harmful.,It counter-dopes the n+ region (higher contact resistance) and changes the junction profile; boron reaching the gate oxide can also shift VT.,flowA A44
+Sources differ: nitride or undoped oxide as BPSG barrier?,Xiao's flow uses nitride; many fabs used a USG (TEOS) liner because nitride adds stress and complicates the contact etch. Both block dopant diffusion; nitride is the better barrier.,flowA A44
+Why add phosphorus to the glass besides lowering the flow temperature?,P in glass traps (getters) mobile Na⁺ ions so they cannot drift to the gate oxide.,flowA A45
+What happens if P exceeds about 6 to 8 wt%?,"The glass absorbs moisture, forms phosphoric acid, and corrodes the aluminium lines later.",flowA A45
+"Why is reflow only ""local"" planarization?",The glass flows over distances of a few µm; large height differences over long distances (dense vs sparse areas) remain. CMP is needed for global planarity.,flowA A46
+Why does a steam ambient lower the reflow temperature?,Water breaks Si-O-Si bonds in the glass network and lowers its viscosity.,flowA A46
+Why is the smoothness obtained in A46 directly useful here?,Even resist thickness gives even exposure and uniform contact size; sharp steps would give resist thinning and holes that do not open.,flowA A47
+Why is the reflowed BPSG an easier surface for resist than the as-deposited BPSG?,"Its slopes are gentle and corners rounded, so the resist thickness varies less, giving uniform exposure of the contact holes.",flowA A47
+Why is the contact mask dark field?,"Contacts are small isolated openings in a large protected area; drawing them as clear squares on chrome means only a few per cent of the mask is clear, which also reduces defects printing in the large area.",flowA A48
+Why are contact holes often exposed with a slightly higher dose than lines?,Small isolated holes receive less light intensity at the image centre; extra dose ensures they clear to the bottom.,flowA A48
+How can one detect a missing contact after development?,Optical or SEM inspection of test holes; electrically later by contact-chain resistance tests.,flowA A49
+A contact hole develops but is 0.2 µm smaller than drawn. What is the consequence?,Higher contact resistance and worse Al step coverage (deeper relative hole); it may also fail to open after etch: rework before etching.,flowA A49
+Why combine a wet and a dry etch instead of using only one?,Wet alone undercuts too much and makes holes too large; dry alone gives vertical walls with poor Al step coverage. The combination gives a controlled taper with a well-defined bottom size.,flowA A50
+The BPSG is 0.8 µm thick over source/drain but 0.5 µm over a gate (in another contact). What does this mean for the etch?,The shallow contacts are over-etched while the deep ones finish; the selectivity to Si and poly must handle the extra 0.3 µm equivalent etch time.,flowA A50
+Why is the HF dip done just before loading into the sputter tool?,Native oxide regrows on bare silicon in air within minutes to hours; even 1 to 2 nm adds a large contact resistance.,flowA A51
+Why is there no piranha clean after this resist strip?,"There is no metal yet, so piranha could be used; but HF in the cleans would widen the contact holes and attack BPSG, so a dilute, short pre-metal clean is preferred.",flowA A51
+Explain junction spiking.,At 400 to 450 °C silicon dissolves into aluminium and diffuses away along the grain boundaries; aluminium fills the voids in the silicon and forms spikes that can penetrate a shallow junction and short it to the well or substrate.,flowA A52
+Why does copper improve electromigration lifetime of Al lines?,Cu precipitates (Al2Cu) at grain boundaries and blocks the fast grain-boundary diffusion of Al atoms driven by the electron wind.,flowA A52
+Step coverage is 40 % in a contact. Line current gives 1×10⁵ A/cm² on the flat. Current density at the sidewall?,"About 1×10⁵/0.4 = 2.5×10⁵ A/cm²; electromigration lifetime (Black's equation, n ≈ 2) drops by about 6 ×.",flowA A52
+Why is aluminium a difficult surface for lithography?,"Its high reflectivity and grainy surface scatter light into the resist, causing notches and linewidth variation; an ARC absorbs the reflected light.",flowA A53
+What problem do the contact dimples create for this coating?,"Resist pools in the dimples (thicker) and is thinner over steps, so exposure and linewidth vary near contacts.",flowA A53
+Why must metal enclose the contact by a margin in the design rules?,"If the line edge falls inside the contact, the metal etch removes metal from the contact hole; the enclosure absorbs overlay and linewidth errors.",flowA A54
+Why does the metal mask have relaxed rules over the field compared with the poly mask?,"Metal pitch is larger and its width is not a device parameter; only spacing (shorts), enclosure of contacts, and width for current matter.",flowA A54
+Why can a basic developer harm the exposed aluminium?,"Al is amphoteric: its thin native oxide dissolves in strong base, and the metal then etches.",flowA A55
+What defect would a development residue between two metal lines cause after etch?,A bridge: the residue masks the Al etch and leaves metal connecting the lines (short).,flowA A55
+Why is BCl3 added to Cl2?,Native Al2O3 does not etch in Cl2; BCl3 reduces the oxide and also getters water vapour in the chamber.,flowA A56
+Why is aluminium not etched with fluorine?,AlF3 is not volatile; AlCl3 is volatile at process conditions.,flowA A56
+Why is the time between metal etch and resist strip limited?,Residual chlorine starts corroding the lines within minutes to hours in humid air.,flowA A56
+Name the resist strip method that is safe on aluminium and one that is not.,"Safe: O2 plasma ash with organic or amine-free solvent stripper. Not safe: piranha (H2SO4/H2O2) or SC-1 (NH4OH/H2O2), which etch Al.",flowA A57
+What does the forming-gas sinter do?,"Hydrogen diffuses to the Si/SiO2 interface and passivates dangling bonds (lower interface-trap density); the Al reacts slightly with the native oxide at the contact, lowering contact resistance.",flowA A57
+Why must every step after A52 stay below about 450 °C?,"Al and Si interdiffuse (spiking), Al forms hillocks, and the alloy can even approach the Al-Si eutectic at 577 °C.",flowA A58
+Why is USG rather than BPSG used as the first passivation layer?,"BPSG would need reflow at 850 to 950 °C, impossible over aluminium; its boron and phosphorus could also form acids with moisture and corrode Al.",flowA A58
+Why PECVD and not LPCVD nitride here?,"LPCVD nitride needs 700 to 800 °C, far above the 450 °C aluminium limit. PECVD uses plasma energy to react at 300 to 400 °C.",flowA A59
+Why two layers (USG + nitride) and not only nitride?,Nitride alone has high stress on the Al and can crack or cause Al voiding; the USG underlayer buffers the stress.,flowA A59
+Why is this step required even though it is missing from the lecture list?,"The passivation covers the whole wafer; the package wires must touch metal, so openings over the bond pads are physically necessary.",flowA A60
+Why do pads sit on field oxide (or on thick dielectric) and not on active area?,"The bonding force can crack the dielectric under the pad; on field oxide a crack only damages oxide, not transistors.",flowA A60
+Count the masks of Flow A including the pad mask.,"Active, N-well, poly, n+ select, p+ select, contact, metal, pad: 8.",flowA A60
+Why does a p+ substrate under p-epi improve latch-up immunity?,Latch-up needs a voltage drop of about 0.6 V across the substrate (or well) resistance to forward-bias a parasitic base-emitter junction. A low-resistivity substrate keeps that drop small for the same injected current.,flowB B1
+What is autodoping?,"Dopant evaporates from the heavily doped wafer (front edge, back side) into the gas and re-incorporates into the growing epi layer, raising its doping near the interface. A backside oxide seal and low-pressure growth reduce it.",flowB B1
+"Why grow at 1000 to 1150 °C, and why do later generations lower this?","High temperature gives clean, defect-free growth from chlorosilanes. Later processes use lower temperatures (and silane or SiGe chemistries) to limit dopant diffusion and wafer slip.",flowB B1
+Why strip and regrow these films instead of reusing them for STI?,"After two implants and two resist strips, the films are damaged and contaminated. STI needs a high-quality nitride CMP stop of well-defined thickness.",flowB B1a
+"Why is nitride, not oxide alone, used here?","Nitride resists the HF and resist-strip steps of two lithography loops and is a uniform screen; an oxide alone would be thinned by every clean, changing the implant depth.",flowB B1a
+Phosphorus at 400 keV has a range of about 0.5 µm in Si and about 1 µm in resist. What resist thickness is safe?,"With ΔRp of about 0.15 to 0.2 µm in resist, Rp + 6 ΔRp ≈ 2 µm; about 2.0 to 2.5 µm resist.",flowB B2
+Why is the N-well window placed with its edge under the future STI?,"A well edge under an active area would create a junction inside the transistor region; under STI, overlay errors and lateral diffusion are harmless.",flowB B2
+"What is a retrograde well, and why is it preferred?","A well whose doping peaks deep below the surface. It suppresses latch-up and punch-through where the depletion regions meet deep in the silicon while keeping the channel region lightly doped, and it needs almost no drive-in (low thermal budget).",flowB B3
+Why does a high-energy implant reduce the need for a long drive-in?,The ions are already placed at the required depth; only a short anneal to remove damage and activate is needed.,flowB B3
+Some flows save Mask 2 by a self-aligned twin-well process. How?,"After the N-well implant, a thick oxide is grown on the N-well region only (the nitride masks the rest); the oxide then blocks the P-well implant. The step height left behind is a drawback.",flowB B4
+What is the drawback of the complementary masks for Mask 1 and Mask 2?,Two lithography loops and two reticles; any overlay error between them creates an overlap (counter-doped) or a gap (low-doped) band at the well boundary.,flowB B4
+Why is the boron energy lower than the phosphorus energy for a similar depth?,"Boron is lighter (11 versus 31 amu), so at the same energy it travels farther; less energy is needed for the same projected range.",flowB B5
+Why does the P-well dose need to exceed the P-epi doping by a large factor?,"It must set the NMOS body doping (VT, punch-through) independently of the lightly doped epi, typically 10 to 100 × the epi concentration.",flowB B5
+Name two reasons why the well anneal is done before STI.,"The trench and its oxide fill would be stressed by a long high-temperature step (defects at trench corners), and the well profiles should be final before the VT and LDD implants.",flowB B6
+A retrograde well needs much less drive-in than a conventional well. Why?,"Its doping is placed at depth by high-energy implants; the anneal only activates and repairs damage, so little diffusion is wanted.",flowB B6
+Why must the nitride be thicker for STI than the nitride used as an implant screen in B1a?,"CMP removes some nitride while clearing the oxide (finite selectivity), and the nitride thickness defines how high the STI oxide stands above silicon after the strip.",flowB B7
+What determines the nitride thickness for STI?,It must survive CMP over-polish (finite selectivity) and set the final STI step height above silicon after the nitride and pad strips.,flowB B7
+Compare the minimum isolation width possible with STI and with LOCOS.,"LOCOS loses about the bird's-beak length on each side, so the isolation pitch cannot shrink much below about 1 µm. STI walls are near vertical, so isolation width equals the drawn width (down to about 0.2 µm and below).",flowB B8
+Why is BARC important on this layer?,"The nitride reflects strongly; without BARC, standing waves and swing-curve effects change the active-area CD.",flowB B8
+Why is a tapered trench preferred over a perfectly vertical one?,Deposited oxide fills a tapered trench without overhang or void; a vertical or re-entrant trench closes at the top first and traps a void.,flowB B9
+What is the corner parasitic transistor in STI?,"At a sharp top corner the gate field is concentrated, and the gate oxide may be thinner, so the corner turns on at a lower VT than the flat channel. It adds a hump to the subthreshold curve.",flowB B9
+Why does a high-temperature liner oxidation round the corners better than a low-temperature one?,Above about 950 to 1000 °C SiO2 relaxes stress by viscous flow; at lower temperature the stress at convex corners slows oxidation there and the corner stays sharp.,flowB B9a
+"Why is the liner grown before, not after, the HDP fill?","Oxidant would have to diffuse through the thick fill to reach the trench walls, oxidizing slowly and stressing the structure; before filling the walls are directly exposed.",flowB B9a
+Why does simultaneous sputtering improve gap fill?,"Sputter yield is highest at about 45° incidence, so the overhanging corners at the trench top are removed as fast as they grow; the opening stays open until the bottom has filled.",flowB B10
+Why densify the fill oxide?,"As-deposited CVD oxide has a higher wet-etch rate; densification makes it etch like thermal oxide, so later HF steps do not recess the STI too much.",flowB B10
+"State Preston's equation and use it: Kp = 1×10⁻¹³ Pa⁻¹, P = 30 kPa, v = 1 m/s. Removal rate?",RR = 1×10⁻¹³ × 3×10⁴ × 1 = 3×10⁻⁹ m/s = 3 nm/s = 180 nm/min.,flowB B11
+Explain dishing and erosion.,Dishing: the soft oxide in a wide trench is polished below the surrounding nitride because the pad bends into wide areas. Erosion: in dense arrays the nitride itself thins because pressure concentrates on the narrow nitride islands.,flowB B11
+Why was STI impossible before CMP became available?,Without global planarization the overfill oxide could not be removed evenly over trenches of all widths; etchback alone leaves large thickness differences.,flowB B11
+Why should the STI top end slightly above the silicon after this step?,"Every later HF clean (sacrificial oxide, screen oxide, pre-gate clean) recesses the STI oxide. Starting above the silicon leaves margin so that the final STI is flush, not recessed (no divot).",flowB B12
+What sets the initial step height?,"Nitride thickness minus nitride loss in CMP, minus oxide lost in the strip steps.",flowB B12
+A boron VT implant of 5×10¹¹ cm⁻² (fully inside the depletion region) with tox = 5 nm. Estimate ΔVT.,Cox = 3.9 × 8.85×10⁻¹⁴ / 5×10⁻⁷ = 6.9×10⁻⁷ F/cm²; ΔVT = qQ/Cox = 1.6×10⁻¹⁹ × 5×10¹¹ / 6.9×10⁻⁷ ≈ +0.12 V.,flowB B13
+"Does a boron implant into an NMOS channel raise or lower VT, and why?","Raise. Extra acceptors add negative depletion charge that the gate must balance before inversion, so more gate voltage is needed.",flowB B13
+Does a phosphorus implant into an NMOS channel raise or lower VT?,"Lower, because donors compensate the acceptors; at high dose it can make a depletion-mode (normally on) NMOS.",flowB B13
+A shallow boron implant into the PMOS channel: does |VT| increase or decrease?,"Decrease. Acceptors compensate the N-well donors at the surface, so less negative gate voltage is needed for inversion (VT moves toward zero).",flowB B14
+Why does an n+ poly gate give a large negative VT on an N-well?,"The work-function difference φms between n+ poly and n-type silicon is small (close to zero) and the depletion charge in an n-type body is positive, so VT = VFB − 2φF − Qd/Cox becomes strongly negative. Replacing the n+ gate by a p+ gate raises φms by about 1.1 V and moves VT about 1 V toward zero.",flowB B14
+What is a buried-channel transistor?,The channel forms slightly below the surface in the thin p-type layer created by the counter-doping implant. It has higher mobility but poorer gate control and more short-channel effects.,flowB B14
+Why nitrided gate oxide in the late 1990s?,Nitrogen at the interface blocks boron diffusion from p+ poly gates into the channel and improves hot-carrier resistance.,flowB B15
+"Gate oxide 4 nm, gate area 0.25 × 10 µm. Gate capacitance?",Cox = 3.9 × 8.85×10⁻¹² / 4×10⁻⁹ = 8.6×10⁻³ F/m²; area 2.5×10⁻¹² m²; C ≈ 2.2×10⁻¹⁴ F = 22 fF.,flowB B15
+Why do chemically amplified resists need a post-exposure bake?,"Exposure releases a photo-acid; during PEB each acid molecule catalyses many deprotection reactions, which makes the resist soluble. Without PEB the image does not form.",flowB B16
+What is OPC and why is it used on this mask?,"Optical proximity correction: the reticle shapes are biased and decorated (serifs, hammerheads) so that dense and isolated gates and line ends print at the designed size.",flowB B16
+"Gate oxide 4 nm, poly 250 nm, 30 % over-etch. What selectivity is needed to lose at most 2 nm of oxide?","Over-etch removes the equivalent of 75 nm of poly; 75/2 ≈ 38; with margin, selectivity above about 50 to 100.",flowB B17
+"Why is the poly etch done in several steps (breakthrough, main etch, over-etch)?",Breakthrough removes native oxide; the main etch is fast with endpoint; the over-etch uses a highly selective chemistry to clear residues without punching the thin gate oxide.,flowB B17
+Why is this mask reused in B23?,The N+ source/drain implant needs exactly the same open region (all NMOS active areas plus N-well taps in a full layout); see B23.,flowB B18
+Does this mask need tight overlay?,"No; the implant window edge lands on STI, and the gate defines the LDD edge, so overlay of a few hundred nm is acceptable.",flowB B18
+What is hot-carrier degradation?,Electrons accelerated by the high lateral field near the drain gain enough energy to cross the Si/SiO2 barrier (about 3.1 eV) or create interface traps. Trapped charge shifts VT and lowers mobility over time.,flowB B19
+Why is LDD less critical for PMOS?,"Holes have a lower impact-ionization rate and a higher barrier to the oxide (about 4.8 eV), so PMOS hot-carrier degradation is smaller.",flowB B19
+"If PMOS hot-carrier effects are small, why is a PMOS LDD still implanted?","To control short-channel effects with a shallow extension next to the gate and to keep the deep p+ junction away from the channel, so the structure of both devices stays symmetric with the spacer.",flowB B20
+Which region does the resist protect in this loop?,"The NMOS (P-well) region, so the BF2 LDD does not counter-dope the NMOS n- LDD.",flowB B20
+Why use BF2+ instead of B+ for shallow p-type junctions?,"For a given implanter energy, the boron atom gets only 22 % of the energy, giving a much shallower profile; the heavy molecule also amorphizes the surface, reducing channeling.",flowB B21
+Why is a PMOS LDD shallower than the deep p+ S/D?,"It must keep the junction near the gate shallow to control short-channel effects, while the deep S/D far from the gate gives low resistance and room for silicide.",flowB B21
+Why does a blanket anisotropic etch leave material only on sidewalls?,"Directional ions remove material vertically at the same rate everywhere. Next to a step, the film measured vertically is as thick as the step height plus the film, so after removing one film thickness, material remains beside the step.",flowB B22
+"Gate height 250 nm, oxide deposited 150 nm. Approximate spacer width at the bottom?","About equal to the deposited thickness, ≈ 150 nm (slightly less with over-etch).",flowB B22
+Why can the NLDD mask be reused for the N+ S/D implant?,"Both implants go into the same NMOS regions and are blocked from the same PMOS regions. The spacers, not the resist, set the different lateral positions.",flowB B23
+Count the masks of Flow B if separate N+ and P+ select reticles were used instead of reusing Mask 7.,19.,flowB B23
+Why RTA instead of a furnace anneal here?,"It activates dopants at high temperature for seconds, giving high activation with little diffusion, so junctions stay shallow.",flowB B24
+What is transient enhanced diffusion (TED)?,"Implant damage releases excess silicon interstitials during the first seconds of anneal; boron diffuses with interstitials, so its diffusivity is temporarily enhanced by orders of magnitude.",flowB B24
+Why two anneals instead of one high-temperature anneal?,"A single high-temperature anneal would let silicon diffuse along the spacer and form silicide there (bridging). The low-temperature first anneal forms silicide only on silicon; after the unreacted Ti is stripped, the second anneal can be hot safely.",flowB B25
+Ti 30 nm reacts fully. How much silicon is consumed and how thick is the TiSi2?,Si consumed ≈ 2.27 × 30 = 68 nm; TiSi2 ≈ 2.5 × 30 = 75 nm. The S/D junction must be deeper than about 70 nm plus margin.,flowB B25
+Sheet resistance of 75 nm C54 TiSi2 with ρ = 15 µΩ·cm?,Rs = 15×10⁻⁶ / 7.5×10⁻⁶ = 2 Ω/sq.,flowB B25
+"Why the name ""salicide""?","Self-aligned silicide: the silicide forms only where metal meets silicon, so no mask is needed; the spacers and STI define the pattern.",flowB B25
+Why must the reflow budget be lower here than in Flow A?,"TiSi2 degrades (agglomerates) above about 900 °C for long times, and shallow junctions must not move.",flowB B26
+What role does the nitride play in the contact etch?,"The oxide etch stops on it everywhere, even where the BPSG is thick or thin, and a short, separate nitride etch then opens all contacts evenly without over-etching the silicide.",flowB B26
+What does the nitride etch stop allow in the layout?,"""Borderless"" contacts: a contact may overlap the STI edge or the spacer, because the etch stops on nitride and does not dig into STI oxide beside the junction.",flowB B27
+Why is the contact mask among the critical layers?,"Contact size and overlay to the gate are tight: misalignment shorts contact to gate or lands it on STI, and small holes need precise dose and focus.",flowB B27
+"Why do tall narrow contacts suffer from ""etch stop""?",Fluorocarbon polymer deposits faster than ions can clear it at the bottom of a deep hole; the etch stalls before reaching the stop layer.,flowB B28
+How does the nitride etch-stop layer make contact depth differences harmless?,Holes over thick BPSG and over thin BPSG all stop on nitride; the short nitride etch then opens them all evenly.,flowB B28
+Why must the hole be lined with TiN before W CVD?,"WF6 reacts violently with Ti and with Si (Ti fluoride formation, ""volcanoes"", silicon encroachment); TiN blocks it and gives a nucleation surface for W.",flowB B29
+A 0.35 µm hole is to be filled by conformal W. Minimum W thickness on the flat?,Half the hole width after the liner: about (0.35 − 2 × 0.05)/2 ≈ 0.13 µm; in practice 0.3 to 0.5 µm is deposited to ensure full closure.,flowB B29
+Why tungsten and not copper for contacts in this era?,"Cu diffuses into silicon and kills devices; W is stable on TiN/TiSi2, fills conformally by CVD, and its higher resistivity matters little in short plugs.",flowB B29
+"Why does Al-Cu here contain no Si, unlike Flow A?","Silicon was added to stop Al from dissolving Si at contacts (spiking). With W plugs and TiN barriers, aluminium never touches silicon.",flowB B30
+Why is the ARC TiN instead of an organic coating?,"It stays in the final stack as part of the conductor, survives the metal etch, and serves as via-etch stop; no extra strip is needed.",flowB B30
+Why must every plug be fully covered by metal (enclosure)?,Uncovered parts of the plug are exposed to the metal etch and later to the IMD process; contact resistance and reliability degrade.,flowB B31
+Why is a TiN ARC under the resist needed on this layer?,Al-Cu reflects about 90 % of UV; TiN absorbs it and prevents reflective notching and CD variation over steps.,flowB B31
+Name a resist strip method that is safe on Al-Cu and one that is not.,"Safe: O2 (or H2O/O2) plasma ash followed by an organic, Al-compatible stripper. Not safe: piranha or SC-1, which dissolve Al.",flowB B32
+Why is a post-etch passivation needed after Cl2/BCl3 metal etch?,Chlorine residues in the resist and sidewall polymer react with moisture to form HCl that corrodes Al-Cu; a CF4/O2 or H2O plasma replaces Cl with F or oxide.,flowB B32
+Explain why a single conformal PECVD deposition leaves a void between close lines.,"PECVD deposits faster at the top corners (larger solid angle of incoming species), forming overhangs that meet before the gap bottom is filled.",flowB B33
+How does the sputter etch help?,"Ar ions sputter fastest at about 45° facets, so the overhang corners are cut back, widening the gap opening for the second deposition.",flowB B33
+Why PE-TEOS instead of thermal oxide or BPSG reflow here?,Aluminium limits the temperature to about 450 °C; PECVD works at 350 to 400 °C. Reflow is impossible at that temperature.,flowB B33
+"What is an unlanded via, and what happens if it is etched too long?","A via partly beside the line below. The etch continues into the IMD beside the line, making a deep narrow slot that W may not fill and that reduces spacing to neighbours.",flowB B34
+Which layer does the Via 1 mask align to?,"Metal 1 (the lines the vias must land on), using alignment marks printed on the Metal 1 layer.",flowB B34
+Why is a fluorine etch through the TiN into Al harmful?,"AlF3 forms on the exposed Al; it is non-volatile and insulating, giving high via resistance.",flowB B35
+Why does the via etch stop on the TiN ARC?,The fluorocarbon oxide etch has good selectivity to TiN; stopping there protects the Al from fluorination (AlF3) and keeps via resistance low.,flowB B35
+What is specific about W CMP on a via level compared with the contact level?,"The layer below is now Al (soft, temperature-sensitive) instead of silicide; the plug sits on TiN ARC, and over-polishing erodes the PE-TEOS IMD.",flowB B36
+Why is the W liner (Ti/TiN) still needed when the via lands on TiN ARC?,Ti/TiN on the via sidewalls is the glue and the nucleation surface for W CVD; W does not nucleate well on oxide.,flowB B36
+Why do adjacent metal levels usually route in perpendicular directions?,It minimizes overlap capacitance between levels and makes routing grids regular.,flowB B37
+What is different about Metal 2 lithography compared with Metal 1?,Little: the surface is equally flat thanks to IMD CMP; that flatness is exactly why CMP was introduced.,flowB B37
+Metal etch stops on oxide. Why can over-etch still be a problem at upper levels?,"Over-etch recesses the IMD between lines and exposes W plug tops that are not covered (misaligned), increasing topography for the next IMD fill.",flowB B38
+Why must the Metal 2 etch avoid attacking the W plugs in Via 1?,"Uncovered plug tops would be exposed to the etch and to the IMD process, raising via resistance; enclosure rules keep plugs covered by metal.",flowB B38
+What is stress migration (stress voiding)?,Tensile stress in confined Al lines (from thermal-expansion mismatch with the oxide) drives vacancy diffusion; voids form at grain boundaries even without current.,flowB B39
+How many CMP steps has Flow B used so far after this one?,"STI (B11), W contact (B29), IMD1 (B33), W Via 1 (B36), IMD2 (B39): five.",flowB B39
+Stacked vias (Via 2 directly above Via 1) are drawn here. Why were they often forbidden in Al/W processes?,The W plug top may be recessed or dished after CMP; landing another via exactly on it gives poor contact and stress concentration. Design rules often required an offset.,flowB B40
+Why do upper-level vias often use the same size as Via 1 in this flow?,Same W plug process and design rules; only the top via (Via 3) is enlarged for Al fill.,flowB B40
+Why do via resistance test chains (thousands of vias in series) matter?,One bad via in millions opens a circuit; the chain measures the average and detects rare failures statistically.,flowB B41
+What causes via-to-via resistance variation in a chain test?,"Residues at the via bottom, varying via size, incomplete TiN removal, voids in W plugs, or AlF3 formation.",flowB B41
+"Resistance of one W plug: diameter 0.4 µm, height 0.8 µm, ρ(W) = 10 µΩ·cm. Estimate.",R = ρL/A = 10×10⁻⁸ Ω·m × 0.8×10⁻⁶ / (π × (0.2×10⁻⁶)²) ≈ 0.64 Ω (liner adds more).,flowB B42
+Why is the Metal 3 stack the same as Metal 1 and Metal 2?,Same function and process modules; reuse of qualified recipes reduces cost and risk.,flowB B42
+Why do upper metal levels often have wider lines and pitch?,"They carry longer global signals, clocks, and power; wider, thicker lines have lower resistance and RC delay over long distances.",flowB B43
+Why can upper metal masks use older exposure tools?,"Larger pitch and relaxed CD requirements allow i-line or older DUV tools (mix-and-match lithography), saving cost.",flowB B43
+Why is the anneal limited to about 450 °C?,Al-Cu forms hillocks and the Al/TiN/W stack degrades above it; at about 577 °C Al-Si eutectic melting would occur if Al met Si.,flowB B44
+Why is the anneal done after Metal 3 rather than only at the end?,It relaxes stress and lowers via resistance step by step; one anneal at the end may also be used. Fabs choose based on hillock and stress-void data.,flowB B44
+"IMD 1 µm, k = 4.0, two 1 mm long lines 0.5 µm apart, 0.5 µm thick. Estimate the coupling capacitance.",C ≈ ε·A/d = 4 × 8.85×10⁻¹² × (0.5×10⁻⁶ × 1×10⁻³) / 0.5×10⁻⁶ ≈ 35 fF (parallel-plate estimate; fringing adds more).,flowB B45
+Why is the IMD3 surface critical even though Metal 4 is the last level?,Metal 4 lithography and the Al via fill still need a flat surface; topography would also concentrate stress in the passivation.,flowB B45
+Why are top-level vias drawn larger?,"The top metal is thicker and carries more current; a larger, lower-aspect-ratio via can be filled directly with Al (B48).",flowB B46
+Why is the Via 3 window larger than Via 1?,To give a low aspect ratio that sputtered or hot Al can fill directly (B48).,flowB B46
+Via 3 is 0.8 µm wide and 0.8 µm deep. Aspect ratio?,"1.0, compared with about 2 for a 0.4 µm Via 1 in 0.8 µm IMD.",flowB B47
+Why is the via etch followed by a degas before metal deposition?,Moisture absorbed by the oxide during cleans outgasses during PVD and degrades adhesion and fill; a degas bake drives it out first.,flowB B47
+Give two reasons why Al fill is acceptable for Via 3 but not for Via 1.,"Via 3 has a low aspect ratio (larger size), so sputtered Al can fill it; and the dimple on top does not matter because no fine lithography level follows.",flowB B48
+"What is ""Al reflow"" (hot Al) filling?","Al is deposited cold to form a continuous seed, then hot (about 400 to 500 °C) so that surface diffusion pulls Al into the via.",flowB B48
+Why is the top metal used for power distribution?,"It is the thickest and widest level, with the lowest resistance, so IR drop and electromigration are smallest there.",flowB B49
+Why can the Metal 4 resist be thicker than the lower metal resists?,"The top metal is thick and its lines are wide; thicker resist survives the long Al etch, and resolution is not critical.",flowB B49
+"A line 1 µm thick, 2 µm wide carries 2 mA. Current density?","J = 2×10⁻³ / (2×10⁻⁴ cm × 1×10⁻⁴ cm) = 1×10⁵ A/cm², around the usual Al-Cu design limit (about 10⁵ to 10⁶ A/cm² depending on temperature and rules).",flowB B50
+Why is the top metal etch longer than Metal 1?,The Al-Cu is thicker (0.8 to 1.2 µm) and wide spaces must be fully cleared to avoid residues and shorts.,flowB B50
+Why can PECVD nitride be used here but LPCVD nitride cannot?,LPCVD needs 700 to 800 °C; aluminium and the lower levels allow only about 400 to 450 °C.,flowB B51
+Why is the nitride the top layer and not the oxide?,Nitride blocks moisture and sodium and is hard; an oxide top would let water reach the Al and the devices.,flowB B51
+Total masks of Flow B?,18 (with Mask 7 reused once for the N+ S/D implant).,flowB B52
+Why is the bond pad opening smaller than the pad metal?,The passivation must overlap the pad edge to seal it and protect the metal edges from moisture and corrosion.,flowB B52
+Why must the TiN ARC be removed from the pad?,"Gold wire bonds to aluminium, not to TiN; leaving TiN gives weak bonds.",flowB B53
+How is the end of the pad etch detected?,"Optical emission endpoint (for example the drop of N or CN emission when the nitride clears, then of SiFx when the oxide clears).",flowB B53
+List the three biggest differences from Flow A and the reason for each.,"STI replaced LOCOS (no bird's beak, flat surface for sub-0.5 µm); salicide added (lower S/D and gate resistance); W plugs + CMP with 4 metal levels (fill small contacts, planarize for DUV focus, more wiring).",flowB B54
+Why did Flow C replace Al-Cu and USG by Cu and low-k?,Interconnect RC delay began to dominate gate delay below about 0.25 µm; Cu has about 40 % lower resistivity than Al-Cu and low-k reduces capacitance.,flowB B54
+A die has 10⁷ vias with failure probability 10⁻⁹ each. Yield loss from vias?,"Expected failures = 10⁷ × 10⁻⁹ = 0.01, so yield ≈ e⁻⁰·⁰¹ ≈ 99 %.",flowB B54
+Why do 300 mm wafers use a notch instead of a flat?,A flat wastes area and makes the wafer asymmetric for thermal processing; a small notch gives the orientation with minimal area loss.,flowC C1
+Name two ways to make SOI wafers.,"SIMOX (oxygen implantation and anneal, this flow) and wafer bonding with layer transfer, for example Smart Cut (hydrogen implant, bond, split). Bonded SOI became the dominant commercial method after about 2000.",flowC C1
+Why must the wafer be heated during the oxygen implant?,"At room temperature such a high dose would amorphize the top silicon, which could not regrow as a perfect single crystal. At 500 to 650 °C damage anneals dynamically and the top layer stays crystalline.",flowC C2
+Dose 1.8×10¹⁸ cm⁻²; SiO2 contains 4.4×10²² O atoms/cm³ (2.2×10²² molecules × 2). What BOX thickness results if all oxygen forms SiO2?,t = 1.8×10¹⁸ / 4.4×10²² = 4.1×10⁻⁵ cm ≈ 0.41 µm.,flowC C2
+Compare this implant with a normal source/drain implant.,"S/D: about 10¹⁵ cm⁻², seconds per wafer, room temperature. SIMOX: about 10¹⁸ cm⁻², about 1000 × more ions, hours, hot wafer, special implanter.",flowC C2
+Why is 1300 °C needed?,"Oxygen must diffuse and precipitate into a continuous layer, small precipitates must dissolve (Ostwald ripening), and the interfaces must become sharp; below about 1250 °C precipitates in the top Si remain.",flowC C3
+Give three device advantages of SOI.,"Lower junction capacitance (S/D sit on oxide), no latch-up (no PNPN path to the substrate), lower leakage and better radiation hardness; also no well-to-well isolation problems.",flowC C3
+Give two disadvantages.,"Floating-body effects in partially depleted SOI (kink, history effect), self-heating (BOX thermal conductivity about 1.4 W/m·K versus about 150 W/m·K for Si), and higher wafer cost.",flowC C3
+Why must the last step before epi be oxide-free?,Epitaxy needs direct contact between the growing film and the crystalline Si lattice; even 1 nm of oxide makes the film polycrystalline.,flowC C4
+What is an in-situ H2 bake and why is it used before epi?,"A short anneal in hydrogen in the epi reactor (about 900 to 1100 °C) that removes the last native oxide and adsorbed carbon, so the epi starts on a perfectly clean crystal.",flowC C4
+What is the difference between partially depleted (PD) and fully depleted (FD) SOI?,"In PD-SOI the silicon film is thicker than the maximum depletion width, so a neutral floating body remains. In FD-SOI the film is so thin (typically below about 20 to 30 nm at these nodes) that it is fully depleted under the gate, which removes floating-body effects but needs extremely uniform film thickness.",flowC C5
+Why must epi on SIMOX be grown at a moderate temperature?,High temperature can make oxygen and defects from the BOX region move and roughen the top-Si/BOX interface; lower temperatures also limit dopant redistribution.,flowC C5
+Why do cleans matter more for SOI than for bulk wafers?,"The device layer is only tens to a few hundred nm thick; each clean and each oxidation removes silicon, so the cumulative loss changes transistor behaviour.",flowC C6
+"Which contaminant does SC-2 target, and why is it important before oxidation?","Metal ions (Fe, Cu, Ni, Na); they would be incorporated into the oxide or diffuse into silicon during the furnace step.",flowC C6
+How much SOI silicon does a 15 nm oxide consume?,0.44 × 15 ≈ 6.6 nm.,flowC C7
+Why is a screen oxide used even for the alignment-mark lithography?,"Resist should not touch bare silicon (organic contamination), and the oxide serves as a hard mask and etch stop for the mark etch.",flowC C7
+What is T-topping?,"Bases in the air (for example ammonia, NMP) neutralize the photo-acid near the resist surface, so the top stays insoluble and the developed line gets a ""T"" shaped cap.",flowC C8
+Why are track and scanner linked (in-line) for chemically amplified resists?,"The time between coat, exposure, and PEB must be short and constant; in-line processing avoids airborne amine contamination and delay effects.",flowC C8
+Why do zero-layer marks improve overlay compared with marks made by the active-area mask?,"They are etched into silicon with optimal depth and contrast and stay unchanged by STI CMP; all layers align to one common reference, avoiding accumulated alignment errors.",flowC C9
+What would happen to the marks if they were printed with the STI layer instead?,"STI etch, oxide fill, and CMP would partly fill and flatten them, reducing contrast and causing alignment errors on all later layers.",flowC C9
+What is the difference between a stepper and a scanner?,"A stepper exposes the whole field at once; a scanner exposes a slit and moves reticle and wafer synchronously, so the lens only needs a narrow field of high quality and the field can be larger.",flowC C10
+Why does the zero layer not need the newest scanner?,The marks are large and only their placement matters; any scanner with good overlay can print them.,flowC C10
+Why is the delay between exposure and PEB controlled?,"The photo-acid can diffuse and react with airborne bases during the delay, which changes the image (linewidth drift, T-topping).",flowC C11
+What does PEB do in a chemically amplified resist?,It provides heat for the photo-acid to catalyse deprotection of the polymer; without PEB the exposed resist would not dissolve.,flowC C11
+Why does mark depth matter optically?,"Alignment sensors detect diffraction or interference from the mark; the signal depends on the phase difference 2·n·d/λ between mark top and bottom, which is optimal for certain depths.",flowC C12
+Why is the screen oxide etched before the silicon?,The silicon etch chemistry (Cl2/HBr) etches oxide slowly; the oxide in the openings must be cleared first or the Si etch would not start evenly.,flowC C12
+Why can the full wet clean (piranha) still be used here but not in the Cu back end?,Piranha oxidizes and dissolves copper; in the front end only Si and dielectrics are exposed.,flowC C13
+Why is a wet clean added after the ash here?,Ash leaves inorganic residues and etch polymer in the mark recesses; SC-1 or piranha removes them before the furnace steps.,flowC C13
+Does the HF strip affect the marks?,"No; HF etches oxide, not silicon, so the mark depth in silicon is preserved.",flowC C14
+Why strip the screen oxide instead of reusing it as pad oxide?,"It has been through resist, etch, and strip steps and may contain damage and contamination; a fresh pad oxide has controlled thickness and quality.",flowC C14
+Why is a clean scheduled before every furnace step?,"High temperature drives metallic contamination into the silicon or oxide, where it becomes permanent.",flowC C15
+How do cleans before oxidation affect gate-oxide quality later?,Metal and organic contamination left now can be trapped at interfaces and diffuse; each clean keeps the starting surface defect-free.,flowC C15
+Why is the pad oxide thinner in Flow C than in Flow A?,"No LOCOS: no bird's beak to limit, but stress still needs a buffer; a thin oxide keeps silicon loss and lateral undercut small.",flowC C16
+Why is a thin pad oxide preferred on SOI?,"Each nanometre of oxide consumes 0.44 nm of the thin silicon film, and lateral oxidation under the nitride is smaller with a thin pad.",flowC C16
+Name the two jobs of this nitride.,Hard mask for the trench etch (C24) and polish stop for the oxide CMP (C28).,flowC C17
+Why is LPCVD used for this nitride rather than PECVD?,"LPCVD nitride is denser, more uniform, and nearly hydrogen-free, so its CMP and etch behaviour is stable; temperature is not yet a limit in the front end.",flowC C17
+What does a BARC do?,"It absorbs light that passes the resist so that little is reflected back from the substrate, suppressing standing waves and reflective notching.",flowC C18
+Why is a BARC especially needed over nitride?,Nitride on silicon gives high reflectivity and strong standing waves; BARC absorbs the reflected light to keep the STI CD uniform.,flowC C18
+Why is the mark area covered (active) on this mask?,"If it were a trench region, the STI etch and CMP would destroy the marks.",flowC C19
+"Which marks does Mask 1 align to, and what is the benefit?","The Mask 0 zero-layer marks; all critical layers then share one reference, avoiding error accumulation through a chain of alignments.",flowC C19
+What is OPC?,"Optical proximity correction: the reticle pattern is pre-distorted (serifs, biases) so that the printed shape matches the design despite diffraction.",flowC C20
+What limits the minimum active-island spacing printed here?,Resolution and CD control of the scanner and the STI fill capability (narrow trenches must still be voidlessly filled).,flowC C20
+Which two measurements decide rework after development?,Critical dimension (CD-SEM) and overlay (box-in-box or grating targets).,flowC C21
+Why is overlay measured after development and not after etch?,After development the wafer can still be reworked; after etch the pattern is permanent.,flowC C21
+Why separate the nitride etch from the Si etch?,Different chemistry and endpoint; and here the resist is removed between them (C23) so that the silicon etch uses only the nitride hard mask.,flowC C22
+What is the endpoint signal for the nitride/pad-oxide etch?,Optical emission of etch products (for example CN or SiF) dropping when silicon is reached.,flowC C22
+Give one advantage and one disadvantage of a hard-mask silicon etch.,"Advantage: no resist polymer, better profile and CD control. Disadvantage: the nitride CD after etch must already be on target; no resist to trim.",flowC C23
+What happens to resist-free hard-mask etch selectivity compared with resist masks?,"Selectivity is usually higher and profiles cleaner, because no resist-derived carbon polymer changes the plasma chemistry.",flowC C23
+Why is a trench depth endpoint easier in SOI than in bulk?,"The etch reaches the BOX and stops there, so trench depth equals the film thickness; in bulk it is a timed etch.",flowC C24
+Why is there no well-to-well latch-up path in SOI?,The islands are fully surrounded by oxide; no PNPN path through the substrate exists.,flowC C24
+Why must etch polymer be removed before oxidation?,"Carbon and fluorine in the residue would be built into the liner oxide, giving interface traps and leakage.",flowC C25
+"Why is dilute HF used in this clean, and what is the risk?",It removes damaged native oxide and fluorocarbon residue from the trench walls; it also undercuts the pad oxide beneath the nitride edge.,flowC C25
+"Why is the liner called a ""barrier"" oxide in this flow?",It separates the island edge from the CVD fill and blocks contaminants and charge in the fill oxide from reaching the device edge.,flowC C26
+Why must the liner be thin in SOI?,Thick oxidation consumes silicon at the island edges and oxidant creeping along the BOX lifts and bends the thin film.,flowC C26
+Why is HDP-CVD preferred over PECVD for STI fill?,"PECVD forms overhangs and voids; HDP combines deposition with sputtering, keeping the trench open until it fills from the bottom.",flowC C27
+Why is a densification anneal done after HDP deposition?,"It makes the fill oxide etch like thermal oxide, so later HF cleans recess the STI less (fewer divots).",flowC C27
+Why do high-selectivity ceria slurries reduce pattern dependence?,"Once the nitride is exposed, polishing practically stops there, so dense and sparse regions both end at the nitride level.",flowC C28
+What happens if CMP stops too early (oxide residue on nitride)?,The hot phosphoric acid cannot reach the nitride under the residue; nitride remains and blocks later oxidation and implants in that area.,flowC C28
+Why can hot phosphoric acid strip nitride without removing the STI?,Its etch rate for nitride is roughly 40 × higher than for oxide at about 160 °C.,flowC C29a
+Why is a short HF dip used before the hot phosphoric acid?,A thin oxidized skin on the nitride (from CMP and cleans) etches very slowly in H3PO4; HF removes it so the strip starts uniformly.,flowC C29a
+How do divots affect SOI transistors?,"The gate wraps around the exposed island corner, which turns on earlier (corner device) and degrades the subthreshold slope.",flowC C29b
+How does the STI step height change in this step?,"HF removes the pad oxide and also thins the STI top, so the STI height above silicon decreases by about the pad-oxide thickness plus over-etch.",flowC C29b
+Estimate Si loss from 10 SC-1 cleans at 0.3 nm each.,"About 3 nm, significant compared with a 50 nm SOI film.",flowC C30
+Why is this clean done just before a thermal step?,Any contamination present during oxidation is incorporated permanently into the oxide or silicon.,flowC C30
+This oxide has two jobs. Name them.,"Remove the damaged surface (it is stripped later, C46) and act as implant screen against channeling and contamination.",flowC C31
+How much silicon does a 15 nm sacrificial oxide consume?,About 0.44 × 15 = 6.6 nm.,flowC C31
+Why are wells much shallower in SOI than in bulk?,The silicon film is only tens to a few hundred nm thick; the well only needs to dope that film.,flowC C32
+Can the resist for this well implant be thinner than in Flow B? Why?,"Yes; SOI wells only need low-energy implants into a thin film, so the ions are stopped by a thinner resist.",flowC C32
+"In SOI, do N-well and P-well need spacing rules for isolation like in bulk?","Much less: islands are already isolated by STI and BOX, so the well boundary only needs to fall on STI.",flowC C33
+Why does Mask 2 cover the scribe lane?,"The scribe area (with the alignment marks) does not need well doping, and implanting it serves no purpose; the mask simply opens only the PMOS islands.",flowC C33
+Could an older i-line tool expose this layer?,"Yes; implant masks are non-critical, and fabs use cheaper tools (mix-and-match lithography).",flowC C34
+Why is a well layer exposed with relaxed dose and focus control?,Its window edges lie on STI; small CD errors do not affect any device.,flowC C34
+Why is inspection less strict here than after the STI mask?,The window size is not critical; only full clearing and placement on STI matter.,flowC C35
+What is checked after development of an implant layer?,Full clearing of the window and coarse overlay; a missing window or residue would cause a wrong well.,flowC C35
+"In ""P+"" and ""B+"", what does the ""+"" mean?","The ion charge state (singly ionized phosphorus or boron), not a heavy doping level.",flowC C36
+Why is the phosphorus energy chosen so the peak lies inside the silicon film?,Ions that stop in the BOX are lost for doping and can create trapped charge in the oxide.,flowC C36
+Why can the N-well and PMOS VT implants share one resist mask?,"Both go into exactly the same region (all PMOS islands), only at different energies and doses.",flowC C37
+Boron 2×10¹² cm⁻² into a PMOS channel with Cox = 1.5×10⁻⁶ F/cm² (about 2.3 nm oxide). ΔVT?,"ΔVT = qQ/Cox = 1.6×10⁻¹⁹ × 2×10¹² / 1.5×10⁻⁶ ≈ +0.21 V (toward positive, |VT| smaller).",flowC C37
+Is resist popping a large risk here?,"Less than after S/D implants, because the well and VT doses are low (10¹² to 10¹³ cm⁻²).",flowC C38
+Why is this strip easier than the strip after the S/D implants?,"The well and VT doses are low (10¹² to 10¹³ cm⁻²), so the resist hardly hardens or crusts.",flowC C38
+Why not reuse the N-well resist with inverted tone?,A positive resist cannot be re-exposed to invert its pattern after development and implant; a new coat is needed.,flowC C39
+Which region must this resist cover?,"The PMOS (N-well) islands, so the P-well and NMOS VT implants do not reach them.",flowC C39
+How do Masks 2 and 3 relate?,Their clear areas are complementary over the device region (and both cover the scribe lane).,flowC C40
+What happens at the boundary between the N-well and P-well regions in SOI?,"Nothing critical: the boundary lies on STI that reaches down to the BOX, so the wells do not touch.",flowC C40
+"Name one reason to expose non-critical layers on separate, cheaper tools.",Scanner time on the newest tool is the most expensive resource in the fab; non-critical layers do not need its resolution.,flowC C41
+Could Mask 3 be the same reticle as Mask 2 with opposite resist?,Only with a negative-tone resist; fabs keep one resist tone and use two reticles.,flowC C41
+What happens if a resist residue remains on part of the NMOS island?,That part gets less P-well and VT dose: its VT is lower and leakage higher.,flowC C42
+Why is the P-well dose sensitive to resist residue?,Residue absorbs part of the low-energy boron dose; a lighter P-well lowers NMOS VT and increases leakage.,flowC C42
+Why does boron deplete near an oxide interface while phosphorus piles up?,"The segregation coefficient: boron prefers SiO2 (k < 1), so it is taken up by the oxide; phosphorus is rejected by the oxide and piles up in the silicon.",flowC C43
+Why is boron depleted near the STI and BOX interfaces after anneals?,"Boron segregates into SiO2 (segregation coefficient below 1), so the silicon next to an oxide loses boron.",flowC C43
+"Phosphorus 1×10¹² cm⁻² into the NMOS channel, Cox = 1.5×10⁻⁶ F/cm². ΔVT?",−1.6×10⁻¹⁹ × 1×10¹² / 1.5×10⁻⁶ ≈ −0.11 V.,flowC C44
+"Which dopant would you use to raise NMOS VT, and why is indium used at 0.13 µm?","Boron, or indium: indium is heavy and diffuses slowly, giving a steep retrograde channel profile that survives the thermal budget.",flowC C44
+Why is no separate well drive-in shown in this flow?,"Thin SOI films and retrograde, low-energy implants need only activation, which the later S/D anneals provide; a long drive-in would broaden the VT profiles.",flowC C45
+What residue risk follows an implant strip just before the gate module?,Any organic or metallic residue would degrade the 2 nm gate oxide; cleans are therefore especially thorough here.,flowC C45
+Why must the HF time be tightly controlled here?,"Over-etch recesses the STI below the silicon corner (divot), which causes corner devices and gate-oxide thinning.",flowC C46
+Why is the sacrificial oxide strip followed immediately by the pre-gate clean?,Bare silicon must be kept clean and free of native oxide regrowth until gate oxidation; queue times are strictly limited.,flowC C46
+Why is surface roughness critical for a 2 nm gate oxide?,A roughness of a few tenths of a nanometre is a significant fraction of the thickness; local thinning raises tunneling current and lowers breakdown charge.,flowC C47
+Why might an ozonated-water final rinse be used?,"It grows a thin, clean chemical oxide that protects the surface and gives a reproducible starting interface for the gate oxide.",flowC C47
+Why add nitrogen to the gate oxide at this node?,"It raises the dielectric constant slightly, blocks boron diffusion from the p+ gate, and improves reliability; it delays the need for high-k dielectrics.",flowC C48
+Cox for an equivalent oxide thickness of 2 nm?,3.9 × 8.85×10⁻¹⁴ / 2×10⁻⁷ = 1.73×10⁻⁶ F/cm².,flowC C48
+Why did the industry finally replace SiO2 by high-k dielectrics (see today.md)?,"Below about 1.2 nm the tunneling current density reaches about 100 A/cm² or more, unacceptable for standby power.",flowC C48
+At what temperature does LPCVD silicon change from amorphous to polycrystalline?,Around 570 to 600 °C (for SiH4 at typical pressures).,flowC C49
+Why does a rough poly surface degrade the gate CD?,"The resist and the etch transfer the grain topography into the line edge, so the gate length varies along the width (line-edge roughness), which spreads VT and drive current.",flowC C49
+Why is the gate resist thinner than the implant resist?,Thin resist gives higher resolution and larger depth of focus and avoids pattern collapse of narrow lines (aspect ratio below about 3).,flowC C50_51
+What is the purpose of the bake after coating?,The soft bake removes solvent and densifies the resist so the image is stable and adhesion is good.,flowC C50_51
+What is a phase-shift mask?,"A reticle that shifts the phase of light by 180° in some regions, so that light from neighbouring openings interferes destructively in between, improving contrast for small features.",flowC C53
+Why are phase-shift masks or strong OPC often used on the gate layer?,Gate lines are below the exposure wavelength; contrast and CD control need resolution-enhancement techniques.,flowC C53
+"Resolution with λ = 248 nm, NA = 0.75, k1 = 0.4?","R = 0.4 × 248 / 0.75 ≈ 132 nm: enough for printing 0.13 µm gates (often printed larger, then trimmed in etch).",flowC C54
+What dose control is needed for a 130 nm gate CD within ±10 %?,Dose and focus must be held so the CD stays within about ±13 nm; exposure latitude of a few per cent is typical.,flowC C54
+What is resist trimming?,"A short isotropic O2-based plasma etch shrinks the resist lines before the gate etch, producing gates shorter than lithography alone can print.",flowC C55
+Why is the gate CD measured on special test structures?,CD-SEM needs isolated and dense reference lines at known locations; measuring them tracks lithography drift before etch.,flowC C55
+"Gate oxide 2 nm, a-Si 150 nm, over-etch 30 % with selectivity 150. Oxide loss?","Over-etch equals 45 nm of Si; oxide loss = 45/150 = 0.3 nm, acceptable.",flowC C56
+Why is HBr used in gate etch chemistries?,Br forms a silicon bromide sidewall passivation for straight profiles and gives high selectivity to SiO2.,flowC C56
+Why avoid HF after the gate etch?,"It would etch the exposed thin gate oxide at the gate edge, undercutting the gate.",flowC C57
+Why is the strip after gate etch gentle?,The thin gate oxide is exposed next to the gates; aggressive plasmas or HF would damage or undercut it.,flowC C57
+What is the sidewall passivation polymer of a gate etch?,A thin layer of SiOxBry/carbon compounds that protects the gate sidewall from lateral etching; it must be removed after etch.,flowC C58
+What is removed in this clean?,"Etch polymer and residues from the gate sidewalls and metal contamination, before the high-temperature anneal and re-oxidation.",flowC C58
+Why round the gate bottom corner?,A sharp corner concentrates the electric field over the gate-drain overlap; rounding reduces gate-induced drain leakage and early oxide breakdown at the edge.,flowC C59
+Why is re-oxidation thickness limited to a few nm?,"Oxidant diffuses under the gate edge and thickens the gate oxide there, which degrades short-channel behaviour.",flowC C59
+How thick must the resist be for an Sb implant at 15 keV?,"The range is only about 10 to 15 nm in Si (a few tens of nm in resist); any normal resist blocks it. Thickness here is set by coverage, not stopping.",flowC C60
+Why are LDD implant resists usually thinner than well implant resists?,The LDD ions have very low energy and short range; a thin resist stops them and covers the gate steps.,flowC C60
+Which second implant usually uses this same resist at 0.13 µm?,The halo (pocket) implant: p-type (B or In) at a large tilt angle under the gate edges to suppress short-channel effects.,flowC C61
+Which other implant usually shares this mask at 0.13 µm?,The NMOS halo (pocket) implant with p-type ions at a large tilt angle.,flowC C61
+Why do LDD masks need no OPC?,The window edges fall on STI; their exact shape does not affect the devices.,flowC C62
+Why are LDD windows insensitive to overlay?,The edges fall on STI and the gate defines the implant edge in the channel direction.,flowC C62
+Does TMAH developer etch the thin oxide on the gates?,"No; TMAH etches silicon slowly and aluminium, but SiO2 practically not.",flowC C63
+What would happen if resist remained on part of the NMOS island?,That part would get no extension; series resistance rises and the transistor becomes asymmetric.,flowC C63
+Why antimony instead of arsenic or phosphorus for a very shallow n-type extension?,"Sb is the heaviest common donor (122 amu): short range at a given energy and the lowest diffusivity, so it stays shallow; it also amorphizes the surface, reducing channeling.",flowC C64
+Why do shallow extensions improve short-channel behaviour?,"The drain field penetrates less under the gate when the junction is shallow, so the drain has less influence on the channel barrier (less DIBL, less VT roll-off).",flowC C64
+Why is dose loss in cleans important for ultra-shallow junctions?,A large fraction of the dose sits within the top few nm; each nanometre of silicon removed by a clean removes a measurable part of the dose.,flowC C65
+Why must cleans after the extension implant remove as little silicon as possible?,The extension dopants sit in the top few nm; each nm of silicon removed loses dose and raises resistance.,flowC C65
+How many lithography loops are needed for LDD in twin-device CMOS?,"Two (one per device type), each with coat, mask, exposure, development, implant, strip.",flowC C66
+Why is a new resist coat needed for the PMOS LDD?,"The NMOS LDD resist was stripped; the opposite region must now be covered, which needs a new coat and a different mask.",flowC C66
+Which halo species suits the PMOS?,"n-type: As or P (or Sb), implanted at a tilt under the PMOS gate edges.",flowC C67
+Why are halos used in short-channel transistors?,"They raise the body doping just under the gate edges, reducing drain field penetration (less VT roll-off and DIBL).",flowC C67
+Masks 5 and 6 are complements. Could one reticle serve both with opposite resist tone?,"In principle with a negative resist for one loop, but mixing tones in one process adds complexity; fabs use two reticles.",flowC C68
+What is the main risk if Masks 5 and 6 overlap at the well boundary?,None for devices here (boundary on STI); in layouts with butted junctions an overlap would counter-dope a region.,flowC C68
+"After development, what protects the NMOS extensions just implanted?",The resist covering the NMOS region.,flowC C69
+Why is development inspection kept short on implant layers?,Only full clearing and gross overlay matter; detailed CD metrology is not needed.,flowC C69
+Energy of B in a 5 keV BF2+ implant?,5 × 11/49 ≈ 1.1 keV.,flowC C70
+Why not use B+ at 1 keV directly?,"Beam current at very low energy is small (space-charge blow-up), so throughput is poor; BF2+ at five times the energy delivers the same boron depth with a usable beam.",flowC C70
+Why are extension implants done before the spacer and S/D implants after it?,The extension must reach under the gate edge; the deep S/D must be offset away from the channel. The spacer provides that offset.,flowC C71
+Which device region is now fully implanted with extensions?,"Both NMOS (Sb) and PMOS (BF2) islands, next to the gates; the deep S/D follow after the spacers.",flowC C71
+Why combine a thin oxide with nitride instead of a single film?,"The nitride etch stops on the oxide liner, so the silicon is not damaged; nitride resists HF cleans; oxide relieves nitride stress on the gate and silicon.",flowC C72
+Why is low thermal budget nitride (ALD or BTBAS) preferred here at later nodes?,LPCVD at about 750 °C diffuses the ultra-shallow extensions; lower-temperature nitride keeps them shallow.,flowC C72
+Why is silicon recess during the spacer etch more dangerous in SOI?,"The S/D silicon film is thin; recess reduces the volume available for silicide and raises series resistance, and could even reach the BOX.",flowC C73
+What sets the spacer width?,Mainly the deposited nitride + oxide thickness and the over-etch; width controls the distance between deep S/D and channel.,flowC C73
+Is resist hardening worse in this loop than in the LDD loop?,Yes; the dose is about 10 × higher (10¹⁵ to 10¹⁶ cm⁻²).,flowC C74
+Why does the S/D implant resist need a cure or hard bake?,"The high dose heats the resist; without a cure it can flow or outgas, distorting the mask.",flowC C74
+Why must the NMOS gate receive the n+ implant?,"The gate poly is undoped; this implant makes it n+ (low resistance, correct work function for NMOS).",flowC C75
+Why must the NMOS gate be open during the S/D implant?,"The implant dopes the poly gate n+, which is required for the NMOS work function and low gate resistance.",flowC C75
+"Why is the same open region used for the LDD and the S/D in the drawing, yet two masks exist?",In real layouts the S/D select also opens N-well taps and some n+ resistors that do not receive LDD; the two layers differ in places outside this cross-section.,flowC C76
+Why is the N+ select edge important at gate lines that cross from NMOS to PMOS?,The gate line changes from n+ to p+ at the select boundary; a misplaced edge leaves undoped or counter-doped poly that raises resistance.,flowC C76
+What does a deep-UV cure do to resist before high-dose implants?,It cross-links the resist surface so it does not flow or outgas under ion-beam heating.,flowC C77
+Why is a hard bake or UV cure applied after this development?,To harden the resist against heating and outgassing during the high-dose arsenic implant.,flowC C77
+Why must an SOI S/D implant not amorphize the whole film?,"Recrystallization (solid-phase epitaxy) needs a crystalline seed beneath; on the amorphous BOX no seed exists, so a fully amorphized film regrows polycrystalline.",flowC C78
+Why is As preferred over P for the deep NMOS S/D at this node?,"Arsenic diffuses less and gives steeper, shallower junctions; phosphorus would diffuse too far during anneals.",flowC C78
+"Why might a fab use a dedicated ""high-dose implant strip"" recipe?",The carbonized crust needs a different chemistry (for example with forming gas or fluorine additions) and slow heating to avoid popping and residue.,flowC C79
+What is resist popping and how is it avoided here?,Solvent trapped under the implant-hardened crust boils during fast ashing and blows residue around; slow temperature ramps or special strip recipes prevent it.,flowC C79
+Which device is protected in this loop?,"NMOS (resist over it), so boron does not counter-dope its n+ regions.",flowC C80
+Which implant can follow in this loop besides the PMOS S/D?,Often a PMOS gate pre-doping or a pre-amorphization implant; in this flow only the boron S/D implant is shown.,flowC C80
+"What gate doping results for PMOS, and why is it preferred at this node?","p+ poly, giving a surface-channel PMOS with good short-channel control (see Flow B, B14).",flowC C81
+Which of Mask 8's edges affects transistor dimensions?,"None directly; the spacers and gate set the S/D edges, the mask only selects the PMOS islands.",flowC C81
+What would happen if Mask 8 were misaligned so that its window overlapped an NMOS drain?,Boron would counter-dope part of the n+ drain: higher resistance or a p-n junction inside the drain.,flowC C82
+Why is the PMOS S/D implant done after the NMOS S/D?,Boron diffuses faster; doing it later reduces the thermal steps it sees before the activation anneal.,flowC C82
+Why inspect overlay even on non-critical implant layers?,Gross misalignment (for example a wrong reticle or rotated wafer) would destroy the wafer; a quick check catches it before the implant.,flowC C83
+What would a resist residue do on a PMOS drain?,"Block part of the boron dose, giving a high-resistance drain or poor silicide formation later.",flowC C83
+Why is boron penetration a gate-oxide problem only for PMOS?,Only the PMOS gate is p+ (boron-doped); arsenic and phosphorus in the NMOS gate diffuse far less through SiO2.,flowC C84
+Why is BF2 sometimes preferred over B for the PMOS S/D?,"It gives shallower boron profiles at usable beam energies and amorphizes the surface, reducing channeling.",flowC C84
+How many implant steps has the transistor module received so far?,"Well (2), VT (2), LDD (2), S/D (2): eight, plus halos in a real 0.13 µm flow.",flowC C85
+Why are all implants finished before the activation anneal?,One spike anneal activates every implant at once with the smallest total thermal budget.,flowC C85
+"Why a ""spike"" anneal instead of a fixed soak time?",Activation is fast at peak temperature while diffusion length grows with √(Dt); minimizing the time at temperature keeps junctions shallow.,flowC C86
+What are pattern effects in RTP?,"Regions with different film stacks absorb and emit lamp radiation differently, so local temperatures differ by several degrees, changing activation and diffusion.",flowC C86
+Why is native-oxide removal more critical for Co than for Ti salicide?,"Ti reduces thin SiO2 (high oxygen affinity), so it can react through a thin native oxide; Co cannot, so the interface must be clean.",flowC C87
+Why is the sputter etch done in the same vacuum system as the Co deposition?,"Any air exposure after the clean would regrow native oxide in seconds to minutes, defeating the clean.",flowC C87
+Name two reasons for the TiN cap on Co.,"Prevents oxidation of Co during anneal; gives a smoother, more uniform CoSi2.",flowC C88
+"How thick is the CoSi2 formed from 10 nm Co, and how much Si does it consume?","About 35 nm CoSi2, consuming about 36 nm Si.",flowC C88
+10 nm Co reacts to CoSi2. Si consumed and silicide thickness?,"Si ≈ 3.6 × 10 = 36 nm; CoSi2 ≈ 35 nm. In a 50 nm SOI film, only about 14 nm of silicon would remain under the silicide.",flowC C89
+Why does CoSi2 not show the narrow-line effect of TiSi2?,"CoSi2 forms through intermediate phases by diffusion without a nucleation-limited phase transformation like C49 to C54; its resistance does not rise on narrow lines (down to about 40 nm, where NiSi took over).",flowC C89
+"Compare Ti, Co, and Ni salicides in Si consumption per nm metal.","About 2.27 (TiSi2), 3.64 (CoSi2), 1.83 (NiSi) nm Si per nm metal; NiSi consumes the least, which helped at the 65 nm node.",flowC C89
+Why is the strip selective?,"The chemistry dissolves metallic Co and TiN much faster than CoSi2, oxide, or nitride.",flowC C90
+What would happen if the RTP 2 anneal were skipped?,The silicide would remain in the CoSi phase with higher resistivity; RTP 2 converts it to low-resistivity CoSi2.,flowC C90
+Why PECVD here instead of LPCVD nitride?,"LPCVD needs 700 to 800 °C, which would degrade CoSi2 and diffuse shallow junctions.",flowC C91
+How can this nitride improve transistor speed at the 90 nm node?,A tensile nitride over NMOS and a compressive one over PMOS strain the channel and raise electron and hole mobility respectively.,flowC C91
+Why is BPSG with reflow no longer used here?,"Reflow needs about 800 to 900 °C, which would degrade CoSi2 and the shallow junctions; CMP provides planarity instead.",flowC C92
+Why is the PSG deposited thicker than the final PMD?,CMP removes the excess and the topography from the gates; enough overfill is needed to planarize.,flowC C92
+What sets the target PSG thickness after CMP?,Enough margin above the gate tops (no exposure of gates) while keeping contacts short and the W LI thickness as designed.,flowC C93
+What would over-polishing the PSG expose?,The CESL nitride and silicide on top of the gates; contacts and local interconnect could then short to the gates.,flowC C93
+Why are contact holes harder to print than lines of the same width?,A small hole collects light only through a small 2D opening; image contrast and depth of focus are lower than for long lines.,flowC C94
+Why is resist poisoning a risk on this layer?,The CESL nitride below the PSG can release amines that neutralize the photo-acid in chemically amplified resist.,flowC C94
+"What is a W local interconnect, and what does it save?",A W-filled slot in the PMD connecting device terminals (for example drains of the inverter) without going up to Metal 1; it frees Metal 1 routing tracks and shrinks cell area.,flowC C95
+Why combine contacts and local interconnect on one mask?,"Both are W-filled openings in the same PMD, so one lithography, one etch, and one fill form both, saving a mask and process steps.",flowC C95
+Why may holes and slots on one reticle need different OPC biases?,"At the same dose, isolated small holes print smaller than long slots; the reticle sizes are biased so both print at target.",flowC C96
+Why is focus control easier on this layer than in Flow A?,"The PMD has been planarized by CMP, so the whole field is flat.",flowC C96
+How are missing holes detected before etch?,Optical/e-beam inspection of the pattern; electrically only later with contact chains.,flowC C97
+Which defect is checked with special care on contact layers?,Missing or unopened holes; a single missing contact makes a circuit fail.,flowC C97
+Why must the nitride step be short and selective?,The underlying CoSi2 is thin; over-etch thins it and raises contact resistance; on STI the over-etch recesses the oxide.,flowC C98
+Why is the LI slot etched in the same step as the contacts?,"It has the same depth target (to silicide or STI) and stop layer (CESL), so one etch serves both.",flowC C98
+Why avoid long piranha cleans now?,The CoSi2 at the bottom of the holes is exposed; strong oxidizers can attack or oxidize it.,flowC C99
+Why must the strip not oxidize the CoSi2 at the contact bottoms?,Silicide oxide raises contact resistance and may not be fully removed by the later pre-clean.,flowC C99
+Why does a sputter clean facet the top corners of holes?,"Sputter yield peaks at about 45° incidence, so corners are eroded faster than flat surfaces.",flowC C100
+What happens to the top corners of the holes during sputtering?,They are faceted (rounded) because sputtering is fastest at about 45°; this slightly widens the hole top.,flowC C100
+Why did fabs switch from PVD to CVD TiN for small contacts?,PVD coverage on the sidewalls and bottom drops at high aspect ratios; CVD TiN is conformal.,flowC C110
+Why is Ti placed under TiN and not the reverse?,Ti must touch the silicide to reduce residual oxide and form a low-resistance contact; TiN on top shields Ti from WF6.,flowC C110
+The LI slot is much wider than the contacts. How does conformal W fill it?,A conformal film fills any trench whose width is less than twice the film thickness; for wider structures W must be thicker or the slot narrower. In real layouts LI slots are narrow (similar to contacts) but long.,flowC C111
+Why does a W film often show a seam along the centre of a contact?,Conformal growth from both sidewalls meets in the middle; the meeting plane is a weak seam that CMP or later steps can open.,flowC C111
+Why is a wide W feature dished more than a small plug?,The polishing pad bends into wide soft regions and keeps removing W after the PSG surface is reached.,flowC C112
+W resistivity is about 10 µΩ·cm in bulk but higher in thin features. Why?,"Grain-boundary and surface scattering in narrow, fine-grained films, plus the high-resistivity Ti/TiN liner occupying part of the cross-section.",flowC C112
+Why replace the nitride cap by SiC in Cu/low-k interconnect?,"Nitride has k ≈ 7, which raises the effective dielectric constant of the whole stack; SiC-based films have k ≈ 4 to 5 and still block Cu diffusion and serve as etch stops.",flowC C113
+Why does copper need a cap on all sides?,"Cu diffuses into SiO2 and low-k under electric field and temperature, causing leakage and dielectric breakdown; barrier metal covers the bottom and sides, and the dielectric cap covers the top.",flowC C113
+Line capacitance changes from k = 4.0 (USG) to k = 2.7. By what factor does RC delay drop (same R)?,"2.7/4.0 = 0.675, about 33 % lower.",flowC C114
+Name one reason why spin-on was attractive and one why CVD SiCOH won.,"Spin-on gives very low k and good planarization cheaply; CVD SiCOH has better mechanical strength, adhesion, and integration with existing CVD tools.",flowC C114
+Why must the cure ambient be oxygen-free?,"Oxygen oxidizes the organic or Si-CH3 groups that give the low k, turning the film into a higher-k, water-absorbing oxide.",flowC C115
+What would happen if the SOD were not fully cured before the next deposition?,"It would outgas solvent and water during the SiC deposition, causing poor adhesion, bubbles, and thickness change.",flowC C115
+Give the trade-off of a middle etch-stop layer.,Better trench-depth control versus higher effective k (SiC has a higher k than the low-k dielectric).,flowC C116
+Why must the etch-stop layer be thin?,SiC has a higher k than the SOD; every nanometre raises the effective dielectric constant between lines.,flowC C116
+Which layer thickness sets the Cu line thickness in a damascene process?,"The trench-level dielectric (between the etch stop and the cap), minus the cap loss in CMP.",flowC C117
+Why is the trench-level SOD spun on top of the SiC instead of depositing one thick SOD?,The SiC etch stop between the two SOD layers is needed to control trench depth; it must sit exactly at the via/trench boundary.,flowC C117
+Why does an organic low-k need a cap during resist strip?,O2 plasma removes organic resist and would remove or damage an organic low-k film in the same way; the oxide cap shields it.,flowC C118
+Why is the cap partly consumed during Cu CMP?,"The barrier polish has finite selectivity; it stops in the cap, which protects the low-k below from the polishing pad and slurry.",flowC C118
+What is resist poisoning in Cu/low-k processes?,Nitrogen-containing species (amines) from the dielectric stack neutralize the photo-acid in chemically amplified resist; features fail to develop. Barrier layers or N-free films prevent it.,flowC C119
+Why is the via resist thin?,Vias are small; thin resist gives better resolution and depth of focus and avoids high aspect-ratio resist holes.,flowC C119
+"In via-first dual damascene, which pattern is printed first?","The via, then the trench above it.",flowC C120
+Why does the via mask align to the contact level and not to the trench?,The via must land on the W plugs and LI below; the trench mask (C125) is aligned to the via afterwards.,flowC C120
+Why are vias usually the hardest features to print in the back end?,They are the smallest 2D features with low image contrast.,flowC C121
+Why are vias usually printed slightly larger in the resist than the final size?,"The etch transfers with some bias; also larger resist holes open more reliably, and the final via is confined by the trench anyway.",flowC C121
+Why leave part of the dielectric at the via bottom?,"It protects the lower SiC seal (and the Cu or W below) during resist strip and trench lithography rework, and it lets the trench etch finish the via without over-etching the bottom.",flowC C122
+What is the main risk of via-first schemes?,"Resist (or BARC) filling the deep vias during the trench lithography: incomplete removal leaves ""fences"" or ""crowns"" around the via top.",flowC C122
+"Which resist strip is safe on Cu/low-k, and which is not?","Safer: H2/N2 or NH3-based reducing plasma, or mild downstream ash, then solvent. Not safe: high-temperature O2 plasma (damages low-k, oxidizes exposed Cu) and piranha (dissolves Cu, attacks low-k).",flowC C123
+What is ash damage of low-k?,"Oxygen radicals remove Si-CH3 groups near the exposed surface, turning it into a hydrophilic, higher-k oxide that absorbs water.",flowC C123
+Why does via fill improve the trench lithography?,"Without fill the resist thickness varies over open vias, which changes the exposure (swing curve) and trench CD near vias.",flowC C124
+What is a gap-fill BARC?,"An organic anti-reflective material that flows into vias and planarizes, giving uniform resist thickness and protecting the via bottom during the trench etch.",flowC C124
+Why is a damascene metal mask the inverse tone of a subtractive Al metal mask?,"In subtractive Al etching the resist protects the metal lines; in damascene the resist must be open where lines are, because the trench is etched there.",flowC C125
+Why must the trench mask fully enclose the via?,"A via extending outside the trench enlarges and gets closer to neighbouring lines, risking shorts and dielectric breakdown.",flowC C125
+What happens if the trench misaligns relative to the via?,"The via may stick out of the line (partially landed), reducing via-to-line contact area and spacing to neighbouring lines.",flowC C126
+Why is the trench lithography more difficult in via-first than on a flat stack?,"Via fill may leave thickness variations over vias, shifting the local exposure and trench CD.",flowC C126
+What overlay is measured after this development?,Trench-to-via overlay.,flowC C127
+Which overlay matters most after this development?,Trench to via (and to the level below); misalignment changes via landing area and spacing.,flowC C127
+Why is the SiC seal at the via bottom opened only at the end?,Until then it protects the metal below from the etch plasma and the oxidizing resist strip; opening it last minimizes exposure of the metal.,flowC C128
+"What sets the trench depth here, and what would set it without the SiC etch stop?","The SiC etch stop; without it, etch time (and rate uniformity), which gives larger line-resistance variation.",flowC C128
+Why is the post-etch clean chemistry different from front-end cleans?,"It must remove fluorocarbon polymer without attacking low-k, barrier, or the exposed metal at the via bottom; no SC-1/SC-2/piranha.",flowC C129
+Why is a wet post-etch residue clean needed in addition to the strip?,"Fluorocarbon polymer and metal-containing residues remain at via bottoms and sidewalls; a mild, Cu- and low-k-compatible chemistry removes them.",flowC C129
+Why is an Ar sputter clean acceptable at this level but replaced at higher levels?,"Here the via bottom is tungsten; sputtered W redeposited on the sidewall is harmless. At higher levels the bottom is Cu, and sputtered Cu on bare low-k sidewalls would diffuse into the dielectric.",flowC C130
+Why can an Ar pre-clean be used on W at the via bottom?,"Sputtered W is not a contamination risk for the low-k sidewalls, unlike Cu.",flowC C130
+Why a bilayer instead of only TaN or only Ta?,"TaN adheres to the dielectric and is the better barrier; Ta adheres to Cu and grows Cu with good (111) texture, which helps electromigration.",flowC C131
+"A 0.2 µm wide, 0.4 µm tall trench gets 10 nm barrier on each side and bottom. What fraction of the cross-section is barrier?","Barrier area ≈ 2 × 10 × 400 + 10 × 180 = 9800 nm²; total 200 × 400 = 80 000 nm²; about 12 %, which raises effective line resistance accordingly.",flowC C131
+Why must the seed be continuous but thin at the top corners?,Gaps prevent plating there (voids); thick overhangs pinch the opening and trap a void before the feature is filled.,flowC C132
+Why is the seed thin on the field but must be continuous inside vias?,A thick field seed would overhang and pinch the opening; a discontinuous via seed leaves areas that do not plate (voids).,flowC C132
+Explain bottom-up superfill.,"Suppressor molecules adsorb fast on the flat field and slow plating there; accelerator accumulates at the feature bottom, and as the bottom area shrinks while filling, its concentration rises, so plating at the bottom accelerates and the feature fills without a void.",flowC C133
+"How much charge plates 1 µm of Cu over 1 cm²? (Cu density 8.96 g/cm³, M = 63.5 g/mol, 2 electrons.)",Mass = 8.96×10⁻⁴ g; moles = 1.41×10⁻⁵; charge = 2 × 96485 × 1.41×10⁻⁵ ≈ 2.7 C/cm².,flowC C133
+What is Cu self-annealing?,"Room-temperature recrystallization of fine-grained electroplated Cu, driven by stored energy from impurities and defects; resistivity drops by about 10 to 20 % over hours to days.",flowC C134
+What resistivity improvement does annealing plated Cu give?,"About 10 to 20 % (for example from about 2.2 to about 1.9 µΩ·cm in wide lines), from grain growth and defect removal.",flowC C134
+Why does Cu CMP need a corrosion inhibitor such as BTA?,"Oxidizer and complexing agent dissolve copper chemically; BTA forms a protective film on recessed areas so that only the mechanically polished high spots are removed, giving planarization instead of chemical etching.",flowC C135
+"Compare the RC of a Cu/low-k line with an Al/USG line of the same geometry: ρ(Cu) = 2.2 µΩ·cm (with barrier), ρ(Al-Cu) = 3.3 µΩ·cm, k = 2.7 versus 4.0.","RC ratio = (2.2/3.3) × (2.7/4.0) ≈ 0.45, roughly half.",flowC C135
+Why is the Cu/cap interface important for electromigration?,"In damascene Cu, atoms diffuse fastest along the top interface (not grain boundaries); a well-adhered cap slows this diffusion and lengthens EM lifetime.",flowC C136
+Why is an NH3 or H2 plasma pre-treatment done before the SiC seal on Cu?,It reduces the CuO formed after CMP; oxide at the Cu/cap interface weakens adhesion and speeds electromigration.,flowC C136
+Why does spin-on planarize better than CVD?,"A liquid levels under surface tension before curing, filling low areas; CVD films follow the topography.",flowC C137
+Why is the second-level SOD spin-coated directly on the SiC seal?,The seal protects the Cu below and gives adhesion; the SOD then forms the via-level dielectric of level 2.,flowC C137
+Why do repeated cure steps matter for the lower copper levels?,Each cure is a thermal cycle; the mismatch in thermal expansion between Cu and dielectric causes stress that can open voids in narrow lines and vias.,flowC C138
+How is the cure temperature limited by the copper below?,"Above about 400 to 450 °C, Cu stress and stress voiding increase and some low-k films degrade.",flowC C138
+"In trench-first, which etch stops on this layer?",The trench etch (C146); the via etch then passes through it (C152).,flowC C139
+Why is the middle SiC thinner than the seal?,"It only needs to stop the trench etch, not to block Cu diffusion; thinner means lower effective k.",flowC C139
+What limits the total thickness of one spin-on layer?,Cracking during cure (critical thickness from shrinkage stress) and planarity requirements.,flowC C140
+Why cure each SOD layer separately?,"Each layer must be crosslinked before the next film is applied, otherwise solvents mix and the stack is unstable.",flowC C140
+Which later step uses this cap as stop layer?,Cu CMP (C157).,flowC C141
+Why is the cap needed in trench-first as well?,"It protects the low-k during resist strips and rework and serves as the CMP stop, independent of the patterning order.",flowC C141
+What is the main advantage of trench-first on a flat surface?,"The trench, which has the tighter pitch, is printed on a flat stack without vias, giving the best lithography for the most critical pattern.",flowC C142
+Why is the trench resist printed on a flat surface in trench-first?,No vias exist yet; the stack is flat after CMP and spin-on coating.,flowC C142
+Is the Via 2 mask printed before or after this mask in trench-first?,After (C149).,flowC C143
+Why is the trench mask dark field?,With positive resist the resist must be removed where trenches are etched; the lines are clear openings on a chrome background.,flowC C143
+Why is the surface flat here?,The previous level was planarized by Cu CMP and the new stack was spin-coated; no vias are open yet.,flowC C144
+What pitch limits this exposure?,"The minimum Cu line pitch of the level (about twice the line width), which sets the resolution needed.",flowC C144
+What is checked before the trench etch?,Trench CD and overlay to the level below.,flowC C145
+Why is CD of the trench important for line resistance?,Line resistance is inversely proportional to the trench width (and depth); CD errors change R directly.,flowC C145
+What will the via lithography (C148 to C151) have to cope with that trench-first creates?,"Resist coating over existing trenches (topography), so the via resist is thicker in trenches and the via must be printed at the bottom of a trench.",flowC C146
+What would happen without the middle SiC etch stop in trench-first?,"Trench depth would depend on etch time and rate uniformity, varying line resistance and leaving the via depth uncertain.",flowC C146
+Is Cu exposed during this strip?,"No; the SiC etch stop and the SiC seal still cover Copper 1, so an oxidizing ash cannot reach the copper.",flowC C147
+Why is low-k damage during this strip a concern even though Cu is covered?,The new trench sidewalls of low-k are exposed; oxidizing plasmas deplete carbon and raise k there.,flowC C147
+Why is depth of focus a concern here?,The vias are printed at the bottom of trenches while the reference focus plane is the field surface; the height difference uses up depth of focus.,flowC C148
+What is the challenge for resist thickness here?,"The resist fills the trenches and is thicker there than on the field, making exposure and focus at the trench bottom difficult.",flowC C148
+Why do the via and trench masks have to be aligned to each other more tightly than to the level below?,A via sticking out of its trench widens the via and reduces spacing to the neighbour line.,flowC C149
+Why must the via fit inside the trench in trench-first?,The via is etched from the trench floor; a misaligned via would cut into the field dielectric outside the line.,flowC C149
+How does the scanner handle the topography?,Focus is set by leveling on the wafer surface plus offsets; with large topography the process window shrinks.,flowC C150
+Why may vias be printed as slots across the trench in some flows?,"Elongated vias perpendicular to the line tolerate overlay errors, because the trench edges confine the final via size.",flowC C150
+Why is development in deep resist more difficult?,"The developer must clear a tall, narrow hole; scumming at the bottom is more likely.",flowC C151
+What does an incompletely developed via in a trench cause?,The via is not etched: an open connection between Copper 2 and Copper 1.,flowC C151
+Why must the SiC seal etch use low ion energy?,"Energetic ions sputter Cu from the exposed bottom onto the unprotected low-k sidewalls, where it diffuses into the dielectric.",flowC C152
+Why is the SiC seal opened last?,To keep Copper 1 covered during the long dielectric etch and to minimize Cu exposure to plasma.,flowC C152
+Name one resist strip method that is safe with Cu exposed at via bottoms and one that is not.,Safe: H2/N2 or NH3 reducing plasma followed by a Cu-compatible solvent clean. Not safe: hot O2 plasma (oxidizes Cu) or piranha / SC-1 (dissolve Cu).,flowC C153
+Why can the strip after a via etch to Cu not use hot O2?,"Copper 1 is exposed at the via bottoms and would oxidize, increasing via resistance and causing reliability problems.",flowC C153
+Explain in two sentences why a sputter clean contaminates a Cu/low-k via but not a W via.,"Ar sputtering transfers Cu from the bottom to the bare low-k sidewalls, and Cu diffuses fast into dielectrics. W does not diffuse into the dielectric, so redeposited W is harmless.",flowC C154
+Write the reduction reaction.,CuO + H2 → Cu + H2O (and Cu2O + H2 → 2 Cu + H2O).,flowC C154
+Why do some flows thin the barrier at the via bottom by resputtering?,The via-bottom barrier adds series resistance in every via; thinning it there while keeping the sidewalls covered lowers via resistance.,flowC C155a
+What is the role of the Ta layer at the via bottom?,"It separates Copper 2 from Copper 1, blocks interdiffusion, and acts as a blocking boundary for electromigration in the via.",flowC C155a
+What happens if the seed oxidizes before plating?,The plating starts unevenly or dissolves thin seed in the acid bath; voids form. Queue time is limited.,flowC C155b
+Why is the seed deposited without air break after the barrier?,Air would oxidize the Ta surface and the seed would adhere poorly; adhesion is critical for EM and CMP.,flowC C155b
+What does the leveler additive do?,"It suppresses plating over dense, already-filled features so the overburden stays flat (""momentum plating"" bumps are reduced), which helps CMP.",flowC C156a
+Why is the overburden required?,Plating must completely fill every feature; the excess is later removed by CMP to give a flat surface.,flowC C156a
+Why anneal before CMP instead of after?,Grain growth after CMP would change line resistance and could cause surface roughness; stable grains polish more uniformly.,flowC C156b
+What can happen if the anneal is skipped?,"Grain growth continues at room temperature after CMP, changing resistance and causing surface roughness and stress.",flowC C156b
+Compare via-first (level 1) and trench-first (level 2) in one sentence each.,Via-first prints the critical via on a flat surface but must fill vias with resist for the trench step; trench-first prints the dense trench on a flat surface but must print vias inside trenches.,flowC C157
+Why is a buff step used after barrier CMP?,It removes scratches and residual slurry particles and improves surface finish before the cap deposition.,flowC C157
+Why is the stack built only halfway here?,The via pattern will be etched into the middle SiC layer (embedded hard mask) before the upper SOD is applied.,flowC C158
+Why is only the lower half of the level-3 stack built in this step?,The via pattern must be transferred into the middle SiC before the upper SOD covers it (embedded hard mask).,flowC C158
+What two jobs does this SiC layer have in level 3?,Trench etch stop and hard mask carrying the via pattern.,flowC C159
+What thickness consideration applies to this SiC?,"It must survive the later dielectric etch as a hard mask without eroding, but thicker SiC raises k-effective.",flowC C159
+Why is this via lithography easier than in level 2?,"It is done on a flat surface just above the via level, without trenches or deep holes.",flowC C160
+"Why is this coating on a flat, thin stack an advantage?",Uniform resist thickness and full depth of focus for the critical vias.,flowC C160
+Which level does Mask 14 align to?,Copper 2 (the lines the vias must land on).,flowC C161
+How is Mask 14 aligned to Copper 2?,"Using alignment marks in the Copper 2 level, seen through the thin SiC and SOD.",flowC C161
+Why is the depth of focus better here than in C150?,The surface is flat and the resist is thin and uniform.,flowC C162
+What sets the final via size in the embedded scheme?,"The intersection of the SiC opening and the trench opening, plus etch bias.",flowC C162
+What is unusual about the etch that follows?,"It etches only the thin SiC, not the low-k below.",flowC C163a
+What is inspected before the SiC-only etch?,Via CD and overlay to Copper 2.,flowC C163a
+"What does ""embedded"" or ""buried"" hard mask mean?",A patterned hard-mask layer that remains inside the dielectric stack and acts as a mask during a later etch from above.,flowC C164a
+Why must the SiC-only etch stop quickly on the SOD?,Etching into the via-level SOD would change the via depth and damage the dielectric before the main etch.,flowC C164a
+Why is the strip relatively safe here?,Only small via areas of SOD are exposed; the rest is covered by SiC.,flowC C163b
+Why does a short low-damage strip suffice here?,Only the resist on the SiC is removed; little low-k is exposed (only inside the small SiC holes).,flowC C163b
+Why does the SOD filling the SiC holes not matter?,It is the same low-k material as below; the trench etch removes it together with the via dielectric.,flowC C164b
+Why does the trench-level SOD fill the SiC holes without problems?,It is the same low-k material; the later etch removes it together with the via-level SOD below.,flowC C164b
+"In this scheme, how many lithography steps are done on a flat surface?","Both (via and trench), the main advantage of the embedded hard mask.",flowC C165
+What makes this the second flat-surface lithography of level 3?,The upper SOD and cap are planar; no trenches or vias have been etched into them.,flowC C165
+What happens to the part of a SiC via hole that lies outside a trench (misalignment)?,"That part is not etched, because the upper SOD and resist protect it; the via becomes smaller, i.e. self-aligned to the trench.",flowC C166
+Why is the trench mask aligned to the buried via pattern?,The trench must overlap the SiC holes so that the vias open; marks from the via layer are used.,flowC C166
+"What makes this the ""self-aligned"" dual damascene?",The via that results is the intersection of the trench opening and the SiC hole; it cannot extend outside the trench.,flowC C167
+What happens if the trench misaligns by half a via width?,"The via becomes narrower (only the overlapping part opens), increasing via resistance, but it cannot extend outside the trench.",flowC C167
+"Which layer will define the via in the next etch, the resist or the SiC?",The SiC hard mask (inside the trench area).,flowC C168
+Why is no via fill material needed in this scheme?,No vias are open in the stack during trench lithography; the via pattern is buried under the upper SOD.,flowC C168
+List the three dual-damascene schemes used in this flow and one advantage of each.,"Via first (level 1, 4, 5): critical via printed on a flat surface. Trench first (level 2): critical trench printed on a flat surface. Embedded via hard mask (level 3): both printed on flat surfaces and the via is self-aligned to the trench.",flowC C169
+What limits the embedded-hard-mask scheme?,"It needs a thick, highly selective etch stop (higher k-effective) and tight control of the etch through the small SiC openings.",flowC C169
+Why is the strip after this etch more critical than after C146?,Here Copper 2 is already exposed at the via bottoms; oxidizing chemistries would attack it.,flowC C170
+Which strip chemistries are acceptable here?,"Reducing plasmas (H2/N2, NH3) or solvents; not O2 plasma (Cu oxidation, low-k damage) and not piranha.",flowC C170
+What would an Ar pre-clean do here?,"Sputter Copper 2 onto the bare low-k via sidewalls before the barrier exists (leakage, TDDB), and damage the low-k.",flowC C171
+What residue besides CuO does the H2 plasma remove?,Fluorocarbon polymer and other organic residues at the via bottom and sidewalls.,flowC C171
+Write the five sub-steps of one Cu metallization in order.,"Barrier (TaN/Ta PVD), Cu seed (PVD), bulk Cu electroplating, anneal, Cu + barrier CMP.",flowC C171a
+How many separate tools does one Cu metallization visit?,"At least four: PVD (pre-clean, barrier, seed), plating, anneal furnace or RTP, and CMP with post-CMP clean.",flowC C171a
+Why do many processes use stronger (higher-k) dielectrics in the top metal levels?,"Top levels have wide, long lines where capacitance matters less relative to resistance, and they must survive packaging stress (wire bonding, bump forces); stronger films reduce cracking.",flowC C172
+How many separate depositions build this stack?,"Five: SiC seal, SOD (+ cure), SiC etch stop, SOD (+ cure), PE-TEOS cap.",flowC C172
+Why are upper-level vias larger?,They carry more current and connect wider lines; larger vias also lower resistance and electromigration risk.,flowC C173
+Why are upper-level masks often less critical than levels 1 to 3?,"Upper levels have larger pitch and larger vias, so resolution and overlay requirements relax.",flowC C173
+How does this differ from the partial via of level 1?,Here the via is etched all the way down to the seal; in level 1 it stopped partway in the lower SOD.,flowC C174
+Why does this full via etch stop on the seal and not on the Cu?,Keeping the seal intact protects Copper 3 from the trench lithography and etch steps that follow.,flowC C174
+Is Copper 3 at risk during this strip?,Not directly; the SiC seal still covers it.,flowC C175
+What protects the via bottom during this strip?,"The SiC seal, which still covers Copper 3.",flowC C175
+What prevents the trench etch from deepening the via further into the seal?,"The via fill (BARC/resist) in the via, which is removed together with the trench etch, and the seal's selectivity.",flowC C176
+Why is via fill needed in this full via-first level?,Deep open vias would make the resist thickness uneven and the trench etch would attack the via bottom; fill material evens the surface and protects the bottom.,flowC C176
+In what order are the layers opened in this level?,"Via (cap, SOD, SiC, SOD) first, then trench (cap, SOD) and finally the seal at the via bottom.",flowC C177
+What defect can the via fill cause after the trench etch?,Fences or crowns: ridges of dielectric left around the via top where the fill material shielded it.,flowC C177
+Why combine the resist strip and the pre-clean here?,Both must avoid oxidizing or sputtering the now-exposed Copper 3; reducing chemistry does both jobs.,flowC C178a
+Why must the hydrogen clean follow the strip without long delay?,Exposed Cu reoxidizes in air; the clean is done in the PVD tool immediately before the barrier.,flowC C178a
+What layout rule limits dishing of very wide Cu lines?,Maximum width (wide lines are slotted) and minimum metal density (dummy fill).,flowC C179a
+Why are level-4 Cu lines thicker than level-1 lines?,Semi-global wires are long; thicker lines lower resistance and RC delay over long distances.,flowC C179a
+How many SiC layers does the finished Cu stack contain?,"Two per level (seal + etch stop) for five levels: ten, plus the first nitride layer of the passivation over Copper 5.",flowC C178b
+What is special about the level-5 stack in many processes?,It is often thicker and may use stronger dielectrics to survive bumping and packaging stress.,flowC C178b
+Why do top-level vias often come in arrays (several vias per connection)?,Redundancy against a single failed via and lower resistance and current density for power lines.,flowC C179b
+Why are via arrays common at the top level?,Redundancy and lower resistance and current density for power connections.,flowC C179b
+"What is ""via poisoning"" in low-k stacks?","Outgassing of moisture or solvents from the dielectric into the via during metallization, giving poor barrier adhesion and high via resistance; a degas bake in the PVD tool reduces it.",flowC C180
+What is the aspect ratio of a 0.8 µm via through 0.8 µm of dielectric?,"1.0, much easier to fill than lower-level vias.",flowC C180
+Why is a degas step done before barrier deposition in low-k stacks?,To drive out moisture absorbed by the porous dielectric during wet cleans; otherwise it outgasses during PVD and degrades the barrier.,flowC C181
+Why is degassing important before metallization in upper levels?,The accumulated low-k stack holds more absorbed moisture; outgassing during PVD would degrade the barrier.,flowC C181
+Why is the top metal often much thicker (for example 1 to 3 µm in later nodes)?,Low resistance for power distribution and long global wires.,flowC C182
+Why is the bump pad drawn as a wide trench?,The pad must be large (tens of µm) to carry the bump; it is formed in the top Cu level as a wide damascene feature.,flowC C182
+Why can loading effects be large on the top level?,"Pattern density differs strongly (large pads next to narrow lines), changing local etch rates.",flowC C183
+Why do wide pads tend to dish in CMP?,The polishing pad bends into the wide soft Cu area and keeps removing Cu after the cap level is reached.,flowC C183
+Name the safe and unsafe resist strips for this step.,"Safe: H2/N2 or NH3 plasma, Cu-compatible solvent. Unsafe: hot O2 ash, piranha, SC-1.",flowC C184
+What happens to Copper 4 during this strip if oxygen is used?,"It oxidizes at the via bottoms, increasing via resistance.",flowC C184
+Give the two physical reasons to avoid Ar sputtering here.,"Cu resputtering onto bare low-k sidewalls (diffusion, leakage) and ion damage to low-k.",flowC C185
+Is H2 plasma also safe for the PE-TEOS cap?,Yes; hydrogen does not etch SiO2 significantly at these conditions.,flowC C185
+Why do many Cu processes put an Al layer on top of the Cu pads?,Exposed Cu oxidizes and corrodes and is hard to wire-bond reliably; Al forms a protective native oxide and is the established bonding/probing metal.,flowC C186
+Count the masks of Flow C up to here.,Mask 0 to Mask 15 (16 masks) plus Masks 16* to 19*: 20 masks.,flowC C186
+Why is the first passivation layer nitride and not PSG?,The Cu surface needs a diffusion and oxidation barrier directly in contact; PSG does not block Cu.,flowC C187
+Why are three passivation layers used instead of one thick nitride?,A single thick nitride has high stress and can crack; the PSG buffers stress between two thinner nitrides while the bottom nitride caps Cu.,flowC C187
+Why is the pad opening smaller than the Cu pad?,The passivation must overlap the pad edge to seal the Cu edges and the barrier.,flowC C188
+Why is this mask not critical?,Pad openings are tens of µm wide; overlay of a few µm is acceptable.,flowC C188
+Why must the end of this etch be gentle?,"Energetic ions sputter Cu and form CuFx on the pad surface, which hurts UBM adhesion and contact resistance.",flowC C189
+Why can the pad etch be slower near the end?,"A low-power, selective final step avoids damaging and fluorinating the exposed Cu pad.",flowC C189
+Name one strip method that is safe on the exposed Cu pad and one that is not.,Safe: solvent strip or reducing plasma. Not safe: piranha (dissolves Cu).,flowC C190
+Why is O2 plasma risky on an exposed Cu pad?,"It oxidizes the Cu surface, which then needs removal before UBM deposition and may reduce adhesion.",flowC C190
+Polyimide versus polyamide: what is the difference?,"Polyimide contains imide groups (-CO-N-CO-) in a heat-stable ring structure, stable to about 400 °C; polyamides (like nylon) contain amide groups and are far less heat-resistant.",flowC C191
+Why does lead cause soft errors?,Lead contains traces of radioactive isotopes (for example ²¹⁰Po from ²¹⁰Pb) that emit alpha particles; an alpha particle generates charge in silicon that can flip a memory bit. Low-alpha lead and a polyimide shield reduce this.,flowC C191
+Why is a photosensitive polyimide preferred?,"It needs no separate resist and etch: the polyimide itself is patterned, saving steps.",flowC C192
+Why does polyimide shrink during cure?,Imidization releases water and solvent and the film densifies; shrinkage of 30 to 50 % must be included in the target thickness.,flowC C192
+Why is Ar sputtering acceptable here but not in the via pre-clean (C154)?,"The pad is surrounded by passivation and polyimide, not by bare low-k; redeposited Cu on these thick protective films does not reach sensitive dielectrics.",flowC C193
+What would happen to UBM adhesion without the sputter clean?,Cu oxide and polymer residue under the UBM would weaken adhesion and raise contact resistance.,flowC C193
+Why can solder not be put directly on the Cu pad or on Al?,"Al is not wettable by solder (oxide); bare Cu is consumed quickly by Sn and oxidizes; a UBM gives adhesion, a diffusion barrier, and a controlled wettable surface.",flowC C194
+Why is the Au layer thin?,Thick Au dissolves into the solder and forms brittle Au-Sn intermetallics (gold embrittlement).,flowC C194
+Why did IBM's C4 use high-lead solder?,"High melting point allowed lower-temperature eutectic joints later in assembly without remelting the bumps, and high-Pb solder is ductile (good fatigue resistance) on ceramic substrates.",flowC C195
+What is the main reliability concern of lead in bumps besides toxicity?,"Alpha-particle emission from radioactive impurities in Pb, causing soft errors in memory.",flowC C195
+"Why is the bump mask clear field here, unlike the dark-field pad mask?",The resist must remain over the small bump areas and be removed everywhere else; with positive resist the bump areas must be chrome.,flowC C196
+Why is a very thick resist needed for this step?,It must cover the thick solder layer and survive the solder and UBM etches.,flowC C196
+What is UBM undercut and why does it matter?,Lateral wet etching of the UBM under the bump edge; it reduces the bonded area and creates a crack starter for thermal fatigue.,flowC C197
+"Why are separate etchants used for solder, Cu, and Cr?",Each metal needs its own chemistry; the selectivity of each step protects the layers that must remain.,flowC C197
+Why avoid O2 plasma strips on solder?,"Oxygen and heat oxidize the solder surface, which hinders wetting and reflow.",flowC C198
+Why is the resist removed before reflow?,Resist would burn and contaminate the solder at reflow temperatures and could block surface-tension shaping.,flowC C198
+"A 100 µm wide, 60 µm tall square block of solder (2D cross-section) reflows into a circular cap on a 100 µm base. Estimate the cap height.",Area 6000 µm²; solve the circular-segment area for chord 100 µm: height about 69 µm (the cap is taller than half the base width).,flowC C199
+"What does ""controlled collapse"" mean?","During joining the molten solder spreads only over the wettable UBM pads on chip and substrate, so surface tension holds the chip at a defined height and self-aligns it.",flowC C199
+List the main changes from Flow B to Flow C and one reason for each.,"SOI (lower capacitance, no latch-up); Co salicide (no narrow-line effect); W local interconnect (denser cells); Cu (lower resistivity, better electromigration); low-k (lower capacitance); damascene (Cu cannot be plasma-etched); SiC caps (Cu barrier with lower k than nitride); H2 pre-clean (no Cu resputtering on low-k); polyimide + C4 bumps (flip-chip with area-array I/O).",flowC C200
+Why did flip-chip bumps replace wire bonding for high-performance chips?,"Bumps can be placed over the whole die area (area array), giving many more I/Os, shorter connections (lower inductance), and better power delivery than peripheral wire bonds.",flowC C200
+Why did the industry move from Pb-Sn to SnAg bumps and Cu pillars?,"Environmental regulation (RoHS) against lead and, for pillars, finer pitch and better electromigration at high current densities.",flowC C200
+"Order these isolation schemes by achievable density and explain: LOCOS, STI, SOI + STI.","LOCOS < STI < SOI + STI. LOCOS loses area to the bird's beak; STI has vertical walls; SOI adds full dielectric isolation underneath, so well spacing rules relax and junction areas shrink.",mixed
+A process has 20 masks with 99.5 % yield each from lithography defects alone. What is the cumulative yield?,"0.995^20 ≈ 0.905, about 90 %. Defect density per layer compounds multiplicatively.",mixed
+"Why must the gate be formed before the source/drain implant in a self-aligned process, and which material makes that possible?",The gate is the implant mask that defines the channel edge; it must exist first. Polysilicon (instead of Al) survives the high-temperature S/D anneal.,mixed
+Name four steps in Flow C that would be impossible without CMP.,"STI planarization (C28), PMD planarization (C93), W plug/LI formation (C112), every Cu damascene level (C135, C157, ...).",mixed
+"Compare the thermal budget limits after these steps: (a) Al deposition, (b) CoSi2 formation, (c) low-k deposition.","(a) about 450 °C (hillocks, spiking); (b) about 700 to 850 °C (agglomeration, junction leakage); (c) about 400 to 450 °C (low-k stability, Cu stress).",mixed
+Explain why boron needs special care in every flow (give three effects).,Light: deep channeling and long range; fast diffusion and transient enhanced diffusion; segregation into oxide (depletion at Si/SiO2 interfaces); penetration through thin gate oxide from p+ poly.,mixed
+A student says 'dark field masks are for negative resist'. Correct the statement.,"Field type describes the mask (mostly chrome vs mostly clear), not the resist. Either resist tone can be used with either field; the required tone depends on whether resist must remain on the features or be removed there.",mixed
+Why does Flow A need a channel-stop implant but Flow C does not?,"In Flow A a poly/metal line over LOCOS forms a parasitic field transistor that can invert the p-substrate; in Flow C the islands are separated by STI down to the BOX, so no silicon path exists between devices.",mixed
+"Rank the contact/via filling methods by the aspect ratio they can handle: sputtered Al, hot-Al reflow, W CVD, Cu ECP.","Sputtered Al (low, below about 0.5 to 1) < hot-Al reflow (about 1) < W CVD (several) ≈ Cu ECP superfill (several).",mixed
+Why is a TiN layer used in three different roles in Flow B? Name the roles.,"Barrier/nucleation layer for W CVD (B29), ARC on top of Al-Cu (B30), and via etch stop / underlayer for EM (B30, B35).",mixed
+Compute the Si consumed by growing 0.5 µm LOCOS and the step height above the original surface.,0.22 µm consumed; 0.28 µm above the original surface.,mixed
+What are the three jobs of the nitride over source/drain regions in Flow C (C91)?,"Contact etch stop (borderless contacts), barrier against P and mobile ions from the PSG, and (from 90 nm) stress liner for mobility.",mixed
+Why do LDD implants come before the spacer and the S/D implant after it?,"The LDD must reach under the gate edge; the deep, heavy S/D must be offset from the channel. The spacer, formed between the two implants, gives the offset.",mixed
+Give two reasons why Flow C uses an a-Si gate deposition.,Smoother surface and better gate CD control; less boron penetration along columnar grain boundaries (and lower deposition temperature).,mixed
+"Which steps in Flow B use Mask 7, and why can they share it?","B18/B19 (N-LDD) and B23 (N+ S/D); both implants go into the same NMOS regions, and the spacer (not the resist) makes the lateral difference.",mixed
+Explain the difference between dishing and erosion in Cu CMP and one layout countermeasure for each.,Dishing: wide Cu lines become concave; slot wide lines / max width rule. Erosion: dense arrays lose total thickness; density rules and dummy fill.,mixed
+Why is hydrogen plasma used before barrier deposition on Cu vias but argon sputter on W contacts?,"Ar sputtering would redeposit Cu on bare low-k sidewalls (diffusion, leakage) and damage low-k; on W contacts redeposition is harmless. H2 reduces CuO chemically without sputtering.",mixed
+"Estimate the RC improvement from Al/SiO2 (3.3 µΩ·cm, k = 4) to Cu/low-k (2.2 µΩ·cm, k = 2.7).",(2.2/3.3) × (2.7/4.0) ≈ 0.45: RC drops by about 55 %.,mixed
+Why does a Ti salicide process use two anneals and a strip in between?,Low-temperature RTP 1 forms C49 TiSi2 only on Si (no bridging over spacers); strip removes unreacted Ti; high-temperature RTP 2 converts to low-resistivity C54 safely.,mixed
+"What limits gate-oxide thinning, and what replaced SiO2 after Flow C?",Direct tunneling leakage grows exponentially below about 2 nm; high-k dielectrics (HfO2-based) with metal gates replaced SiO2/SiON at the 45 nm node.,mixed
+Calculate the peak concentration of a 2×10¹⁵ cm⁻² arsenic implant with ΔRp = 0.02 µm.,Np = 2×10¹⁵/(2.507 × 2×10⁻⁶ cm) ≈ 4×10²⁰ cm⁻³ (above As solid solubility at many anneal temperatures).,mixed
+Why does the top metal in Flow B (Metal 4) differ from Metals 1 to 3? Give two differences.,It is thicker (lower resistance for power) and fills Via 3 directly with Al instead of a W plug; it also carries the bond pads.,mixed
+Name the step in each flow where the wafer is first planarized globally.,Flow A: never (BPSG reflow is local). Flow B: STI CMP (B11). Flow C: STI CMP (C28).,mixed
+Why are well implants done through a screen oxide or pad stack and not on bare silicon?,"The screen protects the surface from implanter contamination and sputtered metals, randomizes ion directions to reduce channeling, and can be stripped with the damaged layer.",mixed
+Describe self-aligned dual damascene (embedded hard mask) in three sentences.,"The via pattern is etched only into a thin SiC layer in the middle of the stack. The upper dielectric is then coated, and the trench is patterned on a flat surface. One etch forms the trench (stopping on SiC) and continues through the SiC holes to form the via, which is automatically confined to the trench.",mixed
+Why do SOI S/D implants have to avoid amorphizing the whole silicon film?,"Solid-phase epitaxial regrowth needs a crystalline seed below; the BOX is amorphous, so a fully amorphized film regrows polycrystalline with high resistance.",mixed
+What is the purpose of each layer in a Cr/Cu/Au UBM?,Cr: adhesion and barrier; Cu: solder-wettable layer that forms intermetallics with Sn; Au: oxidation protection until reflow.,mixed
+Why did BPSG reflow disappear from the PMD in Flow C?,Its 800 to 900 °C budget would damage CoSi2 and shallow junctions; CMP provides better (global) planarity at low temperature.,mixed
+Black's equation: by what factor does EM lifetime change if J doubles (n = 2) and temperature rises from 85 °C to 105 °C (Ea = 0.9 eV)?,Current: 1/4. Temperature: exp[(0.9/8.617×10⁻⁵)(1/378 − 1/358)] = exp(−1.54) ≈ 0.21. Total ≈ 0.054: about 19 × shorter.,mixed
+List the masks of Flow A in order and say which are critical.,"Active/LOCOS (critical), N-well, gate (most critical), n+ select, p+ select, contact (critical), metal (critical), plus the implied pad mask.",mixed

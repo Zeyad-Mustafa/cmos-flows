@@ -1,0 +1,336 @@
+# Master checklist of every process step, in the order given in the course spec.
+# scripts/check.py fails if any ID lacks a "### <ID> " section in its flow doc
+# or a figure at figures/<flow>/<ID>.svg.
+# File-safe IDs: "C50/51" is stored as C50_51.
+
+flows:
+  A:
+    doc: docs/flow-A-locos.md
+    figdir: figures/A
+    title: "Early CMOS with LOCOS (1980s, 3 to 0.8 um, 7 masks, 1 metal)"
+    steps:
+      - {id: A1,  name: Wafer clean}
+      - {id: A2,  name: Pad oxidation}
+      - {id: A3,  name: LPCVD silicon nitride}
+      - {id: A4,  name: Photoresist coating}
+      - {id: A5,  name: "Mask 1 (LOCOS/active) alignment"}
+      - {id: A6,  name: Exposure}
+      - {id: A7,  name: Development}
+      - {id: A8,  name: Etch nitride}
+      - {id: A9,  name: Strip photoresist}
+      - {id: A10, name: "Isolation (p+ channel-stop) implantation"}
+      - {id: A11, name: LOCOS oxidation}
+      - {id: A12, name: "Strip nitride and pad oxide, clean"}
+      - {id: A13, name: Screen oxidation}
+      - {id: A14, name: Photoresist coating}
+      - {id: A15, name: "Mask 2 (N-well) alignment"}
+      - {id: A16, name: Exposure}
+      - {id: A17, name: Development}
+      - {id: A18, name: "N-well implantation (phosphorus)"}
+      - {id: A19, name: Strip photoresist, note: "slide says 'Trip Photoresist'; slide numbers two steps '13'"}
+      - {id: A20, name: N-well drive-in}
+      - {id: A21, name: Strip screen oxide}
+      - {id: A22, name: Grow sacrificial oxide}
+      - {id: A23, name: Strip sacrificial oxide}
+      - {id: A24, name: Grow gate oxide}
+      - {id: A25, name: Deposit polysilicon}
+      - {id: A26, name: Photoresist coating}
+      - {id: A27, name: "Mask 3 (gate & local interconnect) alignment"}
+      - {id: A28, name: Exposure}
+      - {id: A29, name: Development}
+      - {id: A30, name: Etch polysilicon}
+      - {id: A31, name: Strip photoresist}
+      - {id: A32, name: Photoresist coating}
+      - {id: A33, name: "Mask 4 (n-source/drain) alignment"}
+      - {id: A34, name: Exposure}
+      - {id: A35, name: Development, note: "slides number three steps '35'"}
+      - {id: A36, name: "n+ S/D implantation (phosphorus or arsenic)"}
+      - {id: A37, name: Strip photoresist}
+      - {id: A38, name: Photoresist coating}
+      - {id: A39, name: "Mask 5 (p-source/drain) alignment and exposure"}
+      - {id: A40, name: Development}
+      - {id: A41, name: "p+ S/D implantation (boron)"}
+      - {id: A42, name: Strip photoresist}
+      - {id: A43, name: "Anneal (dopant activation)"}
+      - {id: A44, name: LPCVD barrier nitride}
+      - {id: A45, name: CVD BPSG}
+      - {id: A46, name: BPSG reflow}
+      - {id: A47, name: Photoresist coating}
+      - {id: A48, name: "Mask 6 (contact) exposure"}
+      - {id: A49, name: Development}
+      - {id: A50, name: Contact etch}
+      - {id: A51, name: Strip photoresist}
+      - {id: A52, name: "Metal deposition (Al-Cu-Si sputtering)"}
+      - {id: A53, name: Photoresist coating}
+      - {id: A54, name: "Mask 7 (metal) exposure"}
+      - {id: A55, name: Development}
+      - {id: A56, name: Etch metal}
+      - {id: A57, name: Strip photoresist}
+      - {id: A58, name: "CVD USG (passivation 1)"}
+      - {id: A59, name: "CVD silicon nitride (passivation 2)", note: "slide says 'Nitrate'"}
+      - {id: A60, name: Bond-pad opening, implied: true}
+
+  B:
+    doc: docs/flow-B-sti.md
+    figdir: figures/B
+    title: "CMOS with STI, Ti salicide, W plugs, 4-layer Al-Cu (1990s, 18 masks)"
+    steps:
+      - {id: B1,  name: "Epitaxial deposition (P-epi on P-wafer)"}
+      - {id: B1a, name: "Pad oxide + nitride (well implants pass through)", implied: true}
+      - {id: B2,  name: "Mask 1 N-well: PR coat, align/expose, develop"}
+      - {id: B3,  name: "N-well implantation (phosphorus)"}
+      - {id: B4,  name: "Mask 2 P-well: PR coat, align/expose, develop"}
+      - {id: B5,  name: "P-well implantation (boron)"}
+      - {id: B6,  name: "Strip PR, strip nitride/pad oxide, well drive-in"}
+      - {id: B7,  name: "Pad oxidation, LPCVD nitride"}
+      - {id: B8,  name: "Mask 3 STI: PR, align/expose, develop"}
+      - {id: B9,  name: "Etch nitride, pad oxide, and silicon trench"}
+      - {id: B9a, name: Trench liner oxidation, implied: true}
+      - {id: B10, name: HDP-CVD USG trench fill}
+      - {id: B11, name: "CMP USG, stop on nitride"}
+      - {id: B12, name: "Strip nitride and pad oxide, clean"}
+      - {id: B13, name: "Mask 4: N-channel VT adjust implant"}
+      - {id: B14, name: "Mask 5: P-channel VT adjust implant", note: "slide labels both 'Mask 4'; check dopant species"}
+      - {id: B15, name: "Gate oxidation, LPCVD polysilicon"}
+      - {id: B16, name: "Mask 6: gate & local interconnect"}
+      - {id: B17, name: "Etch polysilicon, strip PR"}
+      - {id: B18, name: "Mask 7: N-channel LDD"}
+      - {id: B19, name: "N-channel LDD implantation (arsenic)"}
+      - {id: B20, name: "Mask 8: P-channel LDD"}
+      - {id: B21, name: "P-channel LDD implantation (BF2+)"}
+      - {id: B22, name: "Sidewall spacer: USG deposition + anisotropic etchback"}
+      - {id: B23, name: N-channel source/drain implantation, note: "no mask number on slide"}
+      - {id: B24, name: "Mask 9: P-channel S/D, boron implantation, S/D anneal"}
+      - {id: B25, name: Titanium salicide}
+      - {id: B26, name: "PMD: barrier nitride, BPSG deposition and reflow"}
+      - {id: B27, name: "Mask 10: contact hole"}
+      - {id: B28, name: "Contact etch (BPSG etch)"}
+      - {id: B29, name: "Ti/TiN deposition, W CVD, W CMP (W plugs)"}
+      - {id: B30, name: "Al-Cu alloy deposition, TiN ARC"}
+      - {id: B31, name: "Mask 11: Metal 1"}
+      - {id: B32, name: Metal etch}
+      - {id: B33, name: "IMD1: PE-TEOS USG dep/etch/dep/CMP"}
+      - {id: B34, name: "Mask 12: Via 1"}
+      - {id: B35, name: Via etch}
+      - {id: B36, name: "W deposition/CMP, Al-Cu deposition (Metal 2)"}
+      - {id: B37, name: "Mask 13: Metal 2"}
+      - {id: B38, name: Etch Metal 2}
+      - {id: B39, name: "IMD2: USG dep/etch/dep/CMP"}
+      - {id: B40, name: "Mask 14: Via 2"}
+      - {id: B41, name: Via 2 etch}
+      - {id: B42, name: "W plug, Metal 3 deposition"}
+      - {id: B43, name: "Mask 15: Metal 3"}
+      - {id: B44, name: "Metal etch, PR strip, metal anneal"}
+      - {id: B45, name: "IMD3: PE-TEOS USG dep/etch/dep/CMP"}
+      - {id: B46, name: "Mask 16: Via 3"}
+      - {id: B47, name: "Via 3 etch, PR strip"}
+      - {id: B48, name: "Metal 4 deposition (Ti/TiN + Al-Cu fills via, no W plug)"}
+      - {id: B49, name: "Mask 17: Metal 4"}
+      - {id: B50, name: Etch Metal 4}
+      - {id: B51, name: "Passivation: USG + silicon nitride"}
+      - {id: B52, name: "Mask 18: bonding pad"}
+      - {id: B53, name: "Etch bonding pad, strip PR"}
+      - {id: B54, name: Final cross-section}
+
+  C:
+    doc: docs/flow-C-soi-cu-lowk.md
+    figdir: figures/C
+    title: "State of the art 2000s: SOI, STI, Co salicide, 5-level Cu/low-k, C4 bumps"
+    steps:
+      - {id: C1,   name: Bare P-wafer}
+      - {id: C2,   name: High-current oxygen ion implantation (SIMOX)}
+      - {id: C3,   name: "High-temperature anneal, buried SiO2 forms", note: "slide repeats the C2 title"}
+      - {id: C4,   name: Wafer clean}
+      - {id: C5,   name: Epitaxial silicon deposition}
+      - {id: C6,   name: Wafer clean}
+      - {id: C7,   name: "Oxidation, screen oxide"}
+      - {id: C8,   name: PR coating and baking}
+      - {id: C9,   name: "Mask 0: alignment marks"}
+      - {id: C10,  name: Exposure}
+      - {id: C11,  name: "PEB, development, inspection"}
+      - {id: C12,  name: "Etch oxide, etch silicon (marks)"}
+      - {id: C13,  name: Strip PR}
+      - {id: C14,  name: Strip screen oxide}
+      - {id: C15,  name: Wafer clean}
+      - {id: C16,  name: "Oxidation, pad oxide"}
+      - {id: C17,  name: LPCVD silicon nitride}
+      - {id: C18,  name: PR coating and baking}
+      - {id: C19,  name: "Mask 1: STI"}
+      - {id: C20,  name: Alignment and exposure}
+      - {id: C21,  name: "PEB, development, inspection"}
+      - {id: C22,  name: Etch nitride and pad oxide}
+      - {id: C23,  name: "Strip PR (nitride becomes the hard mask)"}
+      - {id: C24,  name: "Etch silicon (down to buried oxide)"}
+      - {id: C25,  name: Wafer clean}
+      - {id: C26,  name: "Oxidation, barrier (liner) oxide"}
+      - {id: C27,  name: HDP-CVD USG}
+      - {id: C28,  name: CMP USG}
+      - {id: C29a, name: Strip nitride, note: "both numbered 29 on slide"}
+      - {id: C29b, name: Strip pad oxide}
+      - {id: C30,  name: Wafer clean}
+      - {id: C31,  name: "Oxidation, sacrificial oxide", note: "slide says 'Sactificial'"}
+      - {id: C32,  name: PR coating and baking}
+      - {id: C33,  name: "Mask 2: N-well"}
+      - {id: C34,  name: Alignment and exposure}
+      - {id: C35,  name: "PEB, development, inspection"}
+      - {id: C36,  name: "N-well implantation (P+)"}
+      - {id: C37,  name: "PMOS VT adjust implantation (B+)"}
+      - {id: C38,  name: Strip PR}
+      - {id: C39,  name: PR coating and baking}
+      - {id: C40,  name: "Mask 3: P-well"}
+      - {id: C41,  name: Alignment and exposure}
+      - {id: C42,  name: "PEB, development, inspection"}
+      - {id: C43,  name: "P-well implantation (B+)"}
+      - {id: C44,  name: "NMOS VT adjust implantation (P+)"}
+      - {id: C45,  name: Strip PR}
+      - {id: C46,  name: Strip sacrificial oxide}
+      - {id: C47,  name: Wafer clean}
+      - {id: C48,  name: Gate oxidation}
+      - {id: C49,  name: LPCVD amorphous silicon}
+      - {id: C50_51, name: PR coating and baking, note: "slides 50/53/54 mislabeled 'LP-CVD amorphous silicon'; step 52 missing"}
+      - {id: C53,  name: "Mask 4: gate & local interconnect"}
+      - {id: C54,  name: Alignment and exposure}
+      - {id: C55,  name: "PEB, development, inspection"}
+      - {id: C56,  name: Etch amorphous silicon}
+      - {id: C57,  name: Strip PR}
+      - {id: C58,  name: Wafer clean}
+      - {id: C59,  name: "Polysilicon annealing (a-Si to poly) and oxidation"}
+      - {id: C60,  name: PR coating and baking}
+      - {id: C61,  name: "Mask 5: NMOS LDD"}
+      - {id: C62,  name: Alignment and exposure}
+      - {id: C63,  name: "PEB, development, inspection"}
+      - {id: C64,  name: "NMOS LDD implantation (Sb+)"}
+      - {id: C65,  name: Strip PR}
+      - {id: C66,  name: PR coating and baking}
+      - {id: C67,  name: "Mask 6: PMOS LDD"}
+      - {id: C68,  name: Alignment and exposure}
+      - {id: C69,  name: "PEB, development, inspection"}
+      - {id: C70,  name: "PMOS LDD implantation (BF2+)"}
+      - {id: C71,  name: Strip PR}
+      - {id: C72,  name: "CVD USG, CVD nitride"}
+      - {id: C73,  name: "Nitride and USG etchback, sidewall spacers"}
+      - {id: C74,  name: PR coating and baking}
+      - {id: C75,  name: "Mask 7: NMOS S/D"}
+      - {id: C76,  name: Alignment and exposure}
+      - {id: C77,  name: "PEB, development, inspection"}
+      - {id: C78,  name: "NMOS S/D implantation (As+)"}
+      - {id: C79,  name: Strip PR}
+      - {id: C80,  name: PR coating and baking}
+      - {id: C81,  name: "Mask 8: PMOS S/D"}
+      - {id: C82,  name: Alignment and exposure}
+      - {id: C83,  name: "PEB, development, inspection"}
+      - {id: C84,  name: "PMOS S/D implantation (B+)"}
+      - {id: C85,  name: Strip PR}
+      - {id: C86,  name: "Rapid thermal annealing (activation)"}
+      - {id: C87,  name: "Argon sputtering etch (native oxide removal)"}
+      - {id: C88,  name: Co and TiN sputtering deposition}
+      - {id: C89,  name: "Rapid thermal annealing (CoSi2 formation)"}
+      - {id: C90,  name: Strip TiN and unreacted Co}
+      - {id: C91,  name: "PECVD nitride (contact etch stop)"}
+      - {id: C92,  name: HDP-CVD PSG}
+      - {id: C93,  name: CMP PSG}
+      - {id: C94,  name: PR coating and baking}
+      - {id: C95,  name: "Mask 9: contact and local interconnect"}
+      - {id: C96,  name: Alignment and exposure}
+      - {id: C97,  name: "PEB, development, inspection"}
+      - {id: C98,  name: Etch PSG}
+      - {id: C99,  name: Strip PR}
+      - {id: C100, name: Argon sputtering etch, note: "slide numbering jumps 100 to 110"}
+      - {id: C110, name: "Ti and TiN sputtering (glue/barrier)"}
+      - {id: C111, name: Tungsten CVD}
+      - {id: C112, name: "W, TiN, Ti CMP"}
+      - {id: C113, name: PECVD SiC seal layer}
+      - {id: C114, name: SOD coating}
+      - {id: C115, name: SOD cure}
+      - {id: C116, name: PECVD SiC etch stop}
+      - {id: C117, name: SOD coating and curing}
+      - {id: C118, name: PE-TEOS cap}
+      - {id: C119, name: PR coating and baking}
+      - {id: C120, name: "Mask 10: Via 1"}
+      - {id: C121, name: Alignment and exposure}
+      - {id: C122, name: "PEB, development, inspection (+ partial via etch, implied)"}
+      - {id: C123, name: Strip PR}
+      - {id: C124, name: PR coating and baking}
+      - {id: C125, name: "Mask 11: Metal trench 1"}
+      - {id: C126, name: Alignment and exposure}
+      - {id: C127, name: "PEB, development, inspection"}
+      - {id: C128, name: "Etch trench (and complete via)"}
+      - {id: C129, name: Strip PR}
+      - {id: C130, name: Argon sputtering clean}
+      - {id: C131, name: Ta/TaN barrier PVD}
+      - {id: C132, name: Cu seed PVD}
+      - {id: C133, name: Bulk Cu electrochemical plating}
+      - {id: C134, name: Copper anneal}
+      - {id: C135, name: "Cu, Ta, TaN CMP"}
+      - {id: C136, name: PECVD SiC seal layer}
+      - {id: C137, name: SOD coating}
+      - {id: C138, name: SOD curing}
+      - {id: C139, name: PECVD SiC etch stop}
+      - {id: C140, name: SOD coating and curing}
+      - {id: C141, name: PE-TEOS cap}
+      - {id: C142, name: PR coating and baking}
+      - {id: C143, name: "Mask 12: Metal trench 2"}
+      - {id: C144, name: Alignment and exposure}
+      - {id: C145, name: "PEB, development, inspection"}
+      - {id: C146, name: "Etch trench, stop on SiC"}
+      - {id: C147, name: Strip PR}
+      - {id: C148, name: PR coating and baking}
+      - {id: C149, name: "Mask 13: Via 2"}
+      - {id: C150, name: Alignment and exposure}
+      - {id: C151, name: "PEB, development, inspection"}
+      - {id: C152, name: Via 2 etch}
+      - {id: C153, name: Strip PR}
+      - {id: C154, name: Hydrogen plasma clean}
+      - {id: C155a, name: Ta/TaN barrier PVD}
+      - {id: C155b, name: Cu seed PVD}
+      - {id: C156a, name: Bulk Cu ECP}
+      - {id: C156b, name: Copper anneal}
+      - {id: C157, name: "Cu, Ta, TaN CMP (Copper 2)"}
+      - {id: C158, name: "PECVD SiC seal, SOD coating and curing"}
+      - {id: C159, name: PECVD SiC etch stop}
+      - {id: C160, name: PR coating and baking}
+      - {id: C161, name: "Mask 14: Via 3"}
+      - {id: C162, name: Alignment and exposure}
+      - {id: C163a, name: "PEB, development, inspection", note: "slides number two steps '163' and two '164'"}
+      - {id: C164a, name: "Etch SiC only (embedded via hard mask)"}
+      - {id: C163b, name: Strip PR}
+      - {id: C164b, name: "SOD coating and curing, PE-TEOS cap"}
+      - {id: C165, name: PR coating and baking}
+      - {id: C166, name: "Mask 15: Metal trench 3"}
+      - {id: C167, name: Alignment and exposure}
+      - {id: C168, name: "PEB, development, inspection"}
+      - {id: C169, name: "Dielectric etch (trench + via through embedded SiC hard mask)"}
+      - {id: C170, name: Strip PR}
+      - {id: C171, name: Hydrogen plasma clean}
+      - {id: C171a, name: "Ta/TaN, Cu seed, ECP, anneal, CMP (Copper 3)", implied: true}
+      - {id: C172, name: "SiC, SOD, SiC, SOD, PE-TEOS stack"}
+      - {id: C173, name: "PR coating, A&E, PEB, development (Via 4)"}
+      - {id: C174, name: Via 4 etch}
+      - {id: C175, name: Strip PR}
+      - {id: C176, name: "PR coating, A&E, PEB, development (Trench 4)"}
+      - {id: C177, name: Etch trench}
+      - {id: C178a, name: "Strip PR / hydrogen plasma clean"}
+      - {id: C179a, name: "Cu, Ta, TaN deposition and CMP (Copper 4)"}
+      - {id: C178b, name: "SiC, SOD, SiC, SOD, PE-TEOS"}
+      - {id: C179b, name: "PR coating, A&E, PEB, development (Via 5)"}
+      - {id: C180, name: Etch Via 5}
+      - {id: C181, name: Strip PR}
+      - {id: C182, name: "PR coating, A&E, PEB, development (Trench 5)"}
+      - {id: C183, name: Dielectric etch}
+      - {id: C184, name: Strip PR}
+      - {id: C185, name: Hydrogen plasma clean}
+      - {id: C186, name: "Ta/TaN, Cu seed, ECP, anneal, CMP (Copper 5)", note: "slide mislabels this 'Strip PR'"}
+      - {id: C187, name: "PECVD passivation: nitride, PSG, nitride"}
+      - {id: C188, name: "PR coating, A&E, PEB, development (pad)"}
+      - {id: C189, name: Etch passivation layers}
+      - {id: C190, name: Strip PR}
+      - {id: C191, name: Polyimide coating, note: "slides say 'polyamide'"}
+      - {id: C192, name: Polyimide pad opening, note: "slide says 'Strip polyamide'"}
+      - {id: C193, name: Argon sputtering etch}
+      - {id: C194, name: "Cr, Cu, Au liner (under-bump metallurgy)"}
+      - {id: C195, name: Lead-tin alloy coating}
+      - {id: C196, name: "PR coating, A&E, PEB, development"}
+      - {id: C197, name: "Metal etch (UBM)"}
+      - {id: C198, name: Strip PR}
+      - {id: C199, name: "Lead-tin alloy reflow, solder bump"}
+      - {id: C200, name: Final cross-section with all layers labeled}

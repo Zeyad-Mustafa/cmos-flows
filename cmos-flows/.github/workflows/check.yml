@@ -1,0 +1,56 @@
+name: Check figures, links, and step IDs
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      rebuild:
+        description: "Rebuild all figures from the model (slow, about 20 min)"
+        type: boolean
+        default: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Build figures (Flow A always; all flows on manual rebuild or when the model changes)
+        run: |
+          if [ "${{ github.event.inputs.rebuild }}" = "true" ] || \
+             git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -qE '^(xsection/|scripts/build_figures.py|steps.yaml)'; then
+            python scripts/build_figures.py A B C
+          else
+            python scripts/build_figures.py A
+          fi
+
+      - name: Every step ID has a doc section and a figure
+        run: python scripts/check.py
+
+      - name: Generated pages are up to date
+        run: |
+          python scripts/gen_masks.py
+          python scripts/gen_qbank.py
+          python scripts/gen_viewer.py
+          git diff --exit-code -- docs/masks.md docs/question-bank.md flashcards/anki.csv interactive/viewer.html \
+            || (echo "Run the gen_*.py scripts and commit the result." && exit 1)
+
+      - name: No en or em dashes in text
+        run: |
+          export LC_ALL=C.UTF-8
+          if grep -rnP "[\x{2013}\x{2014}]" docs README.md; then echo "Dashes found"; exit 1; fi
+
+      - name: Check links (local files)
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: --offline --no-progress 'docs/**/*.md' README.md
+          fail: true
+
+      - name: Site builds
+        run: mkdocs build

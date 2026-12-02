@@ -1,0 +1,64 @@
+site_name: CMOS process flows A, B, C
+site_description: Step-by-step CMOS process flows (LOCOS, STI, SOI Cu/low-k) with a cross-section for every step
+site_author: Zeyad
+copyright: Text and figures © Zeyad, CC BY 4.0; code MIT
+docs_dir: docs
+use_directory_urls: false
+
+theme:
+  name: material
+  font: false   # system fonts; no external font requests
+  features:
+    - navigation.sections
+    - navigation.top
+    - toc.follow
+    - search.highlight
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle: {icon: material/brightness-7, name: Dark mode}
+    - scheme: slate
+      toggle: {icon: material/brightness-4, name: Light mode}
+
+markdown_extensions:
+  - tables
+  - toc:
+      permalink: true
+      toc_depth: 3
+  - attr_list
+  - md_in_html
+  - admonition
+
+validation:
+  links:
+    not_found: info
+    unrecognized_links: info
+
+nav:
+  - Overview: index.md
+  - Flows:
+      - "Flow A: LOCOS (1980s)": flow-A-locos.md
+      - "Flow B: STI, W plugs, Al-Cu (1990s)": flow-B-sti.md
+      - "Flow C: SOI, Cu/low-k, C4 (2000s)": flow-C-soi-cu-lowk.md
+  - Unit processes:
+      - modules/index.md
+      - Thermal oxidation: modules/oxidation.md
+      - LPCVD: modules/lpcvd.md
+      - PECVD: modules/pecvd.md
+      - HDP-CVD: modules/hdp-cvd.md
+      - Lithography: modules/lithography.md
+      - Wet and dry etch: modules/etch.md
+      - Ion implantation: modules/implantation.md
+      - RTP: modules/rtp.md
+      - Sputtering: modules/sputtering.md
+      - Tungsten CVD: modules/w-cvd.md
+      - Cu electroplating: modules/ecp.md
+      - CMP: modules/cmp.md
+      - Spin-on dielectrics: modules/sod.md
+  - Study:
+      - Comparison A/B/C: comparison.md
+      - Masks: masks.md
+      - Glossary: glossary.md
+      - Calculations: calculations.md
+      - Question bank: question-bank.md
+  - After Flow C (today): today.md

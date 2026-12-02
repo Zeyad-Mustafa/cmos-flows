@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="450.83386pt" viewBox="0 0 864 450.83386" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 450.83386 
+L 864 450.83386 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 721.339535 350.539535 
+L 721.339535 223.23014 
+L 142.660465 223.23014 
+L 142.660465 350.539535 
+z
+" clip-path="url(#p7918e70363)" style="fill: #d9d5cc; stroke: #444444; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 142.660465 379.473488 
+L 239.106977 379.473488 
+" clip-path="url(#p7918e70363)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="190.883721" y="370.727582" transform="rotate(-0 190.883721 370.727582)">5 µm</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="250.680558" y="381.292121" transform="rotate(-0 250.680558 381.292121)">vertical exaggeration x3; films thinner than ~0.1 µm drawn thicker than scale; schematic, not a simulation</text>
+   </g>
+   <g id="text_3">
+    <g id="patch_3">
+     <path d="M 222.727334 343.616246 
+L 294.065224 343.616246 
+Q 294.965224 343.616246 294.965224 342.716246 
+L 294.965224 335.215661 
+Q 294.965224 334.315661 294.065224 334.315661 
+L 222.727334 334.315661 
+Q 221.827334 334.315661 221.827334 335.215661 
+L 221.827334 342.716246 
+Q 221.827334 343.616246 222.727334 343.616246 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="258.396279" y="340.914489" transform="rotate(-0 258.396279 340.914489)">p-type Si substrate</text>
+   </g>
+  </g>
+  <g id="text_4">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.28" y="18.517969" transform="rotate(-0 17.28 18.517969)">A1: Wafer clean</text>
+  </g>
+  <g id="text_5">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="17.28" y="38.895859" transform="rotate(-0 17.28 38.895859)">Flow A: early CMOS with LOCOS (1980s)   |   RCA clean (SC-1, SC-2) + dilute HF; no layer change</text>
+  </g>
+  <g id="text_6">
+   <text style="font-style: italic; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #555555" x="851.04" y="443.381862" transform="rotate(-0 851.04 443.381862)">© Zeyad</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_4">
+    <path d="M 387.577891 442.85222 
+L 398.777891 442.85222 
+L 398.777891 437.95222 
+L 387.577891 437.95222 
+z
+" style="fill: #d9d5cc; stroke: #444444; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="404.377891" y="442.85222" transform="rotate(-0 404.377891 442.85222)">Si substrate (p-type)</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7918e70363">
+   <rect x="17.28" y="61.2" width="829.44" height="335.63386"/>
+  </clipPath>
+ </defs>
+</svg>

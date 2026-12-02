@@ -1,0 +1,262 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="552.541091pt" viewBox="0 0 864 552.541091" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 552.541091 
+L 864 552.541091 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 683.345455 318.899468 
+L 683.345455 438.218182 
+L 180.654545 438.218182 
+L 180.654545 318.899468 
+z
+" clip-path="url(#p1c4673a87d)" style="fill: #d9d5cc; stroke: #444444; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 180.654545 315.883322 
+L 683.345455 315.883322 
+L 683.345455 318.899468 
+L 180.654545 318.899468 
+z
+" clip-path="url(#p1c4673a87d)" style="fill: #fff2b3; stroke: #b59b2e; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 180.654545 304.572777 
+L 683.345455 304.572777 
+L 683.345455 315.883322 
+L 180.654545 315.883322 
+z
+" clip-path="url(#p1c4673a87d)" style="fill: #7cc47c; stroke: #2e6b2e; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 180.654545 318.899468 
+L 683.345455 318.899468 
+L 683.345455 377.895273 
+L 180.654545 377.895273 
+z
+" clip-path="url(#p1c4673a87d)" style="fill: #ece2c6; stroke: #444444; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 180.654545 475.92 
+L 306.327273 475.92 
+" clip-path="url(#p1c4673a87d)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="243.490909" y="465.069806" transform="rotate(-0 243.490909 465.069806)">5 µm</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="321.408" y="477.738633" transform="rotate(-0 321.408 477.738633)">vertical exaggeration x3; films thinner than ~0.1 µm drawn thicker than scale; schematic, not a simulation</text>
+   </g>
+   <g id="line2d_2">
+    <path d="M 181.659927 315.883322 
+L 683.345455 315.883322 
+L 683.345455 318.899468 
+L 180.654545 318.899468 
+L 180.654545 315.883322 
+L 181.659927 315.883322 
+L 181.659927 315.883322 
+" clip-path="url(#p1c4673a87d)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 182.162618 304.572777 
+L 683.345455 304.572777 
+L 683.345455 315.883322 
+L 180.654545 315.883322 
+L 180.654545 304.572777 
+L 182.162618 304.572777 
+L 182.162618 304.572777 
+" clip-path="url(#p1c4673a87d)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 180.654545 318.74866 
+L 180.654545 317.572364 
+L 683.345455 317.572364 
+" clip-path="url(#p1c4673a87d)" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 180.654545 317.572364 
+L 683.345455 317.572364 
+L 683.345455 318.74866 
+" clip-path="url(#p1c4673a87d)" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 1.2"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 168.087273 317.391395 
+L 306.327273 317.391395 
+" clip-path="url(#p1c4673a87d)" style="fill: none; stroke: #333333; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 306.327273 317.391395 
+" clip-path="url(#p1c4673a87d)" style="fill: none; stroke: #333333; stroke-width: 1.5; stroke-linecap: square"/>
+    <defs>
+     <path id="mb0bc10e343" d="M 0 1.1 
+C 0.291723 1.1 0.571538 0.984097 0.777817 0.777817 
+C 0.984097 0.571538 1.1 0.291723 1.1 0 
+C 1.1 -0.291723 0.984097 -0.571538 0.777817 -0.777817 
+C 0.571538 -0.984097 0.291723 -1.1 0 -1.1 
+C -0.291723 -1.1 -0.571538 -0.984097 -0.777817 -0.777817 
+C -0.984097 -0.571538 -1.1 -0.291723 -1.1 0 
+C -1.1 0.291723 -0.984097 0.571538 -0.777817 0.777817 
+C -0.571538 0.984097 -0.291723 1.1 0 1.1 
+z
+" style="stroke: #333333"/>
+    </defs>
+    <g clip-path="url(#p1c4673a87d)">
+     <use xlink:href="#mb0bc10e343" x="306.327273" y="317.391395" style="fill: #333333; stroke: #333333"/>
+    </g>
+   </g>
+   <g id="text_3">
+    <g id="patch_6">
+     <path d="M 270.392312 427.787748 
+L 342.262234 427.787748 
+Q 343.162234 427.787748 343.162234 426.887748 
+L 343.162234 419.387162 
+Q 343.162234 418.487162 342.262234 418.487162 
+L 270.392312 418.487162 
+Q 269.492312 418.487162 269.492312 419.387162 
+L 269.492312 426.887748 
+Q 269.492312 427.787748 270.392312 427.787748 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="306.327273" y="425.08599" transform="rotate(-0 306.327273 425.08599)">P-wafer (substrate)</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 297.065945 337.303384 
+L 315.588601 337.303384 
+Q 316.488601 337.303384 316.488601 336.403384 
+L 316.488601 328.902798 
+Q 316.488601 328.002798 315.588601 328.002798 
+L 297.065945 328.002798 
+Q 296.165945 328.002798 296.165945 328.902798 
+L 296.165945 336.403384 
+Q 296.165945 337.303384 297.065945 337.303384 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="306.327273" y="334.601626" transform="rotate(-0 306.327273 334.601626)">P-epi</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_8">
+     <path d="M 293.738406 314.878342 
+L 318.91614 314.878342 
+Q 319.81614 314.878342 319.81614 313.978342 
+L 319.81614 306.477756 
+Q 319.81614 305.577756 318.91614 305.577756 
+L 293.738406 305.577756 
+Q 292.838406 305.577756 292.838406 306.477756 
+L 292.838406 313.978342 
+Q 292.838406 314.878342 293.738406 314.878342 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="306.327273" y="312.176585" transform="rotate(-0 306.327273 312.176585)">Nitride</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: end" x="165.573818" y="319.33993" transform="rotate(-0 165.573818 319.33993)">Pad oxide</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.28" y="18.517969" transform="rotate(-0 17.28 18.517969)">B1a: Pad oxide + nitride (well implants pass through)   (implied step)</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="17.28" y="38.895859" transform="rotate(-0 17.28 38.895859)">Flow B: CMOS with STI, salicide, W plugs, 4-level Al-Cu (1990s)   |   Thin films that the well implants pass through</text>
+  </g>
+  <g id="text_9">
+   <text style="font-style: italic; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #555555" x="851.04" y="543.868606" transform="rotate(-0 851.04 543.868606)">© Zeyad</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_9">
+    <path d="M 187.459922 544.55945 
+L 198.659922 544.55945 
+L 198.659922 539.65945 
+L 187.459922 539.65945 
+z
+" style="fill: #d9d5cc; stroke: #444444; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="204.259922" y="544.55945" transform="rotate(-0 204.259922 544.55945)">Si substrate (p-type)</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 284.704141 544.55945 
+L 295.904141 544.55945 
+L 295.904141 539.65945 
+L 284.704141 539.65945 
+z
+" style="fill: #fff2b3; stroke: #b59b2e; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="301.504141" y="544.55945" transform="rotate(-0 301.504141 544.55945)">SiO2 (thermal)</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 361.239297 544.55945 
+L 372.439297 544.55945 
+L 372.439297 539.65945 
+L 361.239297 539.65945 
+z
+" style="fill: #7cc47c; stroke: #2e6b2e; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="378.039297" y="544.55945" transform="rotate(-0 378.039297 544.55945)">Si3N4 (nitride)</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 437.357734 544.55945 
+L 448.557734 544.55945 
+L 448.557734 539.65945 
+L 437.357734 539.65945 
+z
+" style="fill: #ece2c6; stroke: #444444; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="454.157734" y="544.55945" transform="rotate(-0 454.157734 544.55945)">P-epi</text>
+   </g>
+   <g id="line2d_8">
+    <path d="M 479.845547 542.10945 
+L 485.445547 542.10945 
+L 491.045547 542.10945 
+" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="496.645547" y="544.55945" transform="rotate(-0 496.645547 544.55945)">added / changed this step</text>
+   </g>
+   <g id="line2d_9">
+    <path d="M 596.350703 542.10945 
+L 601.950703 542.10945 
+L 607.550703 542.10945 
+" style="fill: none; stroke-dasharray: 1.2,1.98; stroke-dashoffset: 0; stroke: #7a7a7a; stroke-width: 1.2"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="613.150703" y="544.55945" transform="rotate(-0 613.150703 544.55945)">removed this step</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1c4673a87d">
+   <rect x="17.28" y="61.2" width="829.44" height="437.341091"/>
+  </clipPath>
+ </defs>
+</svg>
