@@ -1,4 +1,4 @@
-# CMOS process flows A, B, C, D: step-by-step study repository
+# CMOS process flows A, B, C, D:  step-by-step study repository
 
 Four complete CMOS process flows explained step by step, from 1980s LOCOS to a 2020s gate-all-around nanosheet flow with backside power, with an original cross-section for **every** step (432 steps, 432 figures), drawn from one consistent geometric model.
 
