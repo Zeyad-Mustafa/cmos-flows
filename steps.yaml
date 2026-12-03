@@ -334,3 +334,128 @@ flows:
       - {id: C198, name: Strip PR}
       - {id: C199, name: "Lead-tin alloy reflow, solder bump"}
       - {id: C200, name: Final cross-section with all layers labeled}
+
+  D:
+    doc: docs/flow-D-gaa-backside.md
+    figdir: figures/D
+    title: "Modern GAA nanosheet CMOS with backside power (2020s, N2/A16 class)"
+    steps:
+      - {id: D1, name: "Bare p-type Si wafer (300 mm)"}
+      - {id: D2, name: "Pre-epitaxy clean and H2 bake"}
+      - {id: D3, name: "SiGe etch-stop layer and Si cap epitaxy"}
+      - {id: D4, name: "High-Ge SiGe epitaxy (future bottom dielectric isolation)"}
+      - {id: D5, name: "Si/SiGe superlattice epitaxy (three channel sheets)"}
+      - {id: D6, name: "Pad oxide and SiN hard mask"}
+      - {id: D7, name: "Mask 1 (fin and active): resist coat and exposure"}
+      - {id: D8, name: "Develop"}
+      - {id: D9, name: "Fin etch: hard mask, stack, and substrate"}
+      - {id: D10, name: "Strip resist and clean"}
+      - {id: D11, name: "STI liner"}
+      - {id: D12, name: "STI fill (flowable CVD oxide) and anneal"}
+      - {id: D13, name: "STI CMP, stop on SiN"}
+      - {id: D14, name: "STI recess (fin reveal)"}
+      - {id: D15, name: "Strip SiN hard mask and pad oxide"}
+      - {id: D16, name: "Dummy gate oxide (ALD)"}
+      - {id: D17, name: "Amorphous Si deposition and CMP"}
+      - {id: D18, name: "Gate hard mask deposition (SiN/SiO2)"}
+      - {id: D19, name: "Mask 2 (dummy gate): resist coat and EUV exposure"}
+      - {id: D20, name: "Develop"}
+      - {id: D21, name: "Etch gate hard mask, strip resist"}
+      - {id: D22, name: "Dummy gate etch (a-Si), stop on dummy oxide"}
+      - {id: D23, name: "Selective removal of the high-Ge SiGe layer"}
+      - {id: D24, name: "Spacer and BDI deposition (low-k, ALD)"}
+      - {id: D25, name: "Spacer etch-back"}
+      - {id: D26, name: "Source/drain recess etch"}
+      - {id: D27, name: "Lateral SiGe indent (for inner spacers)"}
+      - {id: D28, name: "Inner spacer deposition (SiN, ALD)"}
+      - {id: D29, name: "Inner spacer etch-back"}
+      - {id: D30, name: "Mask 3 (backside contact placeholder): resist coat and exposure"}
+      - {id: D31, name: "Develop"}
+      - {id: D32, name: "Placeholder trench etch through BDI and Si cap"}
+      - {id: D33, name: "Strip resist and clean"}
+      - {id: D34, name: "SiGe placeholder epitaxy"}
+      - {id: D35, name: "Epi-block liner deposition (SiN)"}
+      - {id: D36, name: "Mask 4 (NMOS S/D open): resist coat and exposure"}
+      - {id: D37, name: "Develop"}
+      - {id: D38, name: "Etch liner in the NMOS area, strip resist"}
+      - {id: D39, name: "NMOS S/D epitaxy (Si:P)"}
+      - {id: D40, name: "Strip liner"}
+      - {id: D41, name: "Epi-block liner deposition (SiN)"}
+      - {id: D42, name: "Mask 5 (PMOS S/D open): resist coat and exposure"}
+      - {id: D43, name: "Develop"}
+      - {id: D44, name: "Etch liner in the PMOS area, strip resist"}
+      - {id: D45, name: "PMOS S/D epitaxy (SiGe:B)"}
+      - {id: D46, name: "Strip liner"}
+      - {id: D47, name: "Dopant activation anneal (spike and millisecond)"}
+      - {id: D48, name: "Contact etch stop layer (SiN CESL)"}
+      - {id: D49, name: "ILD0 deposition (flowable CVD) and anneal"}
+      - {id: D50, name: "CMP to open the dummy gates"}
+      - {id: D51, name: "Dummy a-Si removal"}
+      - {id: D52, name: "Dummy oxide removal"}
+      - {id: D53, name: "Channel release (selective SiGe etch)"}
+      - {id: D54, name: "Interfacial oxide and HfO2 (ALD)"}
+      - {id: D55, name: "p work-function metal (TiN, ALD)"}
+      - {id: D56, name: "Mask 6 (NMOS gate open): resist coat and exposure"}
+      - {id: D57, name: "Develop"}
+      - {id: D58, name: "Remove p-WFM from the NMOS gates, strip resist"}
+      - {id: D59, name: "n work-function metal (TiAlC + TiN, ALD)"}
+      - {id: D60, name: "Gate fill metal (W) and CMP"}
+      - {id: D61, name: "Gate metal recess"}
+      - {id: D62, name: "SiN gate cap deposition and CMP"}
+      - {id: D63, name: "Mask 7 (drain contact MD): resist coat and exposure"}
+      - {id: D64, name: "Develop"}
+      - {id: D65, name: "Self-aligned contact etch (oxide, then CESL)"}
+      - {id: D66, name: "Strip resist and pre-clean"}
+      - {id: D67, name: "Ti/TiN liner and TiSi silicide anneal"}
+      - {id: D68, name: "Cobalt contact fill and CMP"}
+      - {id: D69, name: "Contact recess and SiC cap"}
+      - {id: D70, name: "MOL etch stop and oxide deposition"}
+      - {id: D71, name: "Mask 8 (gate contact VG, over active): resist coat and exposure"}
+      - {id: D72, name: "Develop"}
+      - {id: D73, name: "VG etch through the gate cap, strip resist"}
+      - {id: D74, name: "Mask 9 (drain via VD): resist coat and exposure"}
+      - {id: D75, name: "Develop"}
+      - {id: D76, name: "VD etch through the contact cap, strip resist"}
+      - {id: D77, name: "Via liner, W fill, and CMP (VG and VD)"}
+      - {id: D78, name: "SiCN etch stop and SiCOH low-k (M0 level)"}
+      - {id: D79, name: "Mask 10 (M0): resist coat and EUV exposure"}
+      - {id: D80, name: "Develop"}
+      - {id: D81, name: "M0 trench etch, strip resist"}
+      - {id: D82, name: "Barrier and liner, Cu fill (ECP), anneal"}
+      - {id: D83, name: "M0 CMP and dielectric cap"}
+      - {id: D84, name: "Low-k and TiN hard mask (V0/M1 level)"}
+      - {id: D85, name: "Mask 11 (M1 trench): resist coat and EUV exposure"}
+      - {id: D86, name: "Develop"}
+      - {id: D87, name: "TiN hard mask etch, strip resist"}
+      - {id: D88, name: "Mask 12 (V0 via): resist coat and EUV exposure"}
+      - {id: D89, name: "Develop"}
+      - {id: D90, name: "Partial via etch"}
+      - {id: D91, name: "Strip resist, trench and via etch (dual damascene)"}
+      - {id: D92, name: "Barrier and liner, Cu fill"}
+      - {id: D93, name: "Cu CMP (removes TiN) and dielectric cap"}
+      - {id: D94, name: "V1 and M2 (repeat of D84 to D93)"}
+      - {id: D95, name: "Upper metal levels (M3 and above)"}
+      - {id: D96, name: "Bonding dielectric deposition and CMP"}
+      - {id: D97, name: "Carrier wafer bonding and anneal"}
+      - {id: D98, name: "Flip the wafer"}
+      - {id: D99, name: "Backside grinding"}
+      - {id: D100, name: "Si removal, stop on the SiGe etch-stop layer"}
+      - {id: D101, name: "Remove the SiGe etch-stop layer"}
+      - {id: D102, name: "Remove the Si cap (placeholders exposed)"}
+      - {id: D103, name: "Backside dielectric deposition"}
+      - {id: D104, name: "Backside CMP (placeholder tips open)"}
+      - {id: D105, name: "Placeholder removal (self-aligned contact holes)"}
+      - {id: D106, name: "Backside contact: silicide, liner, W fill, CMP"}
+      - {id: D107, name: "Backside etch stop and low-k"}
+      - {id: D108, name: "Mask 13 (backside power rail BM0): resist coat and exposure"}
+      - {id: D109, name: "Develop"}
+      - {id: D110, name: "BM0 trench etch, strip resist"}
+      - {id: D111, name: "Barrier, Cu fill, CMP (backside power rails)"}
+      - {id: D112, name: "Backside upper metal (BM1, thick power grid)"}
+      - {id: D113, name: "Passivation (SiN) and polyimide"}
+      - {id: D114, name: "Pad opening"}
+      - {id: D115, name: "UBM and seed sputtering"}
+      - {id: D116, name: "Mask 14 (bump): thick resist, exposure, development"}
+      - {id: D117, name: "Cu pillar and SnAg electroplating"}
+      - {id: D118, name: "Strip resist, etch seed, reflow"}
+      - {id: D119, name: "Final cross-section with all layers labeled"}

@@ -186,6 +186,7 @@ class Overlay:
     implant: str | None = None
     sputter: str | None = None   # text for Ar+ / H2 plasma arrows
     note: str | None = None
+    nodiff: bool = False         # do not outline changes (e.g. wafer flip)
 
 
 # --------------------------------------------------------------------------
@@ -200,6 +201,9 @@ class Wafer:
         self.dops: dict = {}
         self.tags: list[Tag] = []
         self.overlay = Overlay()
+        # air pockets that are real (released nanosheet gaps reached from the
+        # direction normal to the page); heal() leaves them open
+        self.voids = EMPTY
 
     # ---- basic accessors -------------------------------------------------
     def snapshot(self):
@@ -247,8 +251,11 @@ class Wafer:
                 self.set(k, unary_union(keep))
         air = self.air()
         top = box(self.x0, 59, self.x1, 60)
+        keep_v = self.voids.buffer(-1e-3) if not self.voids.is_empty else EMPTY
         for p in polys(air):
             if p.intersects(top):
+                continue
+            if not keep_v.is_empty and p.intersection(keep_v).area > 1e-4:
                 continue
             pb = p.buffer(2e-3)
             best = max(self.mats, key=lambda k: pb.intersection(self.mats[k]).area)
@@ -614,6 +621,33 @@ class Wafer:
         self.overlay.exposure = False
         if not show:
             self.overlay.mask = None
+        return self
+
+    def add_void(self, g):
+        self.voids = clean(unary_union([self.voids, g]))
+        return self
+
+    def flip(self):
+        """Turn the wafer upside down (after bonding to a carrier wafer):
+        z -> -z for every region; the old bottom becomes the new top."""
+        from shapely.affinity import scale
+        top = float(np.nanmax(self.top_profile()))
+        f = lambda g: clean(scale(g, 1.0, -1.0, origin=(0, 0)))
+        self.mats = {k: f(g) for k, g in self.mats.items()}
+        self.dops = {k: f(g) for k, g in self.dops.items()}
+        self.voids = f(self.voids) if not self.voids.is_empty else EMPTY
+        self.zbot = -top
+        new = []
+        for t in self.tags:          # new Tag objects: snapshots share the old ones
+            t = copy.copy(t)
+            if t.which == "top":
+                t.which = "bottom"
+            elif t.which == "bottom":
+                t.which = "top"
+            else:
+                t.which = -float(t.which)
+            new.append(t)
+        self.tags = new
         return self
 
     def top_of(self, key, agg="max"):

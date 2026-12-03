@@ -189,7 +189,7 @@ def build(w: Wafer):
     w.tag("BPSG", "mat", "bpsg", 4.2)
     yield "A45"
     w.reflow("bpsg", sigma=1.0)
-    w.note("Heated ~850 to 950 C: glass flows and smooths the topography")
+    w.note("Heated ~850 to 950 °C: glass flows and smooths the topography")
     yield "A46"
     w.spin_coat("pr", T["pr"])
     w.tag("Photoresist", "mat", "pr", 6.0)

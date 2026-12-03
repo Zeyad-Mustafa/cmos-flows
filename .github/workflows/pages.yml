@@ -33,7 +33,7 @@ jobs:
       - name: Add figures, viewer, flashcards
         run: |
           mkdir -p site/figures
-          for f in A B C; do
+          for f in A B C D; do
             mkdir -p site/figures/$f
             cp figures/$f/*.svg figures/$f/*.gif figures/$f/contact-sheet*.png site/figures/$f/
           done

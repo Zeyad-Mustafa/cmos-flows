@@ -26,7 +26,7 @@ from xsection.render import Frame, render  # noqa: E402
 from xsection.wafer import Overlay  # noqa: E402
 
 MODULES = {"A": "xsection.flows.flow_a", "B": "xsection.flows.flow_b",
-           "C": "xsection.flows.flow_c"}
+           "C": "xsection.flows.flow_c", "D": "xsection.flows.flow_d"}
 
 
 def run_flow(key):
@@ -43,7 +43,7 @@ def run_flow(key):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("flows", nargs="*", default=["A", "B", "C"])
+    ap.add_argument("flows", nargs="*", default=["A", "B", "C", "D"])
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--ve", type=float, default=3.0)
     args = ap.parse_args()
@@ -72,12 +72,17 @@ def main():
         for (sid, st), top in zip(states, tops):
             # same horizontal scale and same bottom for every step; the
             # frame height follows the stack so early steps are not mostly empty
-            fr = Frame(xmin=s0.x0 - 6.5, xmax=s0.x1 + 6.5, zmin=s0.zbot - 0.8,
-                       zmax=max(top + 2.4, s0.zbot + 5.0), ve=args.ve)
+            mg = getattr(mod, "MARGIN", 6.5)
+            fr = Frame(xmin=s0.x0 - mg, xmax=s0.x1 + mg, zmin=st.zbot - 0.8,
+                       zmax=max(top + 2.4, st.zbot + 5.0), ve=getattr(mod, "VE", args.ve))
+            fr.bottom_in = getattr(mod, "BOTTOM_IN", fr.bottom_in)
+            if hasattr(mod, "SCALE"):
+                fr.scale_len, fr.scale_label, fr.scale_note = mod.SCALE
             if not args.only or sid in args.only:
                 meta = dict(id=sid, name=steps.get(sid, {}).get("name", sid),
                             implied=steps.get(sid, {}).get("implied", False),
-                            flow=mod.FLOW)
+                            flow=mod.FLOW, names=getattr(mod, "NAMES", None),
+                            ncol=getattr(mod, "LEGEND_NCOL", None))
                 render(st, prev, meta, fr, [str(out / f"{sid}.svg"), str(out / "png" / f"{sid}.png")])
                 print("drew", sid, flush=True)
             pngs.append(out / "png" / f"{sid}.png")
@@ -86,7 +91,7 @@ def main():
             per = 50   # keep each sheet under ~8000 px tall
             for old in out.glob("contact-sheet*.png"):
                 old.unlink()
-            if len(pngs) <= per:
+            if len(pngs) <= 60:
                 contact_sheet(pngs, out / "contact-sheet.png")
             else:
                 for n in range(0, len(pngs), per):

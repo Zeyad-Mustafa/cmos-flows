@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="864pt" height="386.555294pt" viewBox="0 0 864 386.555294" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 386.555294 
+L 864 386.555294 
+L 864 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 724.743529 158.781176 
+L 724.743529 280.757647 
+L 139.256471 280.757647 
+L 139.256471 158.781176 
+z
+" clip-path="url(#p99d25eed5b)" style="fill: #d9d5cc; stroke: #444444; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 724.743529 143.534118 
+L 139.256471 143.534118 
+L 139.256471 113.04 
+L 724.743529 113.04 
+z
+" clip-path="url(#p99d25eed5b)" style="fill: #d9d5cc; stroke: #444444; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 724.743529 158.781176 
+L 139.256471 158.781176 
+L 139.256471 143.534118 
+L 724.743529 143.534118 
+z
+" clip-path="url(#p99d25eed5b)" style="fill: url(#h761bece477); stroke: #5b3f86; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 724.743529 113.04 
+L 139.256471 113.04 
+L 139.256471 97.792941 
+L 724.743529 97.792941 
+z
+" clip-path="url(#p99d25eed5b)" style="fill: url(#h091a1fe3ab); stroke: #8a6a12; stroke-width: 0.4; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 139.256471 288.381176 
+L 215.491765 288.381176 
+" clip-path="url(#p99d25eed5b)" style="fill: none; stroke: #000000; stroke-width: 2; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="177.374118" y="284.749772" transform="rotate(-0 177.374118 284.749772)">50 nm</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="224.64" y="290.199809" transform="rotate(-0 224.64 290.199809)">1 drawing unit = 10 nm; no vertical exaggeration; films thinner than ~2 nm drawn thicker; schematic, not a simulation</text>
+   </g>
+   <g id="line2d_2">
+    <path d="M 724.743529 113.04 
+L 139.256471 113.04 
+L 139.256471 97.792941 
+L 724.743529 97.792941 
+L 724.743529 113.04 
+" clip-path="url(#p99d25eed5b)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
+   </g>
+   <g id="text_3">
+    <g id="patch_6">
+     <path d="M 386.824998 282.358528 
+L 483.273826 282.358528 
+Q 484.173826 282.358528 484.173826 281.458528 
+L 484.173826 273.957942 
+Q 484.173826 273.057942 483.273826 273.057942 
+L 386.824998 273.057942 
+Q 385.924998 273.057942 385.924998 273.957942 
+L 385.924998 281.458528 
+Q 385.924998 282.358528 386.824998 282.358528 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="435.049412" y="279.65677" transform="rotate(-0 435.049412 279.65677)">p-type Si wafer (300 mm)</text>
+   </g>
+   <g id="text_4">
+    <g id="patch_7">
+     <path d="M 396.954099 151.233822 
+L 473.144724 151.233822 
+Q 474.044724 151.233822 474.044724 150.333822 
+L 474.044724 142.833236 
+Q 474.044724 141.933236 473.144724 141.933236 
+L 396.954099 141.933236 
+Q 396.054099 141.933236 396.054099 142.833236 
+L 396.054099 150.333822 
+Q 396.054099 151.233822 396.954099 151.233822 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="435.049412" y="148.532065" transform="rotate(-0 435.049412 148.532065)">SiGe etch-stop layer</text>
+   </g>
+   <g id="text_5">
+    <g id="patch_8">
+     <path d="M 423.694529 120.739705 
+L 446.404295 120.739705 
+Q 447.304295 120.739705 447.304295 119.839705 
+L 447.304295 112.339119 
+Q 447.304295 111.439119 446.404295 111.439119 
+L 423.694529 111.439119 
+Q 422.794529 111.439119 422.794529 112.339119 
+L 422.794529 119.839705 
+Q 422.794529 120.739705 423.694529 120.739705 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="435.049412" y="118.037947" transform="rotate(-0 435.049412 118.037947)">Si cap</text>
+   </g>
+   <g id="text_6">
+    <g id="patch_9">
+     <path d="M 386.71367 105.492646 
+L 483.385154 105.492646 
+Q 484.285154 105.492646 484.285154 104.592646 
+L 484.285154 97.09206 
+Q 484.285154 96.19206 483.385154 96.19206 
+L 386.71367 96.19206 
+Q 385.81367 96.19206 385.81367 97.09206 
+L 385.81367 104.592646 
+Q 385.81367 105.492646 386.71367 105.492646 
+z
+" style="fill: #ffffff; opacity: 0.65"/>
+    </g>
+    <text style="font-size: 7.5px; font-family: 'DejaVu Sans'; text-anchor: middle" x="435.049412" y="102.790888" transform="rotate(-0 435.049412 102.790888)">High-Ge SiGe (future BDI)</text>
+   </g>
+  </g>
+  <g id="text_7">
+   <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start" x="17.28" y="18.517969" transform="rotate(-0 17.28 18.517969)">D4: High-Ge SiGe epitaxy (future bottom dielectric isolation)</text>
+  </g>
+  <g id="text_8">
+   <text style="font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #333333" x="17.28" y="38.895859" transform="rotate(-0 17.28 38.895859)">Flow D: GAA nanosheet, backside power (2020s, N2/A16 class, schematic)   |   ~55 to 60% Ge: can be removed selectively to the ~25 to 30% Ge layers above</text>
+  </g>
+  <g id="text_9">
+   <text style="font-style: italic; font-size: 8.5px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #555555" x="851.04" y="379.874638" transform="rotate(-0 851.04 379.874638)">© Zeyad</text>
+  </g>
+  <g id="legend_1">
+   <g id="patch_10">
+    <path d="M 190.792031 378.573653 
+L 201.992031 378.573653 
+L 201.992031 373.673653 
+L 190.792031 373.673653 
+z
+" style="fill: #d9d5cc; stroke: #444444; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="207.592031" y="378.573653" transform="rotate(-0 207.592031 378.573653)">Si (substrate, Si cap, channel sheets)</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 346.310156 378.573653 
+L 357.510156 378.573653 
+L 357.510156 373.673653 
+L 346.310156 373.673653 
+z
+" style="fill: url(#h761bece477); stroke: #5b3f86; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="363.110156" y="378.573653" transform="rotate(-0 363.110156 378.573653)">SiGe etch-stop layer</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 442.621406 378.573653 
+L 453.821406 378.573653 
+L 453.821406 373.673653 
+L 442.621406 373.673653 
+z
+" style="fill: url(#h091a1fe3ab); stroke: #8a6a12; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="459.421406" y="378.573653" transform="rotate(-0 459.421406 378.573653)">SiGe, high Ge (~55 to 60%)</text>
+   </g>
+   <g id="line2d_3">
+    <path d="M 565.102813 376.123653 
+L 570.702813 376.123653 
+L 576.302813 376.123653 
+" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start" x="581.902812" y="378.573653" transform="rotate(-0 581.902812 378.573653)">added / changed this step</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p99d25eed5b">
+   <rect x="17.28" y="61.2" width="829.44" height="231.755294"/>
+  </clipPath>
+ </defs>
+ <defs>
+  <pattern id="h761bece477" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#c9b6e4"/>
+   <path d="M -36 36 
+L 36 108 
+M -30 30 
+L 42 102 
+M -24 24 
+L 48 96 
+M -18 18 
+L 54 90 
+M -12 12 
+L 60 84 
+M -6 6 
+L 66 78 
+M 0 0 
+L 72 72 
+M 6 -6 
+L 78 66 
+M 12 -12 
+L 84 60 
+M 18 -18 
+L 90 54 
+M 24 -24 
+L 96 48 
+M 30 -30 
+L 102 42 
+M 36 -36 
+L 108 36 
+" style="fill: #5b3f86; stroke: #5b3f86; stroke-width: 0.5; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+  <pattern id="h091a1fe3ab" patternUnits="userSpaceOnUse" x="0" y="0" width="72" height="72">
+   <rect x="0" y="0" width="73" height="73" fill="#e9c46a"/>
+   <path d="M -36 36 
+L 36 -36 
+M -30 42 
+L 42 -30 
+M -24 48 
+L 48 -24 
+M -18 54 
+L 54 -18 
+M -12 60 
+L 60 -12 
+M -6 66 
+L 66 -6 
+M 0 72 
+L 72 0 
+M 6 78 
+L 78 6 
+M 12 84 
+L 84 12 
+M 18 90 
+L 90 18 
+M 24 96 
+L 96 24 
+M 30 102 
+L 102 30 
+M 36 108 
+L 108 36 
+M -36 36 
+L 36 108 
+M -30 30 
+L 42 102 
+M -24 24 
+L 48 96 
+M -18 18 
+L 54 90 
+M -12 12 
+L 60 84 
+M -6 6 
+L 66 78 
+M 0 0 
+L 72 72 
+M 6 -6 
+L 78 66 
+M 12 -12 
+L 84 60 
+M 18 -18 
+L 90 54 
+M 24 -24 
+L 96 48 
+M 30 -30 
+L 102 42 
+M 36 -36 
+L 108 36 
+" style="fill: #8a6a12; stroke: #8a6a12; stroke-width: 0.5; stroke-linecap: butt; stroke-linejoin: miter"/>
+  </pattern>
+ </defs>
+</svg>

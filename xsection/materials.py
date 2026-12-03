@@ -41,6 +41,32 @@ SOLIDS = {m.key: m for m in [
     Material("polyimide", "Polyimide", "#f0b75a", "", "#8a5a12"),
     Material("ubm", "UBM (Cr/Cu/Au)", "#c9a227", "", "#5c4a10"),
     Material("pbsn", "Pb-Sn solder", "#9da3ad", "++", "#3c4048"),
+    # ---- Flow D (GAA nanosheet, backside power) ----
+    Material("carrier", "Carrier Si wafer (bonded)", "#cfcac0", "\\\\", "#6b665c"),
+    Material("esl", "SiGe etch-stop layer", "#c9b6e4", "\\\\", "#5b3f86"),
+    Material("sige_hi", "SiGe, high Ge (~55 to 60%)", "#e9c46a", "xx", "#8a6a12"),
+    Material("sige", "SiGe, ~25 to 30% Ge (sacrificial)", "#f6e3b4", "--", "#a5822a"),
+    Material("dox", "Dummy gate oxide (SiO2)", "#fff7cc", "", "#b59b2e"),
+    Material("ghm", "Gate hard mask (SiN/SiO2)", "#9fd39f", "|", "#2e6b2e"),
+    Material("spacer", "Low-k spacer and BDI (SiOCN)", "#b7e1cd", "", "#2f7a5a"),
+    Material("inner", "Inner spacer (SiN)", "#4f9f5f", "", "#1f4f2a"),
+    Material("plh", "SiGe placeholder (backside contact)", "#d7b8f0", "//", "#6a3d9a"),
+    Material("eliner", "SiN epi-block liner", "#a8dca8", "", "#2e6b2e"),
+    Material("epin", "n+ S/D epi (Si:P)", "#3567ae", "", "#183058"),
+    Material("epip", "p+ S/D epi (SiGe:B)", "#c0392b", "", "#5e1a13"),
+    Material("cesl", "SiN contact etch stop (CESL)", "#62b062", "", "#245a24"),
+    Material("ild", "ILD oxide (flowable CVD)", "#e6f2e1", "//", "#6f8f4f"),
+    Material("hk", "Interfacial SiO2 + HfO2 (high-k)", "#ffcf33", "", "#8a6a00"),
+    Material("pwf", "p work-function metal (TiN)", "#9b7fd1", "", "#3f2a73"),
+    Material("nwf", "n work-function metal (TiAlC) + TiN", "#46a0a3", "", "#1b4f51"),
+    Material("gcap", "SiN gate cap (self-aligned)", "#7bc67b", "\\\\", "#2e6b2e"),
+    Material("comd", "Cobalt (Co) contact", "#7d96bd", "", "#1d2c45"),
+    Material("sicoh", "SiCOH low-k (k ~2.7 to 3.0)", "#eef7fc", "--", "#6a9bb3"),
+    Material("tinhm", "TiN metal hard mask", "#b8a6e0", "xx", "#4b3a7a"),
+    Material("bliner", "TaN barrier + Co/Ru liner", "#5e4b8b", "", "#2a1f40"),
+    Material("bond", "Bonding dielectric (SiO2/SiCN)", "#f6ead0", "++", "#9a7f3a"),
+    Material("ubm2", "UBM (Ti/Cu seed)", "#c9a227", "", "#5c4a10"),
+    Material("snag", "SnAg solder cap", "#a7adb7", "++", "#3c4048"),
 ]}
 
 DOPANTS = {m.key: m for m in [
@@ -65,3 +91,4 @@ DOPANT_ORDER = list(DOPANTS)
 # per micron than Si, nitride more. Used only to decide where ions land.
 STOPPING = {"pr": 0.6, "pr_x": 0.6, "nitride": 1.3, "oxide": 1.0, "usg": 1.0,
             "poly": 1.0, "asi": 1.0, "si": 1.0, "box": 1.0}
+

@@ -98,7 +98,7 @@ def build(w: Wafer):
     w.dope_layer("pepi", box(X0, -0.8, X1, 0.0))
     w.tag("P-wafer (substrate)", "mat", "si", 5.0, "bottom")
     w.tag("P-epi", "dop", "pepi", 5.0)
-    w.note("Single-crystal p-type Si grown on the wafer (CVD epitaxy, ~1000 to 1150 C)")
+    w.note("Single-crystal p-type Si grown on the wafer (CVD epitaxy, ~1000 to 1150 °C)")
     yield "B1"
     w.oxidize(T["pad"])
     w.deposit("nitride", T["nit"])
@@ -335,7 +335,7 @@ def build(w: Wafer):
     w.untag("Photoresist")
     m_top = w.top_of("alcu")
     w.tag("Metal 3", "mat", "alcu", 10.0, m_top - 0.2)
-    w.note("Etch, strip resist, then ~400 to 450 C anneal")
+    w.note("Etch, strip resist, then ~400 to 450 °C anneal")
     yield "B44"
     imd(w, m_top + T["arc"])
     w.tag("IMD3", "mat", "usg", 5.5, m_top + 0.3)

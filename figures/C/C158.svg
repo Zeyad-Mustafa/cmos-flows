@@ -2239,16 +2239,6 @@ L 289.810286 588.72384
     <text style="font-size: 7px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #555555" x="304.029257" y="590.542473" transform="rotate(-0 304.029257 590.542473)">vertical exaggeration x3; films thinner than ~0.1 µm drawn thicker than scale; schematic, not a simulation</text>
    </g>
    <g id="line2d_2">
-    <path d="M 176.53248 231.827657 
-L 692.681143 231.827657 
-L 692.681143 256.710857 
-L 171.318857 256.710857 
-L 171.318857 231.827657 
-L 176.53248 231.827657 
-L 176.53248 231.827657 
-" clip-path="url(#pd7c417ad69)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
-   </g>
-   <g id="line2d_3">
     <path d="M 692.681143 256.995237 
 L 692.681143 259.554651 
 L 602.86464 259.554651 
@@ -2280,6 +2270,16 @@ L 602.366976 256.710857
 L 602.86464 256.710857 
 L 692.681143 256.710857 
 L 692.681143 256.995237 
+" clip-path="url(#pd7c417ad69)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 176.53248 231.827657 
+L 692.681143 231.827657 
+L 692.681143 256.710857 
+L 171.318857 256.710857 
+L 171.318857 231.827657 
+L 176.53248 231.827657 
+L 176.53248 231.827657 
 " clip-path="url(#pd7c417ad69)" style="fill: none; stroke-dasharray: 4.81,2.08; stroke-dashoffset: 0; stroke: #d6007e; stroke-width: 1.3"/>
    </g>
    <g id="line2d_4">

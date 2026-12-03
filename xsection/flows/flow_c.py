@@ -122,7 +122,7 @@ def build(w: Wafer):
     w.untag("Implanted oxygen")
     w.tag("Buried oxide (BOX)", "mat", "box", 5.0)
     w.tag("Top Si layer", "mat", "si", 5.0, "top")
-    w.note("~1300 C anneal: O precipitates into a continuous SiO2 layer, damage anneals")
+    w.note("~1300 °C anneal: O precipitates into a continuous SiO2 layer, damage anneals")
     yield "C3"
     w.note("Clean before epitaxy")
     yield "C4"
@@ -350,7 +350,7 @@ def build(w: Wafer):
     w.untag("Photoresist")
     yield "C85"
     w.anneal({"nplus": 0.05, "pplus": 0.06, "nminus": 0.02, "pminus": 0.02, "nwell": 0.05, "pwell": 0.05})
-    w.note("Spike / RTA anneal: seconds at ~1000 to 1100 C")
+    w.note("Spike / RTA anneal: seconds at ~1000 to 1100 °C")
     yield "C86"
 
     # ---------------- CoSi2 ----------------
@@ -466,7 +466,7 @@ def build(w: Wafer):
     w.untag("Cu seed")
     w.tag("Electroplated Cu", "mat", "cu", 6.0)
     yield "C133"
-    w.note("~100 to 400 C anneal: grain growth, lower resistivity")
+    w.note("~100 to 400 °C anneal: grain growth, lower resistivity")
     yield "C134"
     cu_cmp(w)
     w.untag("Electroplated Cu")
@@ -653,7 +653,7 @@ def build(w: Wafer):
     yield "C191"
     w.remove_in("polyimide", [PI_OPEN])
     w.overlay.mask = MK[21]
-    w.note("Photosensitive polyimide: exposed and developed, then cured ~350 C")
+    w.note("Photosensitive polyimide: exposed and developed, then cured ~350 °C")
     yield "C192"
     w.overlay.sputter = "Ar+ sputter etch"
     yield "C193"

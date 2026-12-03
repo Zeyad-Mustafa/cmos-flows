@@ -1,6 +1,6 @@
 # Glossary
 
-Acronyms and terms used in the three flows. Where useful, the first step where the term appears is given.
+Acronyms and terms used in the four flows. Where useful, the first step where the term appears is given.
 
 | Term | Meaning |
 |---|---|
@@ -115,3 +115,37 @@ Acronyms and terms used in the three flows. Where useful, the first step where t
 | VT | Threshold voltage |
 | W plug | Tungsten-filled contact or via (B29) |
 | White ribbon | See Kooi effect |
+
+## Terms new in Flow D
+
+| Term | Meaning |
+|---|---|
+| ALD | Atomic layer deposition: self-limiting surface reactions, one atomic layer per cycle; perfectly conformal (D24, D28, D54) |
+| BDI | Bottom dielectric isolation: dielectric layer under the nanosheet stack, made by replacing a high-Ge SiGe layer (D4, D23, D24) |
+| Backside contact | Contact from the back of the wafer directly to the source epi (D105, D106) |
+| BSPDN / BPD | Backside power delivery network: power rails and grid on the back of the wafer (D111, D112) |
+| Carrier wafer | Blank wafer bonded to the front side; holds the thinned device layer (D97) |
+| Channel release | Selective removal of the SiGe between the sheets inside the gate trench (D53) |
+| COAG | Contact over active gate: gate contact placed on the gate above the channel (D71 to D73) |
+| CPP | Contacted gate (poly) pitch: gate line repeat distance including the contact (D19) |
+| Dipole layer | Sub-nm La2O3 or Al2O3 layer driven into the gate dielectric to shift VT without changing the metal thickness (D54) |
+| Edge dummy gate | Gate placed over the fin end so the end source/drain has spacers on both sides (D19) |
+| EOT | Equivalent oxide thickness: SiO2 thickness with the same capacitance as the high-k stack (D54) |
+| EUV | Extreme-ultraviolet lithography at 13.5 nm (D7, D19, D79) |
+| FCVD | Flowable CVD: liquid-like oxide precursor that fills narrow gaps, then cured (D12, D49) |
+| GAA | Gate-all-around: gate surrounds the channel on all sides (nanosheet transistors) |
+| Inner spacer | Dielectric between the gate and the source/drain epi, in the recesses between the sheets (D27 to D29) |
+| MD | Trench contact on the source/drain (D63 to D68) |
+| Nanosheet | Thin horizontal Si channel (about 5 to 7 nm thick, 15 to 70 nm wide) in a GAA stack (D5) |
+| OPL | Organic planarization layer under resist, fills trenches (D56) |
+| Placeholder | Sacrificial SiGe plug under the source, later replaced by the backside contact (D34, D105) |
+| POC | Poly (dummy gate) open CMP (D50) |
+| RMG | Replacement metal gate: dummy gate removed and replaced by high-k and metals (D51 to D62) |
+| SAC | Self-aligned contact: contact etch selective to the gate cap and spacers (D62, D65) |
+| SADP / SAQP | Self-aligned double / quadruple patterning with spacers (D7) |
+| SALELE | Self-aligned litho-etch litho-etch double patterning (D79) |
+| Superlattice | Alternating epitaxial Si and SiGe layers (D5) |
+| TFMHM | Trench-first metal hard mask for dual damascene (D84) |
+| TTV | Total thickness variation of a wafer (D99) |
+| VD / VG | Via to drain contact / via to gate (D71 to D77) |
+| WFM | Work-function metal: sets VT of a metal gate (D55, D59) |

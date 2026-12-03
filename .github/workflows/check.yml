@@ -25,7 +25,7 @@ jobs:
         run: |
           if [ "${{ github.event.inputs.rebuild }}" = "true" ] || \
              git diff --name-only HEAD~1 HEAD 2>/dev/null | grep -qE '^(xsection/|scripts/build_figures.py|steps.yaml)'; then
-            python scripts/build_figures.py A B C
+            python scripts/build_figures.py A B C D
           else
             python scripts/build_figures.py A
           fi

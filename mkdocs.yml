@@ -40,6 +40,7 @@ nav:
       - "Flow A: LOCOS (1980s)": flow-A-locos.md
       - "Flow B: STI, W plugs, Al-Cu (1990s)": flow-B-sti.md
       - "Flow C: SOI, Cu/low-k, C4 (2000s)": flow-C-soi-cu-lowk.md
+      - "Flow D: GAA nanosheet, backside power (2020s)": flow-D-gaa-backside.md
   - Unit processes:
       - modules/index.md
       - Thermal oxidation: modules/oxidation.md

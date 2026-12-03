@@ -40,6 +40,9 @@ class Frame:
 
     top_in: float = 0.85
     bottom_in: float = 0.75
+    scale_len: float = 5.0
+    scale_label: str = "5 µm"
+    scale_note: str = ""
 
     def fig_size(self):
         ax_w = self.width_in * 0.96
@@ -114,10 +117,10 @@ def render(state, prev, meta: dict, fr: Frame, paths: list[str], dpi=110):
 
     # ---- what changed in this step ---------------------------------------
     changed = removed_any = False
-    if prev is not None:
+    if prev is not None and not state.overlay.nodiff:
         for store in ("mats", "dops"):
             cur, old = getattr(state, store), getattr(prev, store)
-            for k in set(cur) | set(old):
+            for k in sorted(set(cur) | set(old)):
                 a, b = cur.get(k), old.get(k)
                 if a is not None and b is not None and a.equals(b):
                     continue
@@ -174,7 +177,7 @@ def render(state, prev, meta: dict, fr: Frame, paths: list[str], dpi=110):
     _labels(fig, ax, state, fr)
 
     # ---- title, info, legend, scale -------------------------------------
-    title = f"{meta['id']}: {meta['name']}"
+    title = f"{meta['id'].replace('_', '/')}: {meta['name']}"
     if meta.get("implied"):
         title += "   (implied step)"
     fig.text(0.02, 1 - 0.12 / H, title, fontsize=13, fontweight="bold", va="top")
@@ -187,20 +190,22 @@ def render(state, prev, meta: dict, fr: Frame, paths: list[str], dpi=110):
              fontsize=8.5, va="top", color="#333333")
 
     zb = fr.zmin + 0.3
-    ax.plot([x0, x0 + 5], [zb, zb], color="k", lw=2)
-    ax.text(x0 + 2.5, zb + 0.12, "5 µm", ha="center", va="bottom", fontsize=FONT)
-    ax.text(x0 + 5.6, zb, f"vertical exaggeration x{fr.ve:g}; films thinner than ~0.1 µm "
-            "drawn thicker than scale; schematic, not a simulation",
+    L = fr.scale_len
+    ax.plot([x0, x0 + L], [zb, zb], color="k", lw=2)
+    ax.text(x0 + L / 2, zb + 0.12, fr.scale_label, ha="center", va="bottom", fontsize=FONT)
+    ax.text(x0 + L + 0.6, zb, fr.scale_note or (f"vertical exaggeration x{fr.ve:g}; films thinner than ~0.1 µm "
+            "drawn thicker than scale; schematic, not a simulation"),
             va="center", fontsize=FONT - 0.5, color="#555555")
 
+    names = meta.get("names") or {}
     handles = [Patch(facecolor=m.color, edgecolor=m.edge, hatch=m.hatch or None,
-                     label=m.name, lw=0.5) for m in present]
+                     label=names.get(m.key, m.name), lw=0.5) for m in present]
     if changed:
         handles.append(Line2D([], [], color=ADDED, ls="--", lw=1.3, label="added / changed this step"))
     if removed_any:
         handles.append(Line2D([], [], color=REMOVED, ls=":", lw=1.2, label="removed this step"))
     fig.legend(handles=handles, loc="lower center", bbox_to_anchor=(0.5, 0.0),
-               ncol=6, fontsize=7, frameon=False, handlelength=1.6, columnspacing=1.2)
+               ncol=meta.get("ncol") or 6, fontsize=7, frameon=False, handlelength=1.6, columnspacing=1.2)
 
     fig.text(0.985, 0.012, CREDIT, ha="right", va="bottom", fontsize=8.5,
              color="#555555", style="italic")

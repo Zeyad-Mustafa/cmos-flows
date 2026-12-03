@@ -1,5 +1,7 @@
 # What changed after Flow C
 
+**Step by step:** [Flow D](flow-D-gaa-backside.md) puts most of these changes together in one flow (nanosheets, high-k metal gate, EUV, backside power, Cu pillar bumps), with a figure for every step.
+
 Flow C ends around the 0.13 µm to 90 nm nodes. This page follows each module of Flow C forward to current practice (late 2026). Dates and numbers come from the linked sources (company announcements, conference reports, trade press); they are written in our own words.
 
 | Module in Flow C | What replaced or extended it | First volume use (approx.) |
