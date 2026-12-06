@@ -13,7 +13,7 @@ Every step has the same sections: **Mask, What happens, Why, How (typical), Watc
 
 ![Flow B animation](figures/B/flow-B.gif)
 
-## Contents
+## Contents 
 
 - `docs/`: [overview](docs/index.md), the four flow pages, [unit processes](docs/modules/index.md), [comparison A/B/C/D](docs/comparison.md), [masks](docs/masks.md), [glossary](docs/glossary.md), [worked calculations](docs/calculations.md), [question bank](docs/question-bank.md), [what came after Flow C](docs/today.md)
 - `interactive/viewer.html`: step slider with figure + explanation (open in a browser from a checkout, or on the published site)
