@@ -2,7 +2,8 @@
 
 Four complete CMOS process flows explained step by step, from 1980s LOCOS to a 2020s gate-all-around nanosheet flow with backside power, with an original cross-section for **every** step (432 steps, 432 figures), drawn from one consistent geometric model.
  
-| Flow | Era | Highlights | Steps |
+| Flow | Era | Highlights | Steps | 
+
 |---|---|---|---|
 | [A: LOCOS](docs/flow-A-locos.md) | 1980s, 3 to 0.8 µm | LOCOS, N-well, poly gate, BPSG reflow, 1 Al layer | 60 |
 | [B: STI](docs/flow-B-sti.md) | 1990s, 0.8 to 0.18 µm | STI + CMP, twin wells, LDD, TiSi2, W plugs, 4 Al-Cu layers | 56 |
