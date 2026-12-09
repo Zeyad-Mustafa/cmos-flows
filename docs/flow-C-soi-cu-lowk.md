@@ -21,6 +21,7 @@
 - **Why:** SIMOX makes the SOI structure inside this wafer; the wafer quality (oxygen and carbon content, flatness, particles) sets the quality of the final top silicon.
 - **How (typical):** Czochralski-grown, about 1 to 20 Ω·cm, 725 µm (200 mm) or 775 µm (300 mm) thick, edge-polished, with a notch instead of a flat on 300 mm [Xiao; Quirk].
 - **Watch out:** Surface particles and COPs (crystal-originated pits) become defects in the SIMOX top layer.
+- **Today (2020s):** Leading-edge logic (FinFET and nanosheet) uses bulk Si wafers; SOI survives as FD-SOI (22 and 28 nm class) and RF-SOI. See [D1](flow-D-gaa-backside.md#d1-bare-p-type-si-wafer-300-mm).
 - **Q&A:**
     1. *Why do 300 mm wafers use a notch instead of a flat?* A flat wastes area and makes the wafer asymmetric for thermal processing; a small notch gives the orientation with minimal area loss.
     2. *Name two ways to make SOI wafers.* SIMOX (oxygen implantation and anneal, this flow) and wafer bonding with layer transfer, for example Smart Cut (hydrogen implant, bond, split). Bonded SOI became the dominant commercial method after about 2000.
@@ -32,6 +33,7 @@
 - **Why:** The implanted oxygen becomes the buried oxide (BOX) after anneal. SIMOX = Separation by IMplantation of OXygen.
 - **How (typical):** O+ at about 150 to 200 keV, dose about 1.5 to 2×10¹⁸ cm⁻² for standard SIMOX, or about 2 to 5×10¹⁷ cm⁻² for low-dose SIMOX (thinner BOX, followed by an internal oxidation step); wafer held at about 500 to 650 °C during implant so the top silicon recrystallizes continuously; dedicated high-current oxygen implanters; implant time of hours per batch [Plummer; Campbell; Wolf Vol. 3]. Sources differ in the quoted standard dose (1.4 to 2×10¹⁸ cm⁻²).
 - **Watch out:** Threading dislocations in the top Si (density rises with dose), silicon islands inside the BOX, metal contamination from the implanter, very long implant time (cost).
+- **Today (2020s):** SIMOX is almost gone; SOI wafers are now made by Smart Cut (H implant, bonding to a handle wafer, splitting).
 - **Q&A:**
     1. *Why must the wafer be heated during the oxygen implant?* At room temperature such a high dose would amorphize the top silicon, which could not regrow as a perfect single crystal. At 500 to 650 °C damage anneals dynamically and the top layer stays crystalline.
     2. *Dose 1.8×10¹⁸ cm⁻²; SiO2 contains 4.4×10²² O atoms/cm³ (2.2×10²² molecules × 2). What BOX thickness results if all oxygen forms SiO2?* t = 1.8×10¹⁸ / 4.4×10²² = 4.1×10⁻⁵ cm ≈ 0.41 µm.
@@ -68,6 +70,7 @@
 - **Why:** SIMOX top silicon is thin and contains residual defects; epi gives the exact device-layer thickness needed for partially depleted SOI transistors and a cleaner surface.
 - **How (typical):** SiH2Cl2 or SiH4 in H2, about 900 to 1100 °C (lower temperatures to protect the BOX interface), tens to a few hundred nm [Plummer; Wolf].
 - **Watch out:** Defects from the SIMOX layer propagate into the epi (threading dislocations), thickness control (directly sets device behaviour).
+- **Today (2020s):** Epitaxy now grows the whole channel stack: Si/SiGe superlattices with three sheets about 5 nm thick, plus SiGe etch-stop layers. See [D3](flow-D-gaa-backside.md#d3-sige-etch-stop-layer-and-si-cap-epitaxy), [D5](flow-D-gaa-backside.md#d5-sisige-superlattice-epitaxy-three-channel-sheets).
 - **Q&A:**
     1. *What is the difference between partially depleted (PD) and fully depleted (FD) SOI?* In PD-SOI the silicon film is thicker than the maximum depletion width, so a neutral floating body remains. In FD-SOI the film is so thin (typically below about 20 to 30 nm at these nodes) that it is fully depleted under the gate, which removes floating-body effects but needs extremely uniform film thickness.
     2. *Why must epi on SIMOX be grown at a moderate temperature?* High temperature can make oxygen and defects from the BOX region move and roughen the top-Si/BOX interface; lower temperatures also limit dopant redistribution.
@@ -127,6 +130,7 @@
 - **Why:** Latent image of the marks.
 - **How (typical):** KrF scanner (248 nm), step-and-scan, dose about 20 to 40 mJ/cm² [Xiao; Quirk].
 - **Watch out:** Dose and focus are uncritical for large marks, but the marks must print the same on every field.
+- **Today (2020s):** Critical layers use EUV (13.5 nm) or ArF immersion with multiple patterning; KrF and dry ArF only print relaxed layers. See [D19](flow-D-gaa-backside.md#d19-mask-2-dummy-gate-resist-coat-and-euv-exposure).
 - **Q&A:**
     1. *What is the difference between a stepper and a scanner?* A stepper exposes the whole field at once; a scanner exposes a slit and moves reticle and wafer synchronously, so the lens only needs a narrow field of high quality and the field can be larger.
     2. *Why does the zero layer not need the newest scanner?* The marks are large and only their placement matters; any scanner with good overlay can print them.
@@ -230,6 +234,7 @@
 - **Why:** Defines all active islands.
 - **How (typical):** Alignment to zero-layer marks; overlay tolerance tens of nm [Xiao].
 - **Watch out:** Overlay to marks; reticle defects.
+- **Today (2020s):** Active regions are fins or sheet stacks printed as lines by SAQP or EUV, then cut by an active mask. See [D7](flow-D-gaa-backside.md#d7-mask-1-fin-and-active-resist-coat-and-exposure).
 - **Q&A:**
     1. *Why is the mark area covered (active) on this mask?* If it were a trench region, the STI etch and CMP would destroy the marks.
     2. *Which marks does Mask 1 align to, and what is the benefit?* The Mask 0 zero-layer marks; all critical layers then share one reference, avoiding error accumulation through a chain of alignments.
@@ -285,6 +290,7 @@
 - **Why:** Full dielectric isolation: oxide below (BOX) and oxide around (STI).
 - **How (typical):** Cl2/HBr/O2 high-density plasma; BOX acts as natural stop (high Si:SiO2 selectivity) [Xiao; Plummer].
 - **Watch out:** Notching at the Si/BOX interface (charging), BOX loss, sidewall roughness.
+- **Today (2020s):** The etch cuts through a Si/SiGe stack with vertical walls and goes into the bulk substrate. See [D9](flow-D-gaa-backside.md#d9-fin-etch-hard-mask-stack-and-substrate).
 - **Q&A:**
     1. *Why is a trench depth endpoint easier in SOI than in bulk?* The etch reaches the BOX and stops there, so trench depth equals the film thickness; in bulk it is a timed etch.
     2. *Why is there no well-to-well latch-up path in SOI?* The islands are fully surrounded by oxide; no PNPN path through the substrate exists.
@@ -318,6 +324,7 @@
 - **Why:** Insulating fill; bottom-up HDP fill avoids voids.
 - **How (typical):** SiH4/O2/Ar (or He/H2 for narrow gaps), deposition/sputter ratio about 3 to 6; anneal to densify [Xiao; Wolf].
 - **Watch out:** Voids in narrow trenches, plasma charging damage, nitride corner clipping.
+- **Today (2020s):** HDP-CVD cannot fill the narrow trenches between fins; flowable CVD oxide with a steam anneal is used. See [D12](flow-D-gaa-backside.md#d12-sti-fill-flowable-cvd-oxide-and-anneal).
 - **Q&A:**
     1. *Why is HDP-CVD preferred over PECVD for STI fill?* PECVD forms overhangs and voids; HDP combines deposition with sputtering, keeping the trench open until it fills from the bottom.
     2. *Why is a densification anneal done after HDP deposition?* It makes the fill oxide etch like thermal oxide, so later HF cleans recess the STI less (fewer divots).
@@ -445,6 +452,7 @@
 - **Why:** Fine-tunes the PMOS threshold voltage.
 - **How (typical):** B+ or BF2+ at low energy, about 10¹² cm⁻² range [Xiao].
 - **Watch out:** As discussed in Flow B (B14): boron into an n-type body makes VT less negative (|VT| smaller). That is the right direction for an n+ poly gate on PMOS; for a p+ PMOS gate (dual poly, usual at 0.13 µm) the standard adjust would be n-type (As/P) to make VT more negative, unless the body doping is high and the adjust is used for a low-VT device. Sources and fabs differ; state your assumption in an exam.
+- **Today (2020s):** Nanosheet channels are undoped; VT is set by work-function metals and dipole layers, not by implants. See [D54](flow-D-gaa-backside.md#d54-interfacial-oxide-and-hfo2-ald), [D55](flow-D-gaa-backside.md#d55-p-work-function-metal-tin-ald), [D59](flow-D-gaa-backside.md#d59-n-work-function-metal-tialc-tin-ald).
 - **Q&A:**
     1. *Why can the N-well and PMOS VT implants share one resist mask?* Both go into exactly the same region (all PMOS islands), only at different energies and doses.
     2. *Boron 2×10¹² cm⁻² into a PMOS channel with Cox = 1.5×10⁻⁶ F/cm² (about 2.3 nm oxide). ΔVT?* ΔVT = qQ/Cox = 1.6×10⁻¹⁹ × 2×10¹² / 1.5×10⁻⁶ ≈ +0.21 V (toward positive, |VT| smaller).
@@ -522,6 +530,7 @@
 - **Why:** Fine-tunes the NMOS threshold. Phosphorus (donors) in a p-type body lowers VT. This is used when the well implant leaves the surface too highly doped (VT too high) or for low-VT transistors. The more common NMOS adjust raises VT with boron (or indium at these nodes). Your slide and Flow B's slide show the same choice; state the direction of the VT shift with your reasoning.
 - **How (typical):** Low energy, about 10¹¹ to 10¹² cm⁻² [Xiao]. Reference values for the alternative (B/BF2/In VT implants) are in Flow B, B13.
 - **Watch out:** Over-compensation turns the NMOS into a depletion-mode device (normally on).
+- **Today (2020s):** As for C37: no VT implant in a nanosheet transistor. See [D54](flow-D-gaa-backside.md#d54-interfacial-oxide-and-hfo2-ald), [D59](flow-D-gaa-backside.md#d59-n-work-function-metal-tialc-tin-ald).
 - **Q&A:**
     1. *Phosphorus 1×10¹² cm⁻² into the NMOS channel, Cox = 1.5×10⁻⁶ F/cm². ΔVT?* −1.6×10⁻¹⁹ × 1×10¹² / 1.5×10⁻⁶ ≈ −0.11 V.
     2. *Which dopant would you use to raise NMOS VT, and why is indium used at 0.13 µm?* Boron, or indium: indium is heavy and diffuses slowly, giving a steep retrograde channel profile that survives the thermal budget.
@@ -570,6 +579,7 @@
 - **Why:** Gate dielectric. Thin oxide gives high Cox and drive current, but direct tunneling leakage rises exponentially as it thins.
 - **How (typical):** About 1.5 to 2.5 nm at 0.13 µm (1.2 nm at 90 nm); RTO or furnace in O2/N2O/NO, or plasma nitridation of a thermal oxide (SiON) [Xiao; Plummer; Sze].
 - **Watch out:** Tunneling leakage, boron penetration from p+ poly, thickness control at the angstrom level, corner thinning at STI.
+- **Today (2020s):** SiO2/SiON was replaced by an interfacial oxide plus ALD HfO2 (EOT below about 1 nm), deposited late in a gate-last flow. See [D54](flow-D-gaa-backside.md#d54-interfacial-oxide-and-hfo2-ald).
 - **Q&A:**
     1. *Why add nitrogen to the gate oxide at this node?* It raises the dielectric constant slightly, blocks boron diffusion from the p+ gate, and improves reliability; it delays the need for high-k dielectrics.
     2. *Cox for an equivalent oxide thickness of 2 nm?* 3.9 × 8.85×10⁻¹⁴ / 2×10⁻⁷ = 1.73×10⁻⁶ F/cm².
@@ -586,6 +596,7 @@
   Sources disagree on grain size after crystallization: your slide says "finer grain"; several textbooks report that solid-phase crystallized a-Si yields *larger* but flatter, more equiaxed grains than as-deposited poly. Both agree on the smoother surface and better etch control [Plummer; Wolf Vol. 1; Campbell].
 - **How (typical):** LPCVD SiH4, about 520 to 560 °C, 0.2 to 0.5 Torr, about 100 to 200 nm (or Si2H6 at lower temperatures) [Xiao; Plummer].
 - **Watch out:** Partial crystallization if the temperature drifts above about 580 °C, low deposition rate, hydrogen content.
+- **Today (2020s):** a-Si is now only a dummy gate; it is removed and replaced by high-k and metal gate after the S/D steps. See [D17](flow-D-gaa-backside.md#d17-amorphous-si-deposition-and-cmp), [D51](flow-D-gaa-backside.md#d51-dummy-a-si-removal).
 - **Q&A:**
     1. *At what temperature does LPCVD silicon change from amorphous to polycrystalline?* Around 570 to 600 °C (for SiH4 at typical pressures).
     2. *Why does a rough poly surface degrade the gate CD?* The resist and the etch transfer the grain topography into the line edge, so the gate length varies along the width (line-edge roughness), which spreads VT and drive current.
@@ -609,6 +620,7 @@
 - **Why:** Defines gate length L, the most important dimension in the chip.
 - **How (typical):** Overlay to active within tens of nm; strong OPC, sometimes phase-shift reticles [Xiao; Quirk].
 - **Watch out:** Gate end-cap over STI, overlay to active.
+- **Today (2020s):** Gate pitch is about 45 to 50 nm, gate length 12 to 16 nm, printed by EUV or SADP; a separate gate-cut mask splits the lines. See [D19](flow-D-gaa-backside.md#d19-mask-2-dummy-gate-resist-coat-and-euv-exposure).
 - **Q&A:**
     1. *What is a phase-shift mask?* A reticle that shifts the phase of light by 180° in some regions, so that light from neighbouring openings interferes destructively in between, improving contrast for small features.
     2. *Why are phase-shift masks or strong OPC often used on the gate layer?* Gate lines are below the exposure wavelength; contrast and CD control need resolution-enhancement techniques.
@@ -675,6 +687,7 @@
 - **Why:** The gate must be polycrystalline for low resistance after doping. Re-oxidation repairs the etch damage at the gate edge, rounds the bottom corners of the gate (lower field, better gate-oxide reliability at the edge), and forms a thin screen for the LDD implants.
 - **How (typical):** About 600 to 700 °C to crystallize (or directly during a short oxidation at about 800 to 900 °C), re-oxide about 2 to 5 nm [Xiao; Plummer; Wolf].
 - **Watch out:** Bird's-beak-like oxide growth under the gate edge (thickens the gate oxide at the edge, raises VT for short gates); dopant redistribution.
+- **Today (2020s):** No polysilicon gate any more: the gate electrode is TiN / TiAlC work-function metal with a W fill. See [D55](flow-D-gaa-backside.md#d55-p-work-function-metal-tin-ald), [D59](flow-D-gaa-backside.md#d59-n-work-function-metal-tialc-tin-ald), [D60](flow-D-gaa-backside.md#d60-gate-fill-metal-w-and-cmp).
 - **Q&A:**
     1. *Why round the gate bottom corner?* A sharp corner concentrates the electric field over the gate-drain overlap; rounding reduces gate-induced drain leakage and early oxide breakdown at the edge.
     2. *Why is re-oxidation thickness limited to a few nm?* Oxidant diffuses under the gate edge and thickens the gate oxide there, which degrades short-channel behaviour.
@@ -734,6 +747,7 @@
 - **Why:** Shallow extensions reduce short-channel effects (junction depth under the gate) and the peak drain field. At this node the "LDD" is really a moderately doped, very shallow source/drain extension.
 - **How (typical):** Sb+ about 10¹⁴ to 10¹⁵ cm⁻² at about 5 to 20 keV (or As+ at 1 to 5 keV) [Xiao; Plummer; Wolf Vol. 3].
 - **Watch out:** Series resistance if too light; junction depth if anneal too long.
+- **Today (2020s):** There is no LDD implant: inner spacers set the gate-to-S/D offset and the S/D is in-situ doped epi. See [D27](flow-D-gaa-backside.md#d27-lateral-sige-indent-for-inner-spacers), [D29](flow-D-gaa-backside.md#d29-inner-spacer-etch-back), [D39](flow-D-gaa-backside.md#d39-nmos-sd-epitaxy-sip).
 - **Q&A:**
     1. *Why antimony instead of arsenic or phosphorus for a very shallow n-type extension?* Sb is the heaviest common donor (122 amu): short range at a given energy and the lowest diffusivity, so it stays shallow; it also amorphizes the surface, reducing channeling.
     2. *Why do shallow extensions improve short-channel behaviour?* The drain field penetrates less under the gate when the junction is shallow, so the drain has less influence on the channel barrier (less DIBL, less VT roll-off).
@@ -833,6 +847,7 @@
 - **Why:** The spacers set the offset for the deep S/D implants and separate gate and S/D silicide.
 - **How (typical):** CHF3/CF4/O2/Ar plasma, endpoint on oxide then short oxide clear-out; spacer width about 40 to 80 nm [Xiao; Plummer].
 - **Watch out:** Spacer width variation, silicon recess at S/D (thin SOI is sensitive), STI recess.
+- **Today (2020s):** Spacers are low-k (SiOCN, k about 4 to 5) made by ALD, plus SiN inner spacers between the sheets. See [D24](flow-D-gaa-backside.md#d24-spacer-and-bdi-deposition-low-k-ald), [D28](flow-D-gaa-backside.md#d28-inner-spacer-deposition-sin-ald).
 - **Q&A:**
     1. *Why is silicon recess during the spacer etch more dangerous in SOI?* The S/D silicon film is thin; recess reduces the volume available for silicide and raises series resistance, and could even reach the BOX.
     2. *What sets the spacer width?* Mainly the deposited nitride + oxide thickness and the over-etch; width controls the distance between deep S/D and channel.
@@ -888,6 +903,7 @@
 - **Why:** Low-resistance S/D and n+ gate.
 - **How (typical):** As+ about 2×10¹⁵ to 5×10¹⁵ cm⁻², about 10 to 40 keV [Xiao; Plummer].
 - **Watch out:** Full amorphization of the thin SOI film: if no crystalline seed remains above the BOX, the film cannot regrow epitaxially and becomes polycrystalline (high resistance). The energy is chosen to keep a crystalline layer at the bottom.
+- **Today (2020s):** S/D implants were replaced by in-situ doped epitaxy (Si:P for NMOS, SiGe:B for PMOS) grown from the sheet ends. See [D39](flow-D-gaa-backside.md#d39-nmos-sd-epitaxy-sip), [D45](flow-D-gaa-backside.md#d45-pmos-sd-epitaxy-sigeb).
 - **Q&A:**
     1. *Why must an SOI S/D implant not amorphize the whole film?* Recrystallization (solid-phase epitaxy) needs a crystalline seed beneath; on the amorphous BOX no seed exists, so a fully amorphized film regrows polycrystalline.
     2. *Why is As preferred over P for the deep NMOS S/D at this node?* Arsenic diffuses less and gives steeper, shallower junctions; phosphorus would diffuse too far during anneals.
@@ -954,6 +970,7 @@
 - **Why:** Low-resistance PMOS S/D and p+ gate.
 - **How (typical):** B+ about 1 to 5 keV or BF2+ 5 to 20 keV, 2×10¹⁵ to 5×10¹⁵ cm⁻² [Xiao; Plummer].
 - **Watch out:** Boron penetration from p+ gate through the 2 nm oxide during anneal (nitrided oxide needed); channeling of light B ions.
+- **Today (2020s):** As for C78: SiGe:B epitaxy, which also strains the PMOS channel. See [D45](flow-D-gaa-backside.md#d45-pmos-sd-epitaxy-sigeb).
 - **Q&A:**
     1. *Why is boron penetration a gate-oxide problem only for PMOS?* Only the PMOS gate is p+ (boron-doped); arsenic and phosphorus in the NMOS gate diffuse far less through SiO2.
     2. *Why is BF2 sometimes preferred over B for the PMOS S/D?* It gives shallower boron profiles at usable beam energies and amorphizes the surface, reducing channeling.
@@ -976,6 +993,7 @@
 - **Why:** Maximum activation with minimum diffusion: shallow, low-resistance junctions.
 - **How (typical):** Spike anneal: ramp at about 100 to 250 °C/s to about 1000 to 1075 °C with no hold time, then fast cool; lamp-based single-wafer RTP [Xiao; Plummer]. Flash and laser anneals followed at later nodes (see today.md).
 - **Watch out:** Temperature non-uniformity across the wafer (pattern effects: emissivity differences), slip, transient enhanced diffusion, dopant deactivation in later thermal steps.
+- **Today (2020s):** Activation uses spike plus millisecond (laser or flash) anneal, limited by Ge interdiffusion in the sheet stack. See [D47](flow-D-gaa-backside.md#d47-dopant-activation-anneal-spike-and-millisecond).
 - **Q&A:**
     1. *Why a "spike" anneal instead of a fixed soak time?* Activation is fast at peak temperature while diffusion length grows with √(Dt); minimizing the time at temperature keeps junctions shallow.
     2. *What are pattern effects in RTP?* Regions with different film stacks absorb and emit lamp radiation differently, so local temperatures differ by several degrees, changing activation and diffusion.
@@ -1016,6 +1034,7 @@
 - **Why:** Low-resistance S/D and gate; CoSi2 has no narrow-line effect, unlike TiSi2 (Flow B), so it works on 0.13 µm gates.
 - **How (typical):** Usually two anneals: RTP 1 at about 450 to 550 °C (Co2Si/CoSi, high resistivity), selective strip (C90), RTP 2 at about 700 to 850 °C (CoSi2, about 15 to 20 µΩ·cm). The slide shows one anneal before the strip. About 3.6 nm Si is consumed per nm Co, and CoSi2 is about 3.5 × the Co thickness [Xiao; Plummer; Campbell].
 - **Watch out:** Silicon consumption in thin SOI films (the silicide must not reach the BOX, or the contact resistance to the channel rises); junction leakage; bridging if RTP 1 is too hot.
+- **Today (2020s):** Salicide on the whole S/D is gone; a thin TiSi forms only at the bottom of the contact trench. See [D67](flow-D-gaa-backside.md#d67-titin-liner-and-tisi-silicide-anneal).
 - **Q&A:**
     1. *10 nm Co reacts to CoSi2. Si consumed and silicide thickness?* Si ≈ 3.6 × 10 = 36 nm; CoSi2 ≈ 35 nm. In a 50 nm SOI film, only about 14 nm of silicon would remain under the silicide.
     2. *Why does CoSi2 not show the narrow-line effect of TiSi2?* CoSi2 forms through intermediate phases by diffusion without a nucleation-limited phase transformation like C49 to C54; its resistance does not rise on narrow lines (down to about 40 nm, where NiSi took over).
@@ -1043,6 +1062,7 @@
 - **Why:** The contact and local-interconnect etch stops on it, so contacts can overlap STI and spacers (borderless contacts) and the long PSG etch does not damage the silicide; it also blocks P from the PSG and mobile ions.
 - **How (typical):** PECVD nitride at about 400 to 480 °C (low thermal budget to protect CoSi2 and junctions), about 30 to 80 nm. From the 90 nm node, the CESL stress was engineered (tensile over NMOS, compressive over PMOS) to boost mobility (see today.md) [Xiao; Plummer].
 - **Watch out:** Hydrogen in the film (affects reliability), conformality between closely spaced gates.
+- **Today (2020s):** The CESL is still used, only 3 to 5 nm thick; it is the etch stop for the self-aligned contact. See [D48](flow-D-gaa-backside.md#d48-contact-etch-stop-layer-sin-cesl).
 - **Q&A:**
     1. *Why PECVD here instead of LPCVD nitride?* LPCVD needs 700 to 800 °C, which would degrade CoSi2 and diffuse shallow junctions.
     2. *How can this nitride improve transistor speed at the 90 nm node?* A tensile nitride over NMOS and a compressive one over PMOS strain the channel and raise electron and hole mobility respectively.
@@ -1054,6 +1074,7 @@
 - **Why:** PMD isolates the transistors from the metal; P getters mobile ions; HDP fills the narrow gaps between closely spaced gates without voids. No reflow is needed (and the thermal budget would not allow it) because CMP planarizes.
 - **How (typical):** HDP-CVD SiH4/O2/PH3/Ar, about 3 to 6 wt% P, 400 to 600 nm (drawn thicker) [Xiao; Wolf].
 - **Watch out:** Voids between gates (later filled by W: shorts between contacts, "W stringers"), plasma damage, moisture uptake.
+- **Today (2020s):** ILD0 is flowable CVD oxide; it is polished to open the dummy gates. See [D49](flow-D-gaa-backside.md#d49-ild0-deposition-flowable-cvd-and-anneal), [D50](flow-D-gaa-backside.md#d50-cmp-to-open-the-dummy-gates).
 - **Q&A:**
     1. *Why is BPSG with reflow no longer used here?* Reflow needs about 800 to 900 °C, which would degrade CoSi2 and the shallow junctions; CMP provides planarity instead.
     2. *Why is the PSG deposited thicker than the final PMD?* CMP removes the excess and the topography from the gates; enough overfill is needed to planarize.
@@ -1087,6 +1108,7 @@
 - **Why:** One mask defines both point contacts and W "local interconnect" straps that connect nearby nodes directly at the device level (here the NMOS and PMOS drains), saving Metal 1 tracks.
 - **How (typical):** Critical overlay to gate (tens of nm) [Xiao].
 - **Watch out:** Contact-to-gate shorts if overlay is off (the nitride stop helps only for STI and spacer overlap, not for direct landing on the gate).
+- **Today (2020s):** Contacts are self-aligned to SiN gate caps, and gate contacts sit over the active area using two different cap materials. See [D62](flow-D-gaa-backside.md#d62-sin-gate-cap-deposition-and-cmp), [D65](flow-D-gaa-backside.md#d65-self-aligned-contact-etch-oxide-then-cesl), [D69](flow-D-gaa-backside.md#d69-contact-recess-and-sic-cap), [D73](flow-D-gaa-backside.md#d73-vg-etch-through-the-gate-cap-strip-resist).
 - **Q&A:**
     1. *What is a W local interconnect, and what does it save?* A W-filled slot in the PMD connecting device terminals (for example drains of the inverter) without going up to Metal 1; it frees Metal 1 routing tracks and shrinks cell area.
     2. *Why combine contacts and local interconnect on one mask?* Both are W-filled openings in the same PMD, so one lithography, one etch, and one fill form both, saving a mask and process steps.
@@ -1165,6 +1187,7 @@
 - **Why:** Fills small contacts and the LI trench completely.
 - **How (typical):** Nucleation layer with WF6 + SiH4 or B2H6 (often pulsed nucleation layer), then bulk WF6 + H2 at about 390 to 450 °C; W thickness slightly more than half the widest opening to be filled [Xiao; Plummer].
 - **Watch out:** Seams and voids (keyholes), fluorine attack (volcanoes), high stress of thick W films.
+- **Today (2020s):** Trench contacts use Co (or W, with Ru coming); small vias use W or barrier-less Ru. See [D68](flow-D-gaa-backside.md#d68-cobalt-contact-fill-and-cmp), [D77](flow-D-gaa-backside.md#d77-via-liner-w-fill-and-cmp-vg-and-vd).
 - **Q&A:**
     1. *The LI slot is much wider than the contacts. How does conformal W fill it?* A conformal film fills any trench whose width is less than twice the film thickness; for wider structures W must be thicker or the slot narrower. In real layouts LI slots are narrow (similar to contacts) but long.
     2. *Why does a W film often show a seam along the centre of a contact?* Conformal growth from both sidewalls meets in the middle; the meeting plane is a weak seam that CMP or later steps can open.
@@ -1206,6 +1229,7 @@
 - **Why:** Low dielectric constant lowers line-to-line capacitance, hence RC delay, power, and crosstalk. Spin-on deposition gives low-k materials that are hard to make by CVD and planarizes the surface.
 - **How (typical):** Spin-on dielectric (SOD) such as an organic polymer (for example SiLK, k ≈ 2.6 to 2.7), hydrogen or methyl silsesquioxane (HSQ, MSQ, k ≈ 2.7 to 3.0), or porous versions (k ≈ 2.2 to 2.5); thickness about 0.3 to 0.5 µm; spin then hot-plate bakes about 150 to 300 °C to drive off solvent [Xiao; Plummer; Wolf]. Many fabs used CVD carbon-doped oxide (SiCOH, k ≈ 2.7 to 3.0) instead of SOD from the 90 nm node on.
 - **Watch out:** Thickness uniformity, poor adhesion, moisture uptake, low mechanical strength (cracking and delamination in CMP and packaging).
+- **Today (2020s):** Spin-on low-k was abandoned; PECVD SiCOH (k about 2.7 to 3.0) is the standard. See [D78](flow-D-gaa-backside.md#d78-sicn-etch-stop-and-sicoh-low-k-m0-level).
 - **Q&A:**
     1. *Line capacitance changes from k = 4.0 (USG) to k = 2.7. By what factor does RC delay drop (same R)?* 2.7/4.0 = 0.675, about 33 % lower.
     2. *Name one reason why spin-on was attractive and one why CVD SiCOH won.* Spin-on gives very low k and good planarization cheaply; CVD SiCOH has better mechanical strength, adhesion, and integration with existing CVD tools.
@@ -1294,6 +1318,7 @@
 - **Why the partial via:** The remaining SOD at the via bottom protects the seal layer and the W below during the following resist strip and the trench etch; the via is completed during the trench etch (C128). A full via etch at this point would expose the bottom to all later steps.
 - **How (typical):** Fluorocarbon plasma; separate chemistries for oxide cap, SOD (N2/H2 for organic SOD, fluorocarbon for silicate SOD), and SiC; timed partial etch [Xiao; Plummer].
 - **Watch out:** Depth control of a timed partial etch, profile bowing in low-k, resist erosion.
+- **Today (2020s):** Dual damascene is now mostly trench-first with a TiN metal hard mask, which protects the low-k from resist ash. See [D84](flow-D-gaa-backside.md#d84-low-k-and-tin-hard-mask-v0m1-level), [D91](flow-D-gaa-backside.md#d91-strip-resist-trench-and-via-etch-dual-damascene).
 - **Q&A:**
     1. *Why leave part of the dielectric at the via bottom?* It protects the lower SiC seal (and the Cu or W below) during resist strip and trench lithography rework, and it lets the trench etch finish the via without over-etching the bottom.
     2. *What is the main risk of via-first schemes?* Resist (or BARC) filling the deep vias during the trench lithography: incomplete removal leaves "fences" or "crowns" around the via top.
@@ -1393,6 +1418,7 @@
 - **Why:** TaN adheres well to the dielectric and blocks Cu diffusion; Ta (alpha phase) adheres well to Cu and has lower resistivity. Together they stop Cu from reaching the dielectric and silicon.
 - **How (typical):** Ionized PVD (self-ionized plasma or hollow-cathode magnetron), TaN about 5 to 10 nm and Ta about 10 to 20 nm on the flat; sidewall coverage of about 10 to 30 % [Xiao; Plummer; Wolf].
 - **Watch out:** Barrier too thin at the via bottom corners (Cu diffusion) or too thick (raises via resistance, as Ta has ρ of about 150 to 200 µΩ·cm in thin films); overhang at the top (voids in plating).
+- **Today (2020s):** The barrier is ALD/PVD TaN of 1 to 2 nm plus a Co or Ru liner; at 10 to 12 nm line width they take a large share of the cross-section. See [D82](flow-D-gaa-backside.md#d82-barrier-and-liner-cu-fill-ecp-anneal).
 - **Q&A:**
     1. *Why a bilayer instead of only TaN or only Ta?* TaN adheres to the dielectric and is the better barrier; Ta adheres to Cu and grows Cu with good (111) texture, which helps electromigration.
     2. *A 0.2 µm wide, 0.4 µm tall trench gets 10 nm barrier on each side and bottom. What fraction of the cross-section is barrier?* Barrier area ≈ 2 × 10 × 400 + 10 × 180 = 9800 nm²; total 200 × 400 = 80 000 nm²; about 12 %, which raises effective line resistance accordingly.
@@ -1452,6 +1478,7 @@
 - **Why:** Now the seal is directly on copper: it caps the Cu top surface (diffusion barrier, oxidation barrier) and is the via etch stop. The Cu/cap interface is the fastest electromigration path in Cu lines, so its quality controls EM lifetime.
 - **How (typical):** In-situ NH3 or H2 plasma pre-treatment to reduce Cu oxide, then PECVD SiC/SiCN about 30 to 50 nm [Xiao; Wolf].
 - **Watch out:** CuO left under the cap (poor adhesion, EM failures), queue time after CMP (Cu oxidizes in air).
+- **Today (2020s):** A selective Co cap on the Cu often comes before the SiCN cap, to improve electromigration. See [D83](flow-D-gaa-backside.md#d83-m0-cmp-and-dielectric-cap).
 - **Q&A:**
     1. *Why is the Cu/cap interface important for electromigration?* In damascene Cu, atoms diffuse fastest along the top interface (not grain boundaries); a well-adhered cap slows this diffusion and lengthens EM lifetime.
     2. *Why is an NH3 or H2 plasma pre-treatment done before the SiC seal on Cu?* It reduces the CuO formed after CMP; oxide at the Cu/cap interface weakens adhesion and speeds electromigration.
@@ -2095,6 +2122,7 @@ The slides compress these two levels: each lithography loop is one step ("PR coa
 - **How (typical):** As C179a [Xiao]. Many processes then add an aluminium pad layer over the top Cu for probing and wire bonding (Cu oxidizes and is soft to probe); this flow bumps directly on Cu with a Cr/Cu/Au UBM.
 - **Watch out:** Dishing of the wide pad.
 - **Note on the slides:** the slide mislabels this step "Strip PR"; it is the Copper 5 metallization.
+- **Today (2020s):** Chips now have about 15 or more Cu levels, and at 2 nm class the power grid moves to the back of the wafer. See [D95](flow-D-gaa-backside.md#d95-upper-metal-levels-m3-and-above), [D111](flow-D-gaa-backside.md#d111-barrier-cu-fill-cmp-backside-power-rails), [D112](flow-D-gaa-backside.md#d112-backside-upper-metal-bm1-thick-power-grid).
 - **Q&A:**
     1. *Why do many Cu processes put an Al layer on top of the Cu pads?* Exposed Cu oxidizes and corrodes and is hard to wire-bond reliably; Al forms a protective native oxide and is the established bonding/probing metal.
     2. *Count the masks of Flow C up to here.* Mask 0 to Mask 15 (16 masks) plus Masks 16* to 19*: 20 masks.
@@ -2113,6 +2141,7 @@ The slides compress these two levels: each lithography loop is one step ("PR coa
     - top nitride: moisture and ion barrier, scratch protection.
 - **How (typical):** PECVD at about 350 to 400 °C; nitride about 50 to 100 nm, PSG about 0.3 to 0.5 µm, nitride about 0.5 to 1 µm [Xiao; Quirk].
 - **Watch out:** Cracking (stress), Cu oxidation before the first nitride (pre-treatment needed), pinholes.
+- **Today (2020s):** Still SiN + polyimide; with backside power the passivation and bumps are on the back. See [D113](flow-D-gaa-backside.md#d113-passivation-sin-and-polyimide).
 - **Q&A:**
     1. *Why is the first passivation layer nitride and not PSG?* The Cu surface needs a diffusion and oxidation barrier directly in contact; PSG does not block Cu.
     2. *Why are three passivation layers used instead of one thick nitride?* A single thick nitride has high stress and can crack; the PSG buffers stress between two thinner nitrides while the bottom nitride caps Cu.
@@ -2195,6 +2224,7 @@ The slides compress these two levels: each lithography loop is one step ("PR coa
     - Au: thin oxidation protection of the Cu until solder wets it (dissolves into the solder).
 - **How (typical):** Evaporation or sputtering, Cr about 0.1 to 0.2 µm, Cu about 1 µm, Au about 0.1 µm (classic IBM C4 UBM) [Xiao; Quirk]. Lead-free bumps typically use Ti/Cu/Ni or similar UBM stacks with plated SnAg.
 - **Watch out:** UBM consumption by solder (dewetting), intermetallic growth, adhesion.
+- **Today (2020s):** UBM is Ti/Cu seed for electroplated Cu pillars. See [D115](flow-D-gaa-backside.md#d115-ubm-and-seed-sputtering).
 - **Q&A:**
     1. *Why can solder not be put directly on the Cu pad or on Al?* Al is not wettable by solder (oxide); bare Cu is consumed quickly by Sn and oxidizes; a UBM gives adhesion, a diffusion barrier, and a controlled wettable surface.
     2. *Why is the Au layer thin?* Thick Au dissolves into the solder and forms brittle Au-Sn intermetallics (gold embrittlement).
@@ -2206,6 +2236,7 @@ The slides compress these two levels: each lithography loop is one step ("PR coa
 - **Why:** Solder material for the bump.
 - **How (typical):** High-lead solder (about 95Pb/5Sn or 97Pb/3Sn, melting about 310 to 320 °C) for C4 on ceramic, or eutectic 63Sn/37Pb (183 °C) for organic substrates; evaporated through a metal mask (original IBM C4 process) or electroplated through a resist mask; tens of µm [Xiao; Quirk]. This flow deposits blanket and patterns by etch.
 - **Watch out:** Composition control, thickness uniformity (bump height), alpha emission.
+- **Today (2020s):** Pb-Sn is restricted (RoHS): lead-free SnAg caps on Cu pillars, and hybrid Cu-Cu bonding for 3D stacking. See [D117](flow-D-gaa-backside.md#d117-cu-pillar-and-snag-electroplating).
 - **Q&A:**
     1. *Why did IBM's C4 use high-lead solder?* High melting point allowed lower-temperature eutectic joints later in assembly without remelting the bumps, and high-Pb solder is ductile (good fatigue resistance) on ceramic substrates.
     2. *What is the main reliability concern of lead in bumps besides toxicity?* Alpha-particle emission from radioactive impurities in Pb, causing soft errors in memory.
@@ -2265,6 +2296,7 @@ The slides compress these two levels: each lithography loop is one step ("PR coa
     - **Lead-free bumps.** EU RoHS rules pushed the industry away from lead: the RoHS directive restricts lead to 0.1 % (1000 ppm) in any homogeneous component, and the most prevalent Pb-free bump alloys are SnAg and SnAgCu ([US 8378485](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/8378485)). Plated SnAg bumps typically sit on a Ti/Cu/Ni UBM (same source). IBM noted that Pb-containing flip-chip solder bumps were expected to be phased out by 2014 as the RoHS exemption approached ([IBM RC24940](https://dominoweb.draco.res.ibm.com/reports/rc24940.pdf)).
     - **Copper pillars.** Instead of a solder ball, a plated Cu post with a thin solder cap (typically SnAg) joins the chip. Pillars give finer pitch, better electromigration performance, and higher standoff for underfill. Amkor lists pitches down to 30 µm in-line and 30/60 µm staggered ([Amkor](https://amkor.com/technology/copper-pillar/)). An Ansys reliability white paper reports that copper pillar represented about 25 % of the flip-chip market in 2010 and well over 50 % by 2015 ([Ansys](https://www.ansys.com/resource-center/white-paper/the-benefits-and-risks-of-copper-pillar-bumped-flip-chips)).
     - **Micro-bumps and hybrid bonding** continue the trend for 3D stacking (see [today.md](today.md)).
+- **Today (2020s):** A 2020s chip has stacked nanosheets, a metal gate, and power delivered from the back of the wafer. See [D119](flow-D-gaa-backside.md#d119-final-cross-section-with-all-layers-labeled).
 - **Q&A:**
     1. *List the main changes from Flow B to Flow C and one reason for each.* SOI (lower capacitance, no latch-up); Co salicide (no narrow-line effect); W local interconnect (denser cells); Cu (lower resistivity, better electromigration); low-k (lower capacitance); damascene (Cu cannot be plasma-etched); SiC caps (Cu barrier with lower k than nitride); H2 pre-clean (no Cu resputtering on low-k); polyimide + C4 bumps (flip-chip with area-array I/O).
     2. *Why did flip-chip bumps replace wire bonding for high-performance chips?* Bumps can be placed over the whole die area (area array), giving many more I/Os, shorter connections (lower inductance), and better power delivery than peripheral wire bonds.
