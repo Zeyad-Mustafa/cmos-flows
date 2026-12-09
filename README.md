@@ -13,7 +13,7 @@ Four complete CMOS process flows explained step by step, from 1980s LOCOS to a 2
 Every step has the same sections: **Mask, What happens, Why, How (typical), Watch out, Q&A** (2 to 4 exam questions with answers). Primary reference for Flows A to C: H. Xiao, *Introduction to Semiconductor Manufacturing Technology*, 2nd ed., Ch. 14. Flow D follows published research papers and patents (listed on its page).
 
 ![Flow B animation](figures/B/flow-B.gif)
-
+ 
 ## Contents 
 
 - `docs/`: [overview](docs/index.md), the four flow pages, [unit processes](docs/modules/index.md), [comparison A/B/C/D](docs/comparison.md), [masks](docs/masks.md), [glossary](docs/glossary.md), [worked calculations](docs/calculations.md), [question bank](docs/question-bank.md), [what came after Flow C](docs/today.md)
