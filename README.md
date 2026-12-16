@@ -10,7 +10,7 @@ Four complete CMOS process flows explained step by step, from 1980s LOCOS to a 2
 | [C: SOI, Cu/low-k](docs/flow-C-soi-cu-lowk.md) | 2000s, ≤ 0.13 µm | SIMOX SOI, CoSi2, W local interconnect, 5-level Cu/low-k dual damascene, C4 bump | 197 |
 | [D: GAA nanosheet, backside power](docs/flow-D-gaa-backside.md) | 2020s, 2 nm class | Si/SiGe superlattice, inner spacers, BDI, epi S/D, replacement high-k metal gate, self-aligned contacts, EUV, Cu/low-k, wafer bonding, backside contacts and power rails, Cu pillar | 119 |
 
-Every step has the same sections: **Mask, What happens, Why, How (typical), Watch out, Q&A** (2 to 4 exam questions with answers). Primary reference for Flows A to C: H. Xiao, *Introduction to Semiconductor Manufacturing Technology*, 2nd ed., Ch. 14. Flow D follows published research papers and patents (listed on its page).
+Every step has the same sections: **Mask, What happens, Why, How (typical), Watch out, Q&A** (2 to 4 exam questions with answers). Primary reference for Flows A to C: H. Xiao, *Introduction to Semiconductor Manu facturing Technology*, 2nd ed., Ch. 14. Flow D follows published research papers and patents (listed on its page).
 
 ![Flow B animation](figures/B/flow-B.gif)
  
